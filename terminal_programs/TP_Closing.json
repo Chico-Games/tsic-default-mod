@@ -1,0 +1,17 @@
+{
+  "id": "TP_Closing",
+  "class": "TerminalProgramDefinition",
+  "properties": {
+    "program_id": "com.tsic.closing",
+    "program_name": "CLOSING",
+    "version": "1.0",
+    "min_tier": 1,
+    "entry": "scripts/terminal/closing.lua",
+    "folder": "V1",
+    "capabilities": [
+      "term.print",
+      "input.keys"
+    ],
+    "requires_disk": true
+  }
+}

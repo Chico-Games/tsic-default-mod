@@ -1,0 +1,25 @@
+{
+  "id": "RD_InstallHello_FD",
+  "asset_path": "/Game/Furniture/Electronics/Recipes/RD_InstallHello_FD",
+  "class": "UFloppyDiskRecipeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "recipe_tags": [],
+    "input": [
+      {
+        "key": "ID_FloppyHello_CM",
+        "value": 1
+      }
+    ],
+    "output": [],
+    "duration": 0.0,
+    "programs": [
+      "com.tsic.hello"
+    ],
+    "terminal_tier": 0,
+    "install_label": "HELLO",
+    "stations": [
+      "Station.FloppyReader"
+    ]
+  }
+}

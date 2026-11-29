@@ -1,0 +1,26 @@
+{
+  "id": "RD_InstallClosing3D_FD",
+  "asset_path": "/Game/Furniture/Electronics/Recipes/RD_InstallClosing3D_FD",
+  "class": "UFloppyDiskRecipeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "recipe_tags": [],
+    "input": [
+      {
+        "key": "ID_FloppyClosing3D_CM",
+        "value": 1
+      }
+    ],
+    "output": [],
+    "duration": 0.0,
+    "programs": [
+      "com.tsic.closing",
+      "com.tsic.closing3d"
+    ],
+    "terminal_tier": 0,
+    "install_label": "CLOSING TIME",
+    "stations": [
+      "Station.FloppyReader"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "RD_InstallScp3008_FD",
+  "asset_path": "/Game/Furniture/Electronics/Recipes/RD_InstallScp3008_FD",
+  "class": "UFloppyDiskRecipeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "recipe_tags": [],
+    "input": [
+      {
+        "key": "ID_FloppyScp3008_CM",
+        "value": 1
+      }
+    ],
+    "output": [],
+    "duration": 0.0,
+    "programs": [
+      "com.tsic.scp3008"
+    ],
+    "terminal_tier": 0,
+    "install_label": "An unlabelled disk",
+    "stations": [
+      "Station.FloppyReader"
+    ]
+  }
+}

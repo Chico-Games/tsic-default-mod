@@ -780,6 +780,8 @@
       "term.t2.brand":             {"font": "$fonts.terminal", "size": 18, "colour": "#000000"},
       "term.t2.menuitem":          {"extends": "button.secondary", "font": "$fonts.terminal", "size": 16, "case": "none", "tracking": 0, "padding": [1, 8], "min.height": 20, "shadow": {"offset": [0, 0], "colour": "#000000"}, "border": {"colour": "#ffffff", "width": 0}},
       "term.t2.text":              {"font": "$fonts.terminal", "size": 18, "colour": "#000000"},
+      "term.game.screen":          {"background": "#0b120b"},
+      "term.game.text":            {"font": "$fonts.terminal", "size": 17, "colour": "#7dff5a"},
       "term.t2.text.dim":          {"extends": "term.t2.text", "colour": "#555555"},
       "term.t2.text.echo":         {"extends": "term.t2.text.dim"},
       "term.t2.text.err":          {"extends": "term.t2.text", "colour": "#e60000"},

@@ -1,0 +1,23 @@
+{
+  "id": "RD_InstallDurhamOS_FD",
+  "asset_path": "/Game/Furniture/Electronics/Recipes/RD_InstallDurhamOS_FD",
+  "class": "UFloppyDiskRecipeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "recipe_tags": [],
+    "input": [
+      {
+        "key": "ID_FloppyDurhamOS_CM",
+        "value": 1
+      }
+    ],
+    "output": [],
+    "duration": 0.0,
+    "programs": [],
+    "terminal_tier": 2,
+    "install_label": "Durham OS",
+    "stations": [
+      "Station.FloppyReader"
+    ]
+  }
+}

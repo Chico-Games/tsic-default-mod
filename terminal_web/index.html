@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <title>TSIC Terminal</title>
+  <link rel="stylesheet" href="page.css">
+  <link rel="stylesheet" href="terminal/terminal.css">
+  <link rel="stylesheet" href="terminal/views.css">
+  <script src="vendor/wasmoon.js"></script>
+  <script src="vendor/wasmoon-wasm.js"></script>
+  <script src="host.js"></script>
+  <script src="terminal/constants.js"></script>
+  <script src="terminal/boot.js"></script>
+  <script src="terminal/boot-graphical.js"></script>
+  <script src="terminal/scp3d.js"></script>
+  <script src="terminal/program-icons.js"></script>
+  <script src="terminal/catalog.js"></script>
+  <script src="terminal/lua-runtime.js"></script>
+  <script src="terminal/console-core.js"></script>
+  <script src="terminal/shells/tier1-text.js"></script>
+  <script src="terminal/shells/tier2-windowed.js"></script>
+  <script src="terminal/shells/tier3-scp.js"></script>
+  <script src="terminal/screen.js"></script>
+</head>
+<body>
+  <div id="terminal-frame"><div id="terminal-root" class="tsic-term-host"></div></div>
+  <script>
+    // The shells are laid out for a 1280x720 screen; larger views scale the root up. Pointer positions
+    // and element boxes are handed back in that unscaled space so dragging and hit maths stay unchanged.
+    (function () {
+      const root = document.getElementById('terminal-frame');
+      let scale = 1;
+      function fit() { scale = Math.max(0.25, Math.min(window.innerWidth / 1280, window.innerHeight / 720)); root.style.zoom = scale; }
+      ['clientX', 'clientY'].forEach(function (name) {
+        const native = Object.getOwnPropertyDescriptor(MouseEvent.prototype, name).get;
+        Object.defineProperty(MouseEvent.prototype, name, { get: function () { return native.call(this) / scale; } });
+      });
+      const rect = Element.prototype.getBoundingClientRect;
+      Element.prototype.getBoundingClientRect = function () {
+        const r = rect.call(this);
+        return new DOMRect(r.x / scale, r.y / scale, r.width / scale, r.height / scale);
+      };
+      window.addEventListener('resize', fit);
+      fit();
+    })();
+    TSICTerminal.mountScreen(document.getElementById('terminal-root'));
+    TSICHost.start();
+  </script>
+</body></html>

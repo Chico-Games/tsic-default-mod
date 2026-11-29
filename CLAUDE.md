@@ -59,6 +59,11 @@ Working loop in PIE: edit, `Ui.Reload` (screens, themes, icons, fonts rebuild in
 `Ui.Screenshot` for the parity captures under `docs/ui-parity/`. A definition that fails to
 compile is disabled with an `Error` naming the file; the rest of the pack loads.
 
+`terminal_web/` is the one web page in the mod: the computer terminal (three tier shells, CRT effects, windows, the
+tier-3 topology). The game shows it in a web view and it runs the `scripts/terminal/*.lua` programs itself through
+`terminal/lua-runtime.js`; `vendor/` holds the Lua engine it uses. `Scripts/terminal-sim/run.cmd` in the game repo
+opens it on the desktop.
+
 `web/` is a **reserved name** for one release: a mod that still ships one gets a `Warning`
 naming it and the folder is ignored. This mod has no such folder; the reservation is dropped
 in the release after the cutover.

@@ -1,0 +1,25 @@
+{
+  "id": "RD_InstallLogs2_FD",
+  "asset_path": "/Game/Furniture/Electronics/Recipes/RD_InstallLogs2_FD",
+  "class": "UFloppyDiskRecipeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "recipe_tags": [],
+    "input": [
+      {
+        "key": "ID_FloppyLogs2_CM",
+        "value": 1
+      }
+    ],
+    "output": [],
+    "duration": 0.0,
+    "programs": [
+      "com.tsic.logs2"
+    ],
+    "terminal_tier": 0,
+    "install_label": "LOGS V2",
+    "stations": [
+      "Station.FloppyReader"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ID_FloppyClosing3D_CM",
+  "asset_path": "/Game/Items/CraftingMaterials/Floppy/ID_FloppyClosing3D_CM",
+  "class": "UCraftingMaterialDefinition",
+  "schema_version": 2,
+  "properties": {
+    "thumbnail": "mod:icons/id_floppyclosing3d_cm",
+    "display_name": "CLOSING TIME Game Disk",
+    "description": "Installs CLOSING TIME on every terminal in the store: a top-down game on any terminal, and CLOSING TIME 3D on terminals running Durham OS.\nPut it in a Disk Drive and press Install. The disk is used up.",
+    "stackable": true,
+    "weight": 0.05,
+    "static_item_definition": "FD_FloppyClosing3D_SI",
+    "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
+    "max_stack_size": 5,
+    "storage_class": "general",
+    "material_class": "electronic"
+  }
+}

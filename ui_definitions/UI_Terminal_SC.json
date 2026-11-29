@@ -573,6 +573,97 @@
                                     ]
                                   },
                                   {
+                                    "widget": "panel",
+                                    "layout": "vertical",
+                                    "gap": 4,
+                                    "bind": {
+                                      "visible": "item.Gui == 'game'"
+                                    },
+                                    "children": [
+                                      {
+                                        "widget": "panel",
+                                        "layout": "vertical",
+                                        "style": "term.game.screen",
+                                        "children": [
+                                          {
+                                            "widget": "text",
+                                            "style": "term.game.text",
+                                            "wrap": false,
+                                            "bind": {
+                                              "text": "item.Status"
+                                            },
+                                            "slot": {
+                                              "padding": [
+                                                10,
+                                                8
+                                              ],
+                                              "align": "center"
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "widget": "text",
+                                        "style": "term.t2.text",
+                                        "bind": {
+                                          "text": "item.ReaderTitle",
+                                          "style": "UI.Terminal.State.Tier == 3 ? 'term.t3.text' : 'term.t2.text'"
+                                        }
+                                      },
+                                      {
+                                        "widget": "text",
+                                        "style": "term.t2.text.dim",
+                                        "bind": {
+                                          "text": "item.ReaderMeta",
+                                          "style": "UI.Terminal.State.Tier == 3 ? 'term.t3.text.dim' : 'term.t2.text.dim'"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "widget": "panel",
+                                    "layout": "vertical",
+                                    "gap": 4,
+                                    "bind": {
+                                      "visible": "item.Gui == 'canvas'"
+                                    },
+                                    "children": [
+                                      {
+                                        "widget": "panel",
+                                        "layout": "vertical",
+                                        "style": "term.game.screen",
+                                        "children": [
+                                          {
+                                            "widget": "image",
+                                            "source": "rt:terminal-canvas",
+                                            "slot": {
+                                              "align": "center"
+                                            },
+                                            "bind": {
+                                              "size": "'640,400'"
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "widget": "text",
+                                        "style": "term.t2.text",
+                                        "bind": {
+                                          "text": "item.ReaderTitle",
+                                          "style": "UI.Terminal.State.Tier == 3 ? 'term.t3.text' : 'term.t2.text'"
+                                        }
+                                      },
+                                      {
+                                        "widget": "text",
+                                        "style": "term.t2.text.dim",
+                                        "bind": {
+                                          "text": "item.ReaderMeta",
+                                          "style": "UI.Terminal.State.Tier == 3 ? 'term.t3.text.dim' : 'term.t2.text.dim'"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
                                     "widget": "list",
                                     "horizontal": true,
                                     "selectable": false,
@@ -1728,6 +1819,97 @@
                                               "Text": "{self.value}"
                                             }
                                           }
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "widget": "panel",
+                                    "layout": "vertical",
+                                    "gap": 4,
+                                    "bind": {
+                                      "visible": "item.Gui == 'game'"
+                                    },
+                                    "children": [
+                                      {
+                                        "widget": "panel",
+                                        "layout": "vertical",
+                                        "style": "term.game.screen",
+                                        "children": [
+                                          {
+                                            "widget": "text",
+                                            "style": "term.game.text",
+                                            "wrap": false,
+                                            "bind": {
+                                              "text": "item.Status"
+                                            },
+                                            "slot": {
+                                              "padding": [
+                                                10,
+                                                8
+                                              ],
+                                              "align": "center"
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "widget": "text",
+                                        "style": "term.t2.text",
+                                        "bind": {
+                                          "text": "item.ReaderTitle",
+                                          "style": "UI.Terminal.State.Tier == 3 ? 'term.t3.text' : 'term.t2.text'"
+                                        }
+                                      },
+                                      {
+                                        "widget": "text",
+                                        "style": "term.t2.text.dim",
+                                        "bind": {
+                                          "text": "item.ReaderMeta",
+                                          "style": "UI.Terminal.State.Tier == 3 ? 'term.t3.text.dim' : 'term.t2.text.dim'"
+                                        }
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "widget": "panel",
+                                    "layout": "vertical",
+                                    "gap": 4,
+                                    "bind": {
+                                      "visible": "item.Gui == 'canvas'"
+                                    },
+                                    "children": [
+                                      {
+                                        "widget": "panel",
+                                        "layout": "vertical",
+                                        "style": "term.game.screen",
+                                        "children": [
+                                          {
+                                            "widget": "image",
+                                            "source": "rt:terminal-canvas",
+                                            "slot": {
+                                              "align": "center"
+                                            },
+                                            "bind": {
+                                              "size": "'640,400'"
+                                            }
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "widget": "text",
+                                        "style": "term.t2.text",
+                                        "bind": {
+                                          "text": "item.ReaderTitle",
+                                          "style": "UI.Terminal.State.Tier == 3 ? 'term.t3.text' : 'term.t2.text'"
+                                        }
+                                      },
+                                      {
+                                        "widget": "text",
+                                        "style": "term.t2.text.dim",
+                                        "bind": {
+                                          "text": "item.ReaderMeta",
+                                          "style": "UI.Terminal.State.Tier == 3 ? 'term.t3.text.dim' : 'term.t2.text.dim'"
                                         }
                                       }
                                     ]

@@ -1,0 +1,25 @@
+{
+  "id": "RD_InstallScpHint_FD",
+  "asset_path": "/Game/Furniture/Electronics/Recipes/RD_InstallScpHint_FD",
+  "class": "UFloppyDiskRecipeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "recipe_tags": [],
+    "input": [
+      {
+        "key": "ID_FloppyScpHint_CM",
+        "value": 1
+      }
+    ],
+    "output": [],
+    "duration": 0.0,
+    "programs": [
+      "com.tsic.scphint"
+    ],
+    "terminal_tier": 0,
+    "install_label": "SCP-HINT",
+    "stations": [
+      "Station.FloppyReader"
+    ]
+  }
+}

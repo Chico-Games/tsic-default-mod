@@ -1,0 +1,17 @@
+{
+  "id": "TP_Closing3D",
+  "class": "TerminalProgramDefinition",
+  "properties": {
+    "program_id": "com.tsic.closing3d",
+    "program_name": "CLOSING3D",
+    "version": "1.0",
+    "min_tier": 2,
+    "entry": "scripts/terminal/closing3d.lua",
+    "icon": "terminal",
+    "capabilities": [
+      "gfx.canvas",
+      "input.keys"
+    ],
+    "requires_disk": true
+  }
+}

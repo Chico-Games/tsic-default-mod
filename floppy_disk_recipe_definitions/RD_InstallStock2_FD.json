@@ -1,0 +1,25 @@
+{
+  "id": "RD_InstallStock2_FD",
+  "asset_path": "/Game/Furniture/Electronics/Recipes/RD_InstallStock2_FD",
+  "class": "UFloppyDiskRecipeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "recipe_tags": [],
+    "input": [
+      {
+        "key": "ID_FloppyStock2_CM",
+        "value": 1
+      }
+    ],
+    "output": [],
+    "duration": 0.0,
+    "programs": [
+      "com.tsic.stock2"
+    ],
+    "terminal_tier": 0,
+    "install_label": "STOCK V2",
+    "stations": [
+      "Station.FloppyReader"
+    ]
+  }
+}
