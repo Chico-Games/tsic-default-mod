@@ -167,7 +167,7 @@
       write('ERROR: ' + res.code, 'tsic-term-err');
     }
     function printProgramList() {
-      if (!programList.length) { write('  No programs installed. Find a floppy disk.'); return; }
+      if (!programList.length) { write('  No programs installed. Type LOAD to read a floppy disk.'); return; }
       programList.forEach(function (e) {
         const tag = e.locked ? '  [LOCKED — req. ' + NS.hardwareName(e.program.minTier) + ']'
           : (e.badge ? '  * ' + String(e.badge) : '');
@@ -175,7 +175,8 @@
       });
     }
     function printHelp() {
-      write('Commands: HELP  RUN <name>  CLEAR  EXIT');
+      write('Commands: HELP  RUN <name>  LOAD  CLEAR  EXIT');
+      write('  LOAD reads a floppy disk from DRIVE A:');
       write('  (or just type a program name to run it)');
       write('');
       write('Installed programs:');
@@ -192,6 +193,7 @@
       if (cmd === 'help' || cmd === '?') { printHelp(); return; }
       if (cmd === 'clear' || cmd === 'cls') { printQueue.length = 0; if (alive()) view.clearRows(); return; }
       if (cmd === 'exit' || cmd === 'quit') { host.close(); return; }
+      if (cmd === 'load' || cmd === 'disk' || cmd === 'a:') { write('DRIVE A: READY. INSERT DISK.'); host.publish(NS.CHANNELS.InsertDisk); return; }
       const id = (cmd === 'run') ? parts[1] : parts[0];
       if (!id) { write('Usage: RUN <name>', 'tsic-term-err'); return; }
       sfx('Terminal.Launch', 0.45);

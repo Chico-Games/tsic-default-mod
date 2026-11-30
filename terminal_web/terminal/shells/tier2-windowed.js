@@ -61,6 +61,7 @@
       '  <div class="t2-menubar">' +
       '    <span class="t2-brand"><span class="t2-brand-mark">▤</span>Durham OS</span>' +
       '    <button class="t2-menu-item" id="t2-about-btn" type="button">About</button>' +
+      '    <button class="t2-menu-item" id="t2-disk-btn" type="button">Load Disk</button>' +
       '    <span class="t2-clock" id="t2-clock"></span>' +
       '  </div>' +
       '  <div class="t2-desktop">' +
@@ -511,6 +512,7 @@
       appendRowTo(c, 'Report faults to KATIE (IT) in the back office.');
     }
     aboutBtn.addEventListener('click', showAbout);
+    container.querySelector('#t2-disk-btn').addEventListener('click', function () { host.publish(NS.CHANNELS.InsertDisk); });
 
     // ── Terminal console (the shared command-line engine, in a window) ──
     function openConsole() {

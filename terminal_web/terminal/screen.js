@@ -122,6 +122,10 @@
       if (state.opened && added.length) { install(added); return; }
       refreshShellList();
     });
+    host.on(T.CHANNELS.DiskList, function (p) {
+      if (p && p.Count > 0) return;
+      if (state.shell && state.shell.announce) state.shell.announce(['DRIVE A: NO NEW FLOPPY DISKS TO LOAD.']);
+    });
     host.on(T.CHANNELS.Badges, function (p) {
       state.badges = (p && p.Badges) || {};
       refreshShellList();

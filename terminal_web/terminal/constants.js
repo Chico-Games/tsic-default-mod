@@ -52,6 +52,7 @@
     Catalog:     'UI.Terminal.Catalog',
     Badges:      'UI.Terminal.Badges',          // { Badges: { <programId>: "NEW" } } — new-arrival flags
     InsertDisk:  'UI.Cmd.Terminal.InsertDisk',
+    DiskList:    'UI.Terminal.DiskList',
     WorldMutate: 'UI.Cmd.Terminal.WorldMutate',
     MarkSeen:    'UI.Cmd.Terminal.MarkSeen',     // { ProgramId } — operator opened it; clear its badge
     Close:       'UI.Cmd.Terminal.Close',

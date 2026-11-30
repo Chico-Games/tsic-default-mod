@@ -19,7 +19,7 @@
 .tp-view--logs .tp-item { display: flex; align-items: center; gap: 6px; padding: 5px 9px; cursor: pointer; border-bottom: 1px solid var(--tp-edge); }
 .tp-view--logs .tp-item * { cursor: pointer; }
 .tp-view--logs .tp-item-label { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.tp-view--logs .tp-new { flex: 0 0 auto; font-size: 12px; font-weight: bold; letter-spacing: .02em; padding: 0 4px; color: #fff; background: #e60000; }
+.tp-view--logs .tp-new { flex: 0 0 auto; font-size: 15px; font-weight: bold; letter-spacing: .02em; padding: 0 4px; color: #fff; background: #e60000; }
 .tp-view--logs.tp-dark .tp-new { color: #000; background: #ff2b2b; }
 .tp-view--logs .tp-item:hover { background: var(--tp-soft); }
 .tp-view--logs .tp-item.is-active { background: var(--tp-sel-bg); color: var(--tp-sel-ink); }

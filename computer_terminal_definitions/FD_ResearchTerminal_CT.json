@@ -16,7 +16,7 @@
         "offset": {
           "x": 0,
           "y": 0,
-          "z": 13.5
+          "z": 16.8
         },
         "rotation": {
           "pitch": 0,
@@ -24,9 +24,9 @@
           "roll": 0
         },
         "box_size": {
-          "x": 17,
-          "y": 17.5,
-          "z": 13.5
+          "x": 26.0,
+          "y": 24.0,
+          "z": 16.8
         }
       }
     ],
@@ -35,7 +35,7 @@
         "offset": {
           "x": 0,
           "y": 0,
-          "z": 14.05
+          "z": 17.4
         },
         "rotation": {
           "pitch": 0,
@@ -43,9 +43,9 @@
           "roll": 0
         },
         "box_size": {
-          "x": 18.6,
-          "y": 19.3,
-          "z": 14.05
+          "x": 26.6,
+          "y": 24.6,
+          "z": 17.4
         }
       }
     ],
@@ -108,35 +108,91 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Fab/80s_Brutalist_Office/Models/PC/SM_PC_Monitor_01.SM_PC_Monitor_01",
+    "static_mesh": "/Game/Furniture/Electronics/TerminalPC/Meshes/SM_TerminalPC.SM_TerminalPC",
     "destructible_collection": "/Game/Fab/80s_Brutalist_Office/Models/GeometryCollections/GCS_PC_Monitor_01.GCS_PC_Monitor_01",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
     },
-    "random_material_overrides": [],
+    "random_material_overrides": [
+      {
+        "key": 0,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Case_A.MI_TerminalPC_Case_A",
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Case_B.MI_TerminalPC_Case_B",
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Case_C.MI_TerminalPC_Case_C"
+          ]
+        }
+      },
+      {
+        "key": 1,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Bezel_A.MI_TerminalPC_Bezel_A",
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Bezel_B.MI_TerminalPC_Bezel_B",
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Bezel_C.MI_TerminalPC_Bezel_C"
+          ]
+        }
+      },
+      {
+        "key": 6,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Key_A.MI_TerminalPC_Key_A",
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Key_B.MI_TerminalPC_Key_B",
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Key_C.MI_TerminalPC_Key_C"
+          ]
+        }
+      },
+      {
+        "key": 5,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_KeyDark_A.MI_TerminalPC_KeyDark_A",
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_KeyDark_B.MI_TerminalPC_KeyDark_B",
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_KeyDark_C.MI_TerminalPC_KeyDark_C"
+          ]
+        }
+      },
+      {
+        "key": 3,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Glass_A.MI_TerminalPC_Glass_A",
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Glass_B.MI_TerminalPC_Glass_B",
+            "/Game/Furniture/Electronics/TerminalPC/Materials/MI_TerminalPC_Glass_C.MI_TerminalPC_Glass_C"
+          ]
+        }
+      }
+    ],
     "loot_positions": [],
     "weighted_chance": 1000,
     "world_gen_priority": 2000,
     "screen_center": {
-      "x": -14.767,
-      "y": -2.842,
-      "z": 14.155
+      "x": -10.209,
+      "y": -9.0,
+      "z": 21.74
     },
     "screen_normal": {
-      "x": -0.9893,
+      "x": -0.9964,
       "y": 0,
-      "z": 0.1458
+      "z": 0.0843
     },
     "screen_size": {
-      "x": 22.1,
-      "y": 15.14
+      "x": 23.0,
+      "y": 15.4
     },
-    "screen_material_slot": 1,
+    "screen_material_slot": 3,
     "screen_material": "/Game/Furniture/Electronics/Terminal/Materials/M_TerminalScreen.M_TerminalScreen",
     "screen_resolution": {
       "x": 1280,
       "y": 876
+    },
+    "disk_slot_center": {
+      "x": -8.457,
+      "y": 15.0,
+      "z": 21.591
     }
   }
 }
