@@ -11,7 +11,7 @@
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_ExtensionCord_SI",
     "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
-    "max_stack_size": 50,
+    "max_stack_size": 4,
     "storage_class": "general",
     "material_class": "plastic",
     "hold": {
@@ -42,6 +42,89 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.9323,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 90.0,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.202,
+                "y": 0.092,
+                "z": 3.428
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -70.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.357,
+                "y": -0.134,
+                "z": 6.856
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -160.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.131,
+                "y": -0.289,
+                "z": 10.284
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 110.0,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

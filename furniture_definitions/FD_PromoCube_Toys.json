@@ -1,0 +1,27 @@
+{
+  "id": "FD_PromoCube_Toys",
+  "asset_path": "/Game/Furniture/Signs/Furniture/FD_PromoCube_Toys",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "display_name": "Toy Sale Promo Cube",
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/Signs/Meshes/SM_PromoCube_Toys.SM_PromoCube_Toys",
+    "casts_shadow": false,
+    "collision_profile_name": {
+      "name": "NoCollision"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 5000,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.CanBeRandom",
+      "Entity.PromoSign",
+      "Entity.PromoSign.Kids"
+    ]
+  }
+}

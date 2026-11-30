@@ -84,6 +84,53 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 3,
+          "y": 0
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.3137,
+          "rotation": {
+            "pitch": -90.0,
+            "yaw": 179.5,
+            "roll": 90.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": 0.028,
+                "y": -0.625,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

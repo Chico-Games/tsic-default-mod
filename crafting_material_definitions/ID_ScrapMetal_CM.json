@@ -11,7 +11,7 @@
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_ScrapMetal_SI",
     "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
-    "max_stack_size": 50,
+    "max_stack_size": 5,
     "storage_class": "general",
     "material_class": "metal",
     "hold": {
@@ -42,6 +42,101 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.8825,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 89.93,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -0.229,
+                "y": -0.84,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.714,
+                "y": 0.367,
+                "z": 1.029
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -2.24,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.469,
+                "y": -0.043,
+                "z": 2.058
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -1.36,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.145,
+                "y": -0.324,
+                "z": 3.086
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -1.88,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.246,
+                "y": -0.724,
+                "z": 4.115
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -0.73,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

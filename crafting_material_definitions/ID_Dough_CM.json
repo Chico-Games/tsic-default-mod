@@ -11,9 +11,26 @@
     "weight": 0.20000000298023224,
     "static_item_definition": "FD_Dough_SI",
     "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
-    "max_stack_size": 50,
+    "max_stack_size": 4,
     "inventory_layout": {
-      "cells": [ { "x": 0, "y": 0 } ]
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ]
     },
     "storage_class": "cold",
     "material_class": "food",
@@ -45,6 +62,69 @@
         },
         "scale": 1
       }
-    }
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.578,
+          "rotation": {
+            "pitch": -10.27,
+            "yaw": -118.74,
+            "roll": -0.05
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -3.083,
+                "y": -2.916,
+                "z": -0.544
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 2.44,
+                "y": 3.693,
+                "z": -0.409
+              },
+              "rotation": {
+                "pitch": -19.62,
+                "yaw": 18.16,
+                "roll": 1.87
+              }
+            },
+            {
+              "location": {
+                "x": 3.035,
+                "y": -5.385,
+                "z": -0.3
+              },
+              "rotation": {
+                "pitch": 0.52,
+                "yaw": -58.94,
+                "roll": 33.72
+              }
+            },
+            {
+              "location": {
+                "x": -4.646,
+                "y": 2.858,
+                "z": -0.328
+              },
+              "rotation": {
+                "pitch": -22.9,
+                "yaw": 101.68,
+                "roll": -1.87
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

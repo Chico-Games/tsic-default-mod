@@ -10,8 +10,16 @@
     "stackable": true,
     "weight": 0.0,
     "item_category_tag": "Entity.Inventory.Item.Category.Ammo",
-    "max_stack_size": 100,
+    "max_stack_size": 12,
     "storage_class": "general",
-    "material_class": "electronic"
+    "material_class": "electronic",
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
+    }
   }
 }

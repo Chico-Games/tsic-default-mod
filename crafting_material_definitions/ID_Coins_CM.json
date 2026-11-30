@@ -5,14 +5,85 @@
   "schema_version": 2,
   "properties": {
     "thumbnail": "mod:icons/id_coins_cm",
-    "display_name": "Loose Coins",
+    "display_name": "Coins",
     "description": "Currency. Spend at vending machines for food, seeds, medicine and bags. Made in the Rubbish Compactor from Paper Receipts or Plastic Scrap. Found all over the store.\nA handful of small change.",
     "stackable": true,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_Coins_SI",
     "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
-    "max_stack_size": 50,
+    "max_stack_size": 4,
     "storage_class": "general",
-    "material_class": "coins"
+    "material_class": "coins",
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.9323,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 98.94,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -0.493,
+                "y": -1.106,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -1.433,
+                "y": 1.031,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -26.58,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 2.06,
+                "y": -0.883,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -2.33,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 1.848,
+                "y": 1.222,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -4.15,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

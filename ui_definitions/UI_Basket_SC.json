@@ -172,10 +172,10 @@
               { "widget": "text", "style": "basket.hints.key", "text": "outside" }, { "widget": "text", "style": "basket.hints.text", "text": "drops it ·" },
               { "widget": "text", "style": "basket.hints.key", "text": "click" }, { "widget": "text", "style": "basket.hints.text", "text": "a floor item to take it" } ] },
             { "widget": "panel", "layout": "horizontal", "gap": 4, "slot": { "align": "right" }, "children": [
-              { "widget": "text", "style": "basket.hints.key", "text": "Tab" }, { "widget": "text", "style": "basket.hints.text", "text": "next bag ·" },
+              { "widget": "text", "style": "basket.hints.key", "text": "[key:NextBag]" }, { "widget": "text", "style": "basket.hints.text", "text": "next bag ·" },
               { "widget": "text", "style": "basket.hints.key", "text": "1-4" }, { "widget": "text", "style": "basket.hints.text", "text": "hooks ·" },
-              { "widget": "text", "style": "basket.hints.key", "text": "Esc" }, { "widget": "text", "style": "basket.hints.text", "text": "/" },
-              { "widget": "text", "style": "basket.hints.key", "text": "I" }, { "widget": "text", "style": "basket.hints.text", "text": "close" } ] }
+              { "widget": "text", "style": "basket.hints.key", "text": "[key:Back]" }, { "widget": "text", "style": "basket.hints.text", "text": "/" },
+              { "widget": "text", "style": "basket.hints.key", "text": "[key:OpenInventory]" }, { "widget": "text", "style": "basket.hints.text", "text": "close" } ] }
           ] }
       ]
     }

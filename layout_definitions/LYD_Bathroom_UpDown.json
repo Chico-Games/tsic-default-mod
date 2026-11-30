@@ -39,7 +39,7 @@
           },
           "scale3_d": {
             "x": 1,
-            "y": 1,
+            "y": 0.9166666666666666,
             "z": 1
           }
         }
@@ -66,13 +66,13 @@
             "w": 1.2167965141200097e-08
           },
           "translation": {
-            "x": -412.49999999999886,
-            "y": 750.0000279863175,
+            "x": -412.500000304198,
+            "y": 737.5000279863175,
             "z": 0
           },
           "scale3_d": {
             "x": 1,
-            "y": 1,
+            "y": 0.9583333333333334,
             "z": 1
           }
         }
@@ -138,7 +138,7 @@
           },
           "scale3_d": {
             "x": 1,
-            "y": 1,
+            "y": 0.9166666666666666,
             "z": 1
           }
         }
@@ -165,13 +165,13 @@
             "w": 1.2167965141200097e-08
           },
           "translation": {
-            "x": 462.5,
-            "y": 750,
+            "x": 462.49999969580085,
+            "y": 737.5,
             "z": 0
           },
           "scale3_d": {
             "x": 1,
-            "y": 1,
+            "y": 0.9583333333333334,
             "z": 1
           }
         }
@@ -237,7 +237,7 @@
           },
           "scale3_d": {
             "x": 1,
-            "y": 1,
+            "y": 0.9166666666666666,
             "z": 1
           }
         }
@@ -265,12 +265,12 @@
           },
           "translation": {
             "x": 437.4999859931587,
-            "y": -749.9999713144614,
+            "y": -737.4999713144614,
             "z": 0
           },
           "scale3_d": {
             "x": 1,
-            "y": 1,
+            "y": 0.9583333333333334,
             "z": 1
           }
         }
@@ -336,7 +336,7 @@
           },
           "scale3_d": {
             "x": 1,
-            "y": 1,
+            "y": 0.9166666666666666,
             "z": 1
           }
         }
@@ -364,12 +364,12 @@
           },
           "translation": {
             "x": -437.500014006841,
-            "y": -749.9999859023355,
+            "y": -737.4999859023355,
             "z": 0
           },
           "scale3_d": {
             "x": 1,
-            "y": 1,
+            "y": 0.9583333333333334,
             "z": 1
           }
         }
@@ -1850,6 +1850,270 @@
           "translation": {
             "x": 0.0,
             "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_LootBox_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.866025,
+            "w": 0.5
+          },
+          "translation": {
+            "x": -295.0,
+            "y": 575.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_LootBox_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.707107,
+            "w": 0.707107
+          },
+          "translation": {
+            "x": -295.0,
+            "y": -545.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_LootBox_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.382683,
+            "w": 0.92388
+          },
+          "translation": {
+            "x": 195.0,
+            "y": -615.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_LootBox_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": 145.0,
+            "y": 535.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_LootBox_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.382683,
+            "w": 0.92388
+          },
+          "translation": {
+            "x": 645.0,
+            "y": -585.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_LootBox_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.793353,
+            "w": -0.608761
+          },
+          "translation": {
+            "x": -515.0,
+            "y": 355.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_LootBox_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.707107,
+            "w": 0.707107
+          },
+          "translation": {
+            "x": -515.0,
+            "y": -235.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_LootBox_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.130526,
+            "w": -0.991445
+          },
+          "translation": {
+            "x": 355.0,
+            "y": 265.0,
             "z": 0.0
           },
           "scale3_d": {

@@ -11,7 +11,7 @@
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_Flour_SI",
     "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
-    "max_stack_size": 50,
+    "max_stack_size": 3,
     "storage_class": "cold",
     "material_class": "food",
     "hold": {
@@ -42,6 +42,69 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.6839,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 90.83,
+            "roll": -90.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -0.262,
+                "y": -0.181,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.042,
+                "y": 0.215,
+                "z": 4.822
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -1.68,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.343,
+                "y": 0.007,
+                "z": 9.643
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.45,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

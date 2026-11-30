@@ -11,7 +11,7 @@
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_PaperReceipt_SI",
     "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
-    "max_stack_size": 50,
+    "max_stack_size": 8,
     "storage_class": "general",
     "material_class": "paper",
     "hold": {
@@ -42,6 +42,125 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.9323,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 90.0,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -1.537,
+                "y": -1.673,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -1.537,
+                "y": 1.673,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 1.537,
+                "y": -1.673,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 1.537,
+                "y": 1.673,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -1.341,
+                "y": -1.73,
+                "z": 5.401
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -90.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -1.341,
+                "y": 1.617,
+                "z": 5.401
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -90.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 1.733,
+                "y": -1.73,
+                "z": 5.401
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -90.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 1.733,
+                "y": 1.617,
+                "z": 5.401
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -90.0,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

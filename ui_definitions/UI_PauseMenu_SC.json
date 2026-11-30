@@ -37,7 +37,7 @@
                         { "id": "btn-teleport-spawn", "widget": "button", "style": "button.secondary.tight", "label": "I'm Stuck (Teleport to Spawn Point)", "fill_width": true, "on": { "click": { "cmd": "UI.Cmd.Pause.TeleportToSpawn" } } },
                         { "id": "btn-menu",           "widget": "button", "style": "button.secondary.tight", "label": "Save and Return to Main Menu",     "fill_width": true, "on": { "click": { "cmd": "UI.Cmd.Pause.QuitToMenu" } } },
                         { "id": "btn-quit",           "widget": "button", "style": "button.secondary",       "label": "Save and Quit",                    "fill_width": true, "on": { "click": { "cmd": "UI.Cmd.Menu.Exit" } } },
-                        { "id": "btn-dev-cheats",     "widget": "button", "style": "button.secondary",       "label": "Cheat Menu (F1)",                  "fill_width": true,
+                        { "id": "btn-dev-cheats",     "widget": "button", "style": "button.secondary",       "label": "Cheat Menu ([key:CheatMenu])",                  "fill_width": true,
                           "bind": { "visible": "UI.State.DevMode.bDevBuild" },
                           "on": { "click": { "cmd": "UI.Cmd.Pause.CheatMenu" } } }
                       ] },

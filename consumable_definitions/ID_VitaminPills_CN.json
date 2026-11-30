@@ -6,7 +6,6 @@
   "properties": {
     "duration": 600,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "............",
       "..####......",
@@ -82,7 +81,7 @@
     "storage_class": "general",
     "material_class": "plastic",
     "item_category_tag": "Entity.Inventory.Item.Category.Consumable",
-    "max_stack_size": 10,
+    "max_stack_size": 8,
     "hold": {
       "mirrored": true,
       "right": {
@@ -111,6 +110,125 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.9194,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 89.06,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -1.75,
+                "y": -1.921,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -1.791,
+                "y": 1.939,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 1.23,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 1.813,
+                "y": -1.758,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.32,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 1.946,
+                "y": 1.773,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.61,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -1.824,
+                "y": -1.818,
+                "z": 7.492
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -0.37,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -1.912,
+                "y": 1.84,
+                "z": 7.492
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.11,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 1.846,
+                "y": -1.961,
+                "z": 7.492
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.53,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 1.958,
+                "y": 1.759,
+                "z": 7.492
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.41,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

@@ -11,7 +11,7 @@
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_StaffFlesh_SI",
     "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
-    "max_stack_size": 50,
+    "max_stack_size": 4,
     "storage_class": "general",
     "material_class": "flesh",
     "hold": {
@@ -42,6 +42,97 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.8885,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 90.47,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": 0.081,
+                "y": -0.316,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.096,
+                "y": -0.565,
+                "z": 4.74
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -1.87,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.249,
+                "y": -0.512,
+                "z": 9.481
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -1.78,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.438,
+                "y": 0.427,
+                "z": 14.221
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.72,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

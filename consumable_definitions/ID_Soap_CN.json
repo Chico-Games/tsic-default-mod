@@ -7,7 +7,6 @@
     "thumbnail": "mod:icons/id_soap_cn",
     "duration": 45.0,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "........##..",
       "..##...#..#.",
@@ -75,13 +74,12 @@
     "max_ammo": 0,
     "display_name": "Hand Wash",
     "description": "Not food. Using it lowers max health by 8 for 45 s. Found in the bathrooms.\nA pump bottle of hand wash. Small comfort, properly applied.",
-    "stackable": true,
+    "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_Soap_SI",
     "storage_class": "general",
     "material_class": "plastic",
     "item_category_tag": "Entity.Inventory.Item.Category.Consumable",
-    "max_stack_size": 10,
     "hold": {
       "mirrored": true,
       "right": {
@@ -110,6 +108,27 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.7513,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 89.43,
+            "roll": 0.0
+          }
+        }
+      }
+    ]
   }
 }

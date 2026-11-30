@@ -19,9 +19,9 @@
             { "widget": "panel", "layout": "horizontal", "gap": 4, "slot": { "valign": "center" },
               "children": [
                 { "widget": "text", "style": "notebook.hint.text", "text": "Click Previous / Next or scroll to turn ·" },
-                { "widget": "panel", "style": "notebook.kbd", "children": [ { "widget": "text", "style": "notebook.kbd", "text": "Tab" } ] },
+                { "widget": "panel", "style": "notebook.kbd", "children": [ { "widget": "text", "style": "notebook.kbd", "text": "[key:Overview]" } ] },
                 { "widget": "text", "style": "notebook.hint.text", "text": "or" },
-                { "widget": "panel", "style": "notebook.kbd", "children": [ { "widget": "text", "style": "notebook.kbd", "text": "Esc" } ] },
+                { "widget": "panel", "style": "notebook.kbd", "children": [ { "widget": "text", "style": "notebook.kbd", "text": "[key:Back]" } ] },
                 { "widget": "text", "style": "notebook.hint.text", "text": "to put away" }
               ] }
           ] }

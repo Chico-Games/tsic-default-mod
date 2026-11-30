@@ -6,7 +6,6 @@
   "properties": {
     "duration": 180,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "....###.....",
       "....###.....",
@@ -76,17 +75,33 @@
     "display_name": "Cooking Oil",
     "description": "A bottle of kitchen grade vegetable oil. Please don't drink this.\n\nReduces max health.",
     "thumbnail": "/Game/Items/Consumables/UncookedFood/CookingOil/Textures/T_Thumb_SM_Bottle_Oil.T_Thumb_SM_Bottle_Oil",
-    "stackable": true,
+    "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_CookingOil_SI",
     "storage_class": "cold",
     "material_class": "liquid",
     "item_category_tag": "Entity.Inventory.Item.Category.Consumable",
-    "max_stack_size": 10,
     "inventory_layout": {
-      "cells": [ { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 2, "y": 0 } ]
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
     },
-    "presentations": [ { "key": "default", "value": { "rotation": { "pitch": 0.0, "yaw": 0.0, "roll": 90.0 } } } ],
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.9323,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 90.9,
+            "roll": 0.0
+          }
+        }
+      }
+    ],
     "hold": {
       "mirrored": true,
       "right": {

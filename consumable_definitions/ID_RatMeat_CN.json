@@ -7,7 +7,6 @@
     "thumbnail": "mod:icons/id_ratmeat_cn",
     "duration": 0.0,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "............",
       ".#.#........",
@@ -75,7 +74,7 @@
     "max_ammo": 13,
     "display_name": "Whole Rat",
     "description": "Eat: Heals 3 instantly. Fills 20 hunger. Caught in a rat trap.\nThin, stringy and faintly sweet. Best not to think about it.",
-    "stackable": false,
+    "stackable": true,
     "weight": 0.3,
     "static_item_definition": "FD_RatMeat_SI",
     "storage_class": "cold",
@@ -109,6 +108,70 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        }
+      ]
+    },
+    "max_stack_size": 3,
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.4486,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 90.48,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -0.064,
+                "y": -0.098,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.087,
+                "y": -0.394,
+                "z": 3.081
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.94,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.142,
+                "y": -0.013,
+                "z": 6.163
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.23,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

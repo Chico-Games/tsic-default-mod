@@ -7,7 +7,6 @@
     "thumbnail": "mod:icons/id_wheat_cn",
     "duration": 240.0,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       ".....#......",
       "....###.....",
@@ -81,7 +80,7 @@
     "storage_class": "cold",
     "material_class": "food",
     "item_category_tag": "Entity.Inventory.Item.Category.Consumable",
-    "max_stack_size": 10,
+    "max_stack_size": 3,
     "hold": {
       "mirrored": true,
       "right": {
@@ -110,6 +109,97 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.3625,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 78.77,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": 1.677,
+                "y": -0.344,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 2.639,
+                "y": -2.809,
+                "z": 2.246
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -89.96,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -2.962,
+                "y": -4.213,
+                "z": 4.492
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 22.97,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

@@ -12,7 +12,7 @@
     "max_ammo": 0,
     "display_name": "Reusable Bag",
     "description": "Backpack. Adds 16 inventory slots while worn. Found in lost & found and the warehouse.\nA big-brand reusable shopping bag. Holds far more than it has any right to.",
-    "stackable": false,
+    "stackable": true,
     "weight": 0.5,
     "static_item_definition": "FD_ReusableBag_SI",
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Backpack",
@@ -51,6 +51,78 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ]
+    },
+    "max_stack_size": 3,
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.6992,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 89.59,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": 0.565,
+                "y": -0.651,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.532,
+                "y": -0.15,
+                "z": 1.614
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -2.32,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.646,
+                "y": -0.418,
+                "z": 3.227
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -1.16,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

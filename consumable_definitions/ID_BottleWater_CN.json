@@ -6,7 +6,6 @@
   "properties": {
     "duration": 420,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "....####....",
       "....####....",
@@ -75,14 +74,13 @@
     "max_ammo": 0,
     "display_name": "Bottled Water",
     "description": "Bottled water that tastes like the plastic bottle it's in. The label reads \"Remember to stay hydrated!\"",
-    "thumbnail": "/Game/Items/Consumables/UncookedFood/BottleWater/Textures/T_Thumb_SM_Bottle_SmallWater.T_Thumb_SM_Bottle_SmallWater",
-    "stackable": true,
+    "thumbnail": "mod:icons/id_bottlewater_cn",
+    "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_BottleWater_SI",
     "storage_class": "cold",
     "material_class": "liquid",
     "item_category_tag": "Entity.Inventory.Item.Category.Consumable",
-    "max_stack_size": 10,
     "hold": {
       "mirrored": true,
       "right": {
@@ -111,6 +109,27 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.9323,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 88.93,
+            "roll": 0.0
+          }
+        }
+      }
+    ]
   }
 }
