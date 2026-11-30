@@ -17,15 +17,28 @@
           "tile_requirements": [
             {
               "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.-2.Up"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
                 "name": "HAS_ANY_EXACT",
                 "value": 2
               },
               "tags": [
+                "Tile.Offset.Biome.Blocked.Up",
                 "Tile.Offset.Biome.BrokenEmpty.Up",
                 "Tile.Offset.Biome.Empty.Up",
                 "Tile.Offset.Biome.None.Up",
+                "Tile.Offset.Biome.Pit.Up",
                 "Tile.Offset.Biome.SkyCeiling.Up",
-                "Tile.Offset.Biome.SkyEmpty.Up"
+                "Tile.Offset.Biome.SkyEmpty.Up",
+                "Tile.Offset.SameBiome.Up"
               ],
               "b_not": true
             }
@@ -33,8 +46,129 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_UnderFloor",
-        "layout_definition": "LYD_BrokenEmptyEdgeSide1",
+        "layout_definition": "LYD_BrokenFloorEdge_Up_M2",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -500.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.-1.Up"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Up",
+                "Tile.Offset.Biome.BrokenEmpty.Up",
+                "Tile.Offset.Biome.Empty.Up",
+                "Tile.Offset.Biome.None.Up",
+                "Tile.Offset.Biome.Pit.Up",
+                "Tile.Offset.Biome.SkyCeiling.Up",
+                "Tile.Offset.Biome.SkyEmpty.Up",
+                "Tile.Offset.SameBiome.Up"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Up_M1",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -250.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.0.Up"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Up",
+                "Tile.Offset.Biome.BrokenEmpty.Up",
+                "Tile.Offset.Biome.Empty.Up",
+                "Tile.Offset.Biome.None.Up",
+                "Tile.Offset.Biome.Pit.Up",
+                "Tile.Offset.Biome.SkyCeiling.Up",
+                "Tile.Offset.Biome.SkyEmpty.Up",
+                "Tile.Offset.SameBiome.Up"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Up_0",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -66,15 +200,28 @@
           "tile_requirements": [
             {
               "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.1.Up"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
                 "name": "HAS_ANY_EXACT",
                 "value": 2
               },
               "tags": [
-                "Tile.Offset.Biome.BrokenEmpty.Right",
-                "Tile.Offset.Biome.Empty.Right",
-                "Tile.Offset.Biome.None.Right",
-                "Tile.Offset.Biome.Pit.Right",
-                "Tile.Offset.Biome.SkyEmpty.Right"
+                "Tile.Offset.Biome.Blocked.Up",
+                "Tile.Offset.Biome.BrokenEmpty.Up",
+                "Tile.Offset.Biome.Empty.Up",
+                "Tile.Offset.Biome.None.Up",
+                "Tile.Offset.Biome.Pit.Up",
+                "Tile.Offset.Biome.SkyCeiling.Up",
+                "Tile.Offset.Biome.SkyEmpty.Up",
+                "Tile.Offset.SameBiome.Up"
               ],
               "b_not": true
             }
@@ -82,14 +229,257 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_UnderFloor",
-        "layout_definition": "LYD_BrokenEmptyEdgeSide1",
+        "layout_definition": "LYD_BrokenFloorEdge_Up_P1",
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 250.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.2.Up"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Up",
+                "Tile.Offset.Biome.BrokenEmpty.Up",
+                "Tile.Offset.Biome.Empty.Up",
+                "Tile.Offset.Biome.None.Up",
+                "Tile.Offset.Biome.Pit.Up",
+                "Tile.Offset.Biome.SkyCeiling.Up",
+                "Tile.Offset.Biome.SkyEmpty.Up",
+                "Tile.Offset.SameBiome.Up"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Up_P2",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 500.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.-2.Right"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Right",
+                "Tile.Offset.Biome.BrokenEmpty.Right",
+                "Tile.Offset.Biome.Empty.Right",
+                "Tile.Offset.Biome.None.Right",
+                "Tile.Offset.Biome.Pit.Right",
+                "Tile.Offset.Biome.SkyCeiling.Right",
+                "Tile.Offset.Biome.SkyEmpty.Right",
+                "Tile.Offset.SameBiome.Right"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Right_M2",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
             "z": 0.7071067811865476,
-            "w": 0.7071067811865477
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -500.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.-1.Right"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Right",
+                "Tile.Offset.Biome.BrokenEmpty.Right",
+                "Tile.Offset.Biome.Empty.Right",
+                "Tile.Offset.Biome.None.Right",
+                "Tile.Offset.Biome.Pit.Right",
+                "Tile.Offset.Biome.SkyCeiling.Right",
+                "Tile.Offset.Biome.SkyEmpty.Right",
+                "Tile.Offset.SameBiome.Right"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Right_M1",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -250.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.0.Right"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Right",
+                "Tile.Offset.Biome.BrokenEmpty.Right",
+                "Tile.Offset.Biome.Empty.Right",
+                "Tile.Offset.Biome.None.Right",
+                "Tile.Offset.Biome.Pit.Right",
+                "Tile.Offset.Biome.SkyCeiling.Right",
+                "Tile.Offset.Biome.SkyEmpty.Right",
+                "Tile.Offset.SameBiome.Right"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Right_0",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
           },
           "translation": {
             "x": 0.0,
@@ -115,15 +505,28 @@
           "tile_requirements": [
             {
               "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.1.Right"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
                 "name": "HAS_ANY_EXACT",
                 "value": 2
               },
               "tags": [
-                "Tile.Offset.Biome.BrokenEmpty.Down",
-                "Tile.Offset.Biome.Empty.Down",
-                "Tile.Offset.Biome.None.Down",
-                "Tile.Offset.Biome.SkyCeiling.Down",
-                "Tile.Offset.Biome.SkyEmpty.Down"
+                "Tile.Offset.Biome.Blocked.Right",
+                "Tile.Offset.Biome.BrokenEmpty.Right",
+                "Tile.Offset.Biome.Empty.Right",
+                "Tile.Offset.Biome.None.Right",
+                "Tile.Offset.Biome.Pit.Right",
+                "Tile.Offset.Biome.SkyCeiling.Right",
+                "Tile.Offset.Biome.SkyEmpty.Right",
+                "Tile.Offset.SameBiome.Right"
               ],
               "b_not": true
             }
@@ -131,13 +534,256 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_UnderFloor",
-        "layout_definition": "LYD_BrokenEmptyEdgeSide1",
+        "layout_definition": "LYD_BrokenFloorEdge_Right_P1",
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
-            "z": 0.9999999999999999,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 250.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.2.Right"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Right",
+                "Tile.Offset.Biome.BrokenEmpty.Right",
+                "Tile.Offset.Biome.Empty.Right",
+                "Tile.Offset.Biome.None.Right",
+                "Tile.Offset.Biome.Pit.Right",
+                "Tile.Offset.Biome.SkyCeiling.Right",
+                "Tile.Offset.Biome.SkyEmpty.Right",
+                "Tile.Offset.SameBiome.Right"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Right_P2",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 500.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.-2.Down"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Down",
+                "Tile.Offset.Biome.BrokenEmpty.Down",
+                "Tile.Offset.Biome.Empty.Down",
+                "Tile.Offset.Biome.None.Down",
+                "Tile.Offset.Biome.Pit.Down",
+                "Tile.Offset.Biome.SkyCeiling.Down",
+                "Tile.Offset.Biome.SkyEmpty.Down",
+                "Tile.Offset.SameBiome.Down"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Down_M2",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.0,
+            "w": 6.123233995736766e-17
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -500.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.-1.Down"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Down",
+                "Tile.Offset.Biome.BrokenEmpty.Down",
+                "Tile.Offset.Biome.Empty.Down",
+                "Tile.Offset.Biome.None.Down",
+                "Tile.Offset.Biome.Pit.Down",
+                "Tile.Offset.Biome.SkyCeiling.Down",
+                "Tile.Offset.Biome.SkyEmpty.Down",
+                "Tile.Offset.SameBiome.Down"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Down_M1",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.0,
+            "w": 6.123233995736766e-17
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -250.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.0.Down"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Down",
+                "Tile.Offset.Biome.BrokenEmpty.Down",
+                "Tile.Offset.Biome.Empty.Down",
+                "Tile.Offset.Biome.None.Down",
+                "Tile.Offset.Biome.Pit.Down",
+                "Tile.Offset.Biome.SkyCeiling.Down",
+                "Tile.Offset.Biome.SkyEmpty.Down",
+                "Tile.Offset.SameBiome.Down"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Down_0",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.0,
             "w": 6.123233995736766e-17
           },
           "translation": {
@@ -161,17 +807,289 @@
         "definition_filter": {
           "seed_offset": -1,
           "search_queries": [],
-          "tile_requirements": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.1.Down"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Down",
+                "Tile.Offset.Biome.BrokenEmpty.Down",
+                "Tile.Offset.Biome.Empty.Down",
+                "Tile.Offset.Biome.None.Down",
+                "Tile.Offset.Biome.Pit.Down",
+                "Tile.Offset.Biome.SkyCeiling.Down",
+                "Tile.Offset.Biome.SkyEmpty.Down",
+                "Tile.Offset.SameBiome.Down"
+              ],
+              "b_not": true
+            }
+          ],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "layout_definition": "LYD_TileBase",
+        "layout_definition": "LYD_BrokenFloorEdge_Down_P1",
         "transform": {
           "rotation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
+            "z": 1.0,
+            "w": 6.123233995736766e-17
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 250.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.2.Down"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Down",
+                "Tile.Offset.Biome.BrokenEmpty.Down",
+                "Tile.Offset.Biome.Empty.Down",
+                "Tile.Offset.Biome.None.Down",
+                "Tile.Offset.Biome.Pit.Down",
+                "Tile.Offset.Biome.SkyCeiling.Down",
+                "Tile.Offset.Biome.SkyEmpty.Down",
+                "Tile.Offset.SameBiome.Down"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Down_P2",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.0,
+            "w": 6.123233995736766e-17
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 500.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.-2.Left"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Left",
+                "Tile.Offset.Biome.BrokenEmpty.Left",
+                "Tile.Offset.Biome.Empty.Left",
+                "Tile.Offset.Biome.None.Left",
+                "Tile.Offset.Biome.Pit.Left",
+                "Tile.Offset.Biome.SkyCeiling.Left",
+                "Tile.Offset.Biome.SkyEmpty.Left",
+                "Tile.Offset.SameBiome.Left"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Left_M2",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": -0.7071067811865475
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -500.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.-1.Left"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Left",
+                "Tile.Offset.Biome.BrokenEmpty.Left",
+                "Tile.Offset.Biome.Empty.Left",
+                "Tile.Offset.Biome.None.Left",
+                "Tile.Offset.Biome.Pit.Left",
+                "Tile.Offset.Biome.SkyCeiling.Left",
+                "Tile.Offset.Biome.SkyEmpty.Left",
+                "Tile.Offset.SameBiome.Left"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Left_M1",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": -0.7071067811865475
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -250.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.0.Left"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Left",
+                "Tile.Offset.Biome.BrokenEmpty.Left",
+                "Tile.Offset.Biome.Empty.Left",
+                "Tile.Offset.Biome.None.Left",
+                "Tile.Offset.Biome.Pit.Left",
+                "Tile.Offset.Biome.SkyCeiling.Left",
+                "Tile.Offset.Biome.SkyEmpty.Left",
+                "Tile.Offset.SameBiome.Left"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Left_0",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": -0.7071067811865475
           },
           "translation": {
             "x": 0.0,
@@ -197,15 +1115,28 @@
           "tile_requirements": [
             {
               "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.1.Left"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
                 "name": "HAS_ANY_EXACT",
                 "value": 2
               },
               "tags": [
+                "Tile.Offset.Biome.Blocked.Left",
                 "Tile.Offset.Biome.BrokenEmpty.Left",
                 "Tile.Offset.Biome.Empty.Left",
                 "Tile.Offset.Biome.None.Left",
+                "Tile.Offset.Biome.Pit.Left",
                 "Tile.Offset.Biome.SkyCeiling.Left",
-                "Tile.Offset.Biome.SkyEmpty.Left"
+                "Tile.Offset.Biome.SkyEmpty.Left",
+                "Tile.Offset.SameBiome.Left"
               ],
               "b_not": true
             }
@@ -213,19 +1144,79 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_UnderFloor",
-        "layout_definition": "LYD_BrokenEmptyEdgeSide1",
+        "layout_definition": "LYD_BrokenFloorEdge_Left_P1",
         "transform": {
           "rotation": {
-            "x": -0.0,
+            "x": 0.0,
             "y": 0.0,
-            "z": -0.7071067811865476,
-            "w": 0.7071067811865477
+            "z": 0.7071067811865476,
+            "w": -0.7071067811865475
           },
           "translation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.0
+            "z": 250.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.SurfaceHeight.2.Left"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Blocked.Left",
+                "Tile.Offset.Biome.BrokenEmpty.Left",
+                "Tile.Offset.Biome.Empty.Left",
+                "Tile.Offset.Biome.None.Left",
+                "Tile.Offset.Biome.Pit.Left",
+                "Tile.Offset.Biome.SkyCeiling.Left",
+                "Tile.Offset.Biome.SkyEmpty.Left",
+                "Tile.Offset.SameBiome.Left"
+              ],
+              "b_not": true
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_BrokenFloorEdge_Left_P2",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": -0.7071067811865475
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 500.0
           },
           "scale3_d": {
             "x": 1.0,

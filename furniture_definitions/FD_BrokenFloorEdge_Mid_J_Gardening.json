@@ -1,0 +1,33 @@
+{
+  "id": "FD_BrokenFloorEdge_Mid_J_Gardening",
+  "asset_path": "/Game/Furniture/Floors/BrokenEdge/Furniture/FD_BrokenFloorEdge_Mid_J_Gardening",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [
+      "Entity.Construction.Grounded"
+    ],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/Floors/BrokenEdge/Meshes/SM_BrokenFloorEdge_Mid_J.SM_BrokenFloorEdge_Mid_J",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [
+      {
+        "key": 0,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Shared/Materials/Substance/grass_patterned/MI_Grass_Patterned_MAT_C.MI_Grass_Patterned_MAT_C"
+          ]
+        }
+      }
+    ],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 10000,
+    "gameplay_tags": []
+  }
+}
