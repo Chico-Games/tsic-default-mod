@@ -89,7 +89,24 @@
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Head",
     "item_category_tag": "Entity.Inventory.Item.Category.Armour",
     "inventory_layout": {
-      "cells": [ { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 0, "y": 1 }, { "x": 1, "y": 1 } ]
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        }
+      ]
     },
     "storage_class": "general",
     "material_class": "wood",
@@ -121,6 +138,33 @@
         },
         "scale": 1
       }
-    }
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.6599,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 89.78,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -0.034,
+                "y": 0.323,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

@@ -7,7 +7,6 @@
     "thumbnail": "mod:icons/id_egg_cn",
     "duration": 0.0,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "....####....",
       "...#....#...",
@@ -75,7 +74,7 @@
     "max_ammo": 13,
     "display_name": "Pigeon Egg",
     "description": "Eat: Heals 4 instantly. Fills 15 hunger. Laid in a bird house.\nStill warm. Something out there is doing better than you are.",
-    "stackable": false,
+    "stackable": true,
     "weight": 0.1,
     "static_item_definition": "FD_Egg_SI",
     "storage_class": "cold",
@@ -109,6 +108,66 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "max_stack_size": 3,
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.642,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 90.53,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -0.237,
+                "y": 0.178,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 3.046,
+                "y": 0.046,
+                "z": 3.141
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 178.67,
+                "roll": 180.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.032,
+                "y": -0.101,
+                "z": 2.356
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -2.13,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

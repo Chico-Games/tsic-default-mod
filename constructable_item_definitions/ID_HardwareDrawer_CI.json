@@ -11,9 +11,34 @@
     "weight": 2.0,
     "static_item_definition": "FD_HardwareDrawer_SI",
     "furniture_to_construct": "FD_HardwareDrawer_ST",
-    "max_stack_size": 5,
+    "max_stack_size": 3,
     "inventory_layout": {
-      "cells": [ { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 0, "y": 1 }, { "x": 1, "y": 1 } ]
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        }
+      ]
     },
     "storage_class": "general",
     "material_class": "metal"

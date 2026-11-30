@@ -21,8 +21,8 @@
                 "value": 4
               },
               "tags": [
-                "Tile.Offset.Height.-1.Down",
-                "Tile.Offset.MazeOpening.Down"
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
             }
@@ -30,21 +30,21 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
           },
           "translation": {
-            "x": -667.0,
-            "y": -250.0,
-            "z": -248.0
+            "x": 750.0,
+            "y": 268.75,
+            "z": 0.0
           },
           "scale3_d": {
-            "x": 1.0,
+            "x": 0.916667,
             "y": 1.0,
             "z": 1.0
           }
@@ -66,8 +66,8 @@
                 "value": 4
               },
               "tags": [
-                "Tile.Offset.Height.-1.Down",
-                "Tile.Offset.MazeOpening.Down"
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
             }
@@ -75,21 +75,21 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
           },
           "translation": {
-            "x": -517.0,
-            "y": -250.0,
-            "z": -123.0
+            "x": 750.0,
+            "y": 406.25,
+            "z": 0.0
           },
           "scale3_d": {
-            "x": 1.0,
+            "x": 0.916667,
             "y": 1.0,
             "z": 1.0
           }
@@ -111,8 +111,8 @@
                 "value": 4
               },
               "tags": [
-                "Tile.Offset.Height.-1.Down",
-                "Tile.Offset.MazeOpening.Down"
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
             }
@@ -120,21 +120,21 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
           },
           "translation": {
-            "x": -667.0,
-            "y": 250.0,
-            "z": -248.0
+            "x": 750.0,
+            "y": 543.75,
+            "z": 0.0
           },
           "scale3_d": {
-            "x": 1.0,
+            "x": 0.916667,
             "y": 1.0,
             "z": 1.0
           }
@@ -156,8 +156,8 @@
                 "value": 4
               },
               "tags": [
-                "Tile.Offset.Height.-1.Down",
-                "Tile.Offset.MazeOpening.Down"
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
             }
@@ -165,7 +165,97 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 750.0,
+            "y": 681.25,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 750.0,
+            "y": 136.5,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.846667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -174,9 +264,189 @@
             "w": 1.0
           },
           "translation": {
-            "x": -517.0,
-            "y": 250.0,
-            "z": -123.0
+            "x": 375.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 525.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 675.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 525.0,
+            "y": 78.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 675.0,
+            "y": 78.0,
+            "z": 0.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -210,21 +480,21 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
-            "z": 0.9999999999999999,
-            "w": 6.123233995736766e-17
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
           },
           "translation": {
-            "x": 666.0,
-            "y": -250.0,
-            "z": -248.0
+            "x": 750.0,
+            "y": -268.75,
+            "z": 0.0
           },
           "scale3_d": {
-            "x": 1.0,
+            "x": 0.916667,
             "y": 1.0,
             "z": 1.0
           }
@@ -255,21 +525,21 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
-            "z": 0.9999999999999999,
-            "w": 6.123233995736766e-17
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
           },
           "translation": {
-            "x": 516.0,
-            "y": -250.0,
-            "z": -123.0
+            "x": 750.0,
+            "y": -406.25,
+            "z": 0.0
           },
           "scale3_d": {
-            "x": 1.0,
+            "x": 0.916667,
             "y": 1.0,
             "z": 1.0
           }
@@ -300,21 +570,21 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
-            "z": 0.9999999999999999,
-            "w": 6.123233995736766e-17
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
           },
           "translation": {
-            "x": 667.0,
-            "y": 250.0,
-            "z": -248.0
+            "x": 750.0,
+            "y": -543.75,
+            "z": 0.0
           },
           "scale3_d": {
-            "x": 1.0,
+            "x": 0.916667,
             "y": 1.0,
             "z": 1.0
           }
@@ -345,18 +615,288 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
-            "z": 0.9999999999999999,
-            "w": 6.123233995736766e-17
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
           },
           "translation": {
-            "x": 516.0,
-            "y": 250.0,
-            "z": -123.0
+            "x": 750.0,
+            "y": -681.25,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 750.0,
+            "y": -136.5,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.846667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 375.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 525.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 675.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 525.0,
+            "y": -78.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 675.0,
+            "y": -78.0,
+            "z": 0.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -390,18 +930,423 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
-            "x": -0.0,
+            "x": 0.0,
             "y": 0.0,
-            "z": -0.7071067811865476,
-            "w": 0.7071067811865477
+            "z": -1.0,
+            "w": 0.0
           },
           "translation": {
-            "x": -250.0,
-            "y": 667.0,
-            "z": -248.0
+            "x": -268.75,
+            "y": 750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -406.25,
+            "y": 750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -543.75,
+            "y": 750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -681.25,
+            "y": 750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -136.5,
+            "y": 750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.846667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": 375.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": 525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": 675.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -78.0,
+            "y": 525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -78.0,
+            "y": 675.0,
+            "z": 0.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -435,21 +1380,21 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
-            "x": -0.0,
+            "x": 0.0,
             "y": 0.0,
-            "z": -0.7071067811865476,
-            "w": 0.7071067811865477
+            "z": -1.0,
+            "w": 0.0
           },
           "translation": {
-            "x": -250.0,
-            "y": 517.0,
-            "z": -126.0
+            "x": 268.75,
+            "y": 750.0,
+            "z": 0.0
           },
           "scale3_d": {
-            "x": 1.0,
+            "x": 0.916667,
             "y": 1.0,
             "z": 1.0
           }
@@ -480,21 +1425,21 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
-            "x": -0.0,
+            "x": 0.0,
             "y": 0.0,
-            "z": -0.7071067811865476,
-            "w": 0.7071067811865477
+            "z": -1.0,
+            "w": 0.0
           },
           "translation": {
-            "x": 250.0,
-            "y": 667.0,
-            "z": -249.0
+            "x": 406.25,
+            "y": 750.0,
+            "z": 0.0
           },
           "scale3_d": {
-            "x": 1.0,
+            "x": 0.916667,
             "y": 1.0,
             "z": 1.0
           }
@@ -525,18 +1470,1233 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
-            "x": -0.0,
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": 543.75,
+            "y": 750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": 681.25,
+            "y": 750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": 136.5,
+            "y": 750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.846667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": 375.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": 525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": 675.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 78.0,
+            "y": 525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 78.0,
+            "y": 675.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
             "y": 0.0,
             "z": -0.7071067811865476,
-            "w": 0.7071067811865477
+            "w": 0.7071067811865476
           },
           "translation": {
-            "x": 250.0,
-            "y": 517.0,
-            "z": -126.0
+            "x": -750.0,
+            "y": -268.75,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -750.0,
+            "y": -406.25,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -750.0,
+            "y": -543.75,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -750.0,
+            "y": -681.25,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -750.0,
+            "y": -136.5,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.846667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -375.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -525.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -675.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -525.0,
+            "y": -78.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -675.0,
+            "y": -78.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -750.0,
+            "y": 268.75,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -750.0,
+            "y": 406.25,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -750.0,
+            "y": 543.75,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -750.0,
+            "y": 681.25,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -750.0,
+            "y": 136.5,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.846667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -375.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -525.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -675.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -525.0,
+            "y": 78.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -675.0,
+            "y": 78.0,
+            "z": 0.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -570,18 +2730,423 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
-            "z": 0.7071067811865475,
-            "w": 0.7071067811865477
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
-            "x": -250.0,
-            "y": -667.0,
-            "z": -249.0
+            "x": 268.75,
+            "y": -750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 406.25,
+            "y": -750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 543.75,
+            "y": -750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 681.25,
+            "y": -750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 136.5,
+            "y": -750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.846667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": -375.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": -675.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 78.0,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 78.0,
+            "y": -675.0,
+            "z": 0.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -615,21 +3180,21 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
-            "z": 0.7071067811865475,
-            "w": 0.7071067811865477
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
-            "x": -250.0,
-            "y": -517.0,
-            "z": -126.0
+            "x": -268.75,
+            "y": -750.0,
+            "z": 0.0
           },
           "scale3_d": {
-            "x": 1.0,
+            "x": 0.916667,
             "y": 1.0,
             "z": 1.0
           }
@@ -660,21 +3225,21 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
-            "z": 0.7071067811865475,
-            "w": 0.7071067811865477
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
-            "x": 250.0,
-            "y": -667.0,
-            "z": -249.0
+            "x": -406.25,
+            "y": -750.0,
+            "z": 0.0
           },
           "scale3_d": {
-            "x": 1.0,
+            "x": 0.916667,
             "y": 1.0,
             "z": 1.0
           }
@@ -705,18 +3270,333 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StairRailing_Glass_DF",
+        "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
-            "z": 0.7071067811865475,
-            "w": 0.7071067811865477
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
-            "x": 250.0,
-            "y": -517.0,
-            "z": -126.0
+            "x": -543.75,
+            "y": -750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -681.25,
+            "y": -750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.916667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -136.5,
+            "y": -750.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.846667,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": -375.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.2,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": -675.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -78.0,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -78.0,
+            "y": -675.0,
+            "z": 0.0
           },
           "scale3_d": {
             "x": 1.0,

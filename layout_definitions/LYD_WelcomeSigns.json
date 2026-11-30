@@ -24,10 +24,21 @@
                 "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.HeightDrop.Up",
+                "Tile.Offset.HeightRise.Up"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.1
+          "spawn_chance_under": 1.0
         },
         "transform": {
           "rotation": {
@@ -37,7 +48,7 @@
             "w": 0.0
           },
           "translation": {
-            "x": 600.0,
+            "x": 740.0,
             "y": 0.0,
             "z": 0.0
           },
@@ -68,10 +79,21 @@
                 "Tile.Offset.MazeOpening.Down"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.HeightDrop.Down",
+                "Tile.Offset.HeightRise.Down"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.1
+          "spawn_chance_under": 1.0
         },
         "transform": {
           "rotation": {
@@ -81,7 +103,7 @@
             "w": 1.0
           },
           "translation": {
-            "x": -600.0,
+            "x": -740.0,
             "y": 0.0,
             "z": 0.0
           },
@@ -112,10 +134,21 @@
                 "Tile.Offset.MazeOpening.Left"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.HeightDrop.Left",
+                "Tile.Offset.HeightRise.Left"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.1
+          "spawn_chance_under": 1.0
         },
         "transform": {
           "rotation": {
@@ -126,7 +159,7 @@
           },
           "translation": {
             "x": 0.0,
-            "y": -600.0,
+            "y": -740.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -156,10 +189,21 @@
                 "Tile.Offset.MazeOpening.Right"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.HeightDrop.Right",
+                "Tile.Offset.HeightRise.Right"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.1
+          "spawn_chance_under": 1.0
         },
         "transform": {
           "rotation": {
@@ -170,7 +214,7 @@
           },
           "translation": {
             "x": 0.0,
-            "y": 600.0,
+            "y": 740.0,
             "z": 0.0
           },
           "scale3_d": {

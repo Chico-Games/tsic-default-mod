@@ -7,7 +7,6 @@
     "thumbnail": "mod:icons/id_deodorant_cn",
     "duration": 60.0,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "#.#.........",
       ".#..####....",
@@ -75,13 +74,12 @@
     "max_ammo": 0,
     "display_name": "Deodorant",
     "description": "An aerosol deodorant. Point away from face and do not eat this.\n\nReduces max health.",
-    "stackable": true,
+    "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_Deodorant_SI",
     "storage_class": "general",
     "material_class": "plastic",
     "item_category_tag": "Entity.Inventory.Item.Category.Consumable",
-    "max_stack_size": 10,
     "hold": {
       "mirrored": true,
       "right": {
@@ -110,6 +108,27 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.9323,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 90.53,
+            "roll": 0.0
+          }
+        }
+      }
+    ]
   }
 }

@@ -176,7 +176,47 @@
                 "ring_min": 800,
                 "ring_max": 2500,
                 "speed_profile": "walk",
-                "origin": "$Perception.PatrolAnchor"
+                "origin": "$Perception.PatrolAnchor",
+                "legs": 2
+              }
+            ],
+            "transitions": [
+              {
+                "on": "actions_succeeded",
+                "conditions": [
+                  {
+                    "if": "carrying_prop",
+                    "negate": true
+                  },
+                  {
+                    "if": "chance",
+                    "p": 0.5
+                  }
+                ],
+                "to": "Inspect"
+              },
+              {
+                "on": "actions_succeeded",
+                "to": "Wander"
+              }
+            ]
+          },
+          {
+            "name": "Inspect",
+            "actions": [
+              {
+                "do": "run_skill",
+                "skill": "SKL_InspectFurniture"
+              }
+            ],
+            "transitions": [
+              {
+                "on": "actions_succeeded",
+                "to": "Wander"
+              },
+              {
+                "on": "action_failed",
+                "to": "Wander"
               }
             ]
           }

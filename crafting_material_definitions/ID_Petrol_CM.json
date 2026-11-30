@@ -7,11 +7,10 @@
     "thumbnail": "mod:icons/id_petrol_cm",
     "display_name": "Petrol Can",
     "description": "Crafting material. Used for Fuel. Found in the abandoned camp, the car park, the kids' department, the showroom and the lab.\nA can of petrol. Refines into flamethrower fuel.",
-    "stackable": true,
+    "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_Petrol_SI",
     "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
-    "max_stack_size": 50,
     "storage_class": "general",
     "material_class": "liquid",
     "hold": {
@@ -42,6 +41,69 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 0,
+          "y": 3
+        },
+        {
+          "x": 1,
+          "y": 3
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.839,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 89.93,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": 0.843,
+                "y": 0.194,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

@@ -18,7 +18,6 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -33,8 +32,8 @@
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.6,
-            "y": 0.6,
+            "x": 0.4,
+            "y": 0.4,
             "z": 5.0
           }
         }
@@ -48,23 +47,10 @@
         "definition_filter": {
           "seed_offset": -1,
           "search_queries": [],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.Height.-1.Left",
-                "Tile.Offset.MazeOpening.Left"
-              ],
-              "b_not": true
-            }
-          ],
+          "tile_requirements": [],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -74,13 +60,13 @@
             "w": 1.0
           },
           "translation": {
-            "x": 0.0,
-            "y": -600.0,
+            "x": 525.0,
+            "y": 525.0,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.6,
-            "y": 0.2,
+            "x": 0.3,
+            "y": 0.3,
             "z": 5.0
           }
         }
@@ -94,23 +80,10 @@
         "definition_filter": {
           "seed_offset": -1,
           "search_queries": [],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.Height.-1.Right",
-                "Tile.Offset.MazeOpening.Right"
-              ],
-              "b_not": true
-            }
-          ],
+          "tile_requirements": [],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -120,13 +93,79 @@
             "w": 1.0
           },
           "translation": {
-            "x": 0.0,
-            "y": 600.0,
+            "x": -525.0,
+            "y": 525.0,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.6,
-            "y": 0.2,
+            "x": 0.3,
+            "y": 0.3,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -525.0,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.3,
+            "y": 0.3,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 525.0,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.3,
+            "y": 0.3,
             "z": 5.0
           }
         }
@@ -156,7 +195,6 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -166,59 +204,13 @@
             "w": 1.0
           },
           "translation": {
-            "x": 600.0,
+            "x": 525.0,
             "y": 0.0,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.2,
-            "y": 0.6,
-            "z": 5.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.Height.-1.Down",
-                "Tile.Offset.MazeOpening.Down"
-              ],
-              "b_not": true
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "furniture_definition": "FD_FloorWood",
-        "layout_definition": "LYD_Floor_MixedBiome",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": -600.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 0.2,
-            "y": 0.6,
+            "x": 0.3,
+            "y": 0.4,
             "z": 5.0
           }
         }
@@ -242,24 +234,12 @@
                 "Tile.Offset.Height.-1.Up",
                 "Tile.Offset.MazeOpening.Up"
               ],
-              "b_not": true
-            },
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.Height.-1.Right",
-                "Tile.Offset.MazeOpening.Right"
-              ],
-              "b_not": true
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -269,13 +249,13 @@
             "w": 1.0
           },
           "translation": {
-            "x": 600.0,
-            "y": 600.0,
+            "x": 525.0,
+            "y": 250.0,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.2,
-            "y": 0.2,
+            "x": 0.3,
+            "y": 0.066667,
             "z": 5.0
           }
         }
@@ -287,7 +267,7 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": -1,
+          "seed_offset": 0,
           "search_queries": [],
           "tile_requirements": [
             {
@@ -296,27 +276,15 @@
                 "value": 4
               },
               "tags": [
-                "Tile.Offset.Height.-1.Down",
-                "Tile.Offset.MazeOpening.Down"
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
               ],
-              "b_not": true
-            },
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.Height.-1.Right",
-                "Tile.Offset.MazeOpening.Right"
-              ],
-              "b_not": true
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
+          "spawn_chance_under": 0.2
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -326,70 +294,13 @@
             "w": 1.0
           },
           "translation": {
-            "x": -600.0,
-            "y": 600.0,
+            "x": 525.0,
+            "y": 136.5,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.2,
-            "y": 0.2,
-            "z": 5.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.Height.-1.Down",
-                "Tile.Offset.MazeOpening.Down"
-              ],
-              "b_not": true
-            },
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.Height.-1.Left",
-                "Tile.Offset.MazeOpening.Left"
-              ],
-              "b_not": true
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "furniture_definition": "FD_FloorWood",
-        "layout_definition": "LYD_Floor_MixedBiome",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": -600.0,
-            "y": -600.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 0.2,
-            "y": 0.2,
+            "x": 0.3,
+            "y": 0.084667,
             "z": 5.0
           }
         }
@@ -413,24 +324,12 @@
                 "Tile.Offset.Height.-1.Up",
                 "Tile.Offset.MazeOpening.Up"
               ],
-              "b_not": true
-            },
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.Height.-1.Left",
-                "Tile.Offset.MazeOpening.Left"
-              ],
-              "b_not": true
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -440,13 +339,13 @@
             "w": 1.0
           },
           "translation": {
-            "x": 600.0,
-            "y": -600.0,
+            "x": 525.0,
+            "y": -250.0,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.2,
-            "y": 0.2,
+            "x": 0.3,
+            "y": 0.066667,
             "z": 5.0
           }
         }
@@ -458,7 +357,7 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": -1,
+          "seed_offset": 0,
           "search_queries": [],
           "tile_requirements": [
             {
@@ -470,13 +369,12 @@
                 "Tile.Offset.Height.-1.Up",
                 "Tile.Offset.MazeOpening.Up"
               ],
-              "b_not": true
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
+          "spawn_chance_under": 0.2
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -486,13 +384,13 @@
             "w": 1.0
           },
           "translation": {
-            "x": 737.5,
-            "y": 600.0,
+            "x": 525.0,
+            "y": -136.5,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.016667,
-            "y": 0.2,
+            "x": 0.3,
+            "y": 0.084667,
             "z": 5.0
           }
         }
@@ -522,23 +420,22 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
-            "x": -0.0,
+            "x": 0.0,
             "y": 0.0,
-            "z": -0.7071067768845223,
-            "w": 0.7071067854885729
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
-            "x": 600.0,
-            "y": 737.5,
+            "x": 0.0,
+            "y": 525.0,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.016667,
-            "y": 0.2,
+            "x": 0.4,
+            "y": 0.3,
             "z": 5.0
           }
         }
@@ -562,29 +459,73 @@
                 "Tile.Offset.Height.-1.Right",
                 "Tile.Offset.MazeOpening.Right"
               ],
-              "b_not": true
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
-            "x": -0.0,
+            "x": 0.0,
             "y": 0.0,
-            "z": -0.7071067750158768,
-            "w": 0.7071067873572183
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
-            "x": -600.0,
-            "y": 737.5,
+            "x": -250.0,
+            "y": 525.0,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.016667,
-            "y": 0.2,
+            "x": 0.066667,
+            "y": 0.3,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -136.5,
+            "y": 525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.084667,
+            "y": 0.3,
             "z": 5.0
           }
         }
@@ -605,16 +546,15 @@
                 "value": 4
               },
               "tags": [
-                "Tile.Offset.Height.-1.Up",
-                "Tile.Offset.MazeOpening.Up"
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
               ],
-              "b_not": true
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -624,13 +564,58 @@
             "w": 1.0
           },
           "translation": {
-            "x": 737.5,
-            "y": -600.0,
+            "x": 250.0,
+            "y": 525.0,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.016667,
-            "y": 0.2,
+            "x": 0.066667,
+            "y": 0.3,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 136.5,
+            "y": 525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.084667,
+            "y": 0.3,
             "z": 5.0
           }
         }
@@ -660,7 +645,6 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -670,59 +654,13 @@
             "w": 1.0
           },
           "translation": {
-            "x": -737.5,
-            "y": -600.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 0.016667,
-            "y": 0.2,
-            "z": 5.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.Height.-1.Left",
-                "Tile.Offset.MazeOpening.Left"
-              ],
-              "b_not": true
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "furniture_definition": "FD_FloorWood",
-        "layout_definition": "LYD_Floor_MixedBiome",
-        "transform": {
-          "rotation": {
-            "x": -0.0,
+            "x": -525.0,
             "y": 0.0,
-            "z": -0.7071067750158768,
-            "w": 0.7071067873572183
-          },
-          "translation": {
-            "x": -600.0,
-            "y": -737.5,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.016667,
-            "y": 0.2,
+            "x": 0.3,
+            "y": 0.4,
             "z": 5.0
           }
         }
@@ -746,13 +684,12 @@
                 "Tile.Offset.Height.-1.Down",
                 "Tile.Offset.MazeOpening.Down"
               ],
-              "b_not": true
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -762,13 +699,148 @@
             "w": 1.0
           },
           "translation": {
-            "x": -737.5,
-            "y": 600.0,
+            "x": -525.0,
+            "y": -250.0,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.016667,
-            "y": 0.2,
+            "x": 0.3,
+            "y": 0.066667,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -525.0,
+            "y": -136.5,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.3,
+            "y": 0.084667,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -525.0,
+            "y": 250.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.3,
+            "y": 0.066667,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -525.0,
+            "y": 136.5,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.3,
+            "y": 0.084667,
             "z": 5.0
           }
         }
@@ -798,23 +870,202 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
-            "x": -0.0,
+            "x": 0.0,
             "y": 0.0,
-            "z": -0.7071067750158768,
-            "w": 0.7071067873572183
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
-            "x": 600.0,
-            "y": -737.5,
+            "x": 0.0,
+            "y": -525.0,
             "z": 0.0
           },
           "scale3_d": {
-            "x": 0.016667,
-            "y": 0.2,
+            "x": 0.4,
+            "y": 0.3,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 250.0,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.066667,
+            "y": 0.3,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 136.5,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.084667,
+            "y": 0.3,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -250.0,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.066667,
+            "y": 0.3,
+            "z": 5.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "layout_definition": "LYD_Floor_MixedBiome",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -136.5,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 0.084667,
+            "y": 0.3,
             "z": 5.0
           }
         }
@@ -843,7 +1094,6 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {
@@ -888,7 +1138,6 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorWood",
         "layout_definition": "LYD_Floor_MixedBiome",
         "transform": {
           "rotation": {

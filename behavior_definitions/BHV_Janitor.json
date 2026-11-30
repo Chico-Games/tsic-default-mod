@@ -185,7 +185,47 @@
                 "ring_min": 800,
                 "ring_max": 2500,
                 "speed_profile": "walk",
-                "origin": "$Perception.PatrolAnchor"
+                "origin": "$Perception.PatrolAnchor",
+                "legs": 2
+              }
+            ],
+            "transitions": [
+              {
+                "on": "actions_succeeded",
+                "conditions": [
+                  {
+                    "if": "chance",
+                    "p": 0.6
+                  }
+                ],
+                "to": "Mop"
+              },
+              {
+                "on": "actions_succeeded",
+                "to": "Wander"
+              }
+            ]
+          },
+          {
+            "name": "Mop",
+            "actions": [
+              {
+                "do": "play_animation",
+                "animation": "/Game/Characters/Enemies/Janitor/Animations/UE5/AM_Janitor_MopTheFloor.AM_Janitor_MopTheFloor",
+                "loop": true,
+                "floor_prop": "Mop",
+                "seconds": 9,
+                "jitter": 9
+              }
+            ],
+            "transitions": [
+              {
+                "on": "actions_succeeded",
+                "to": "Wander"
+              },
+              {
+                "on": "action_failed",
+                "to": "Wander"
               }
             ]
           }

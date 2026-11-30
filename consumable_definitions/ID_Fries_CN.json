@@ -6,7 +6,6 @@
   "properties": {
     "duration": 720.0,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "..#.#.#.#...",
       "..#.#.#.#.#.",
@@ -75,13 +74,12 @@
     "display_name": "French Fries",
     "description": "Eat: Heals 10 instantly. +22 max stamina, +3% move speed for 12 min. Fills 40 hunger. Made at the Microwave.\nCrispy fries, salted while hot. Quick, greasy and oddly motivating.",
     "thumbnail": "/Game/Items/Consumables/CookedFood/Fries/Textures/T_Thumb_Plate_Fries.T_Thumb_Plate_Fries",
-    "stackable": true,
+    "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_Fries_SI",
     "storage_class": "cold",
     "material_class": "food",
     "item_category_tag": "Entity.Inventory.Item.Category.Consumable",
-    "max_stack_size": 10,
     "hold": {
       "mirrored": true,
       "right": {
@@ -110,6 +108,27 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.8465,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 89.41,
+            "roll": 0.0
+          }
+        }
+      }
+    ]
   }
 }

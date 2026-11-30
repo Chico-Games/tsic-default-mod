@@ -1,9 +1,52 @@
 {
   "id": "FD_Car_DF",
   "asset_path": "/Game/Furniture/CarPark/Furniture/FD_Car_DF",
-  "class": "UDamageableFurnitureDefinition",
+  "class": "UStorageDefinition",
   "schema_version": 2,
   "properties": {
+    "compartments": [
+      {
+        "id": "trunk",
+        "layout": "Grid",
+        "width": 5,
+        "height": 3,
+        "accepts": [
+          "general",
+          "seed"
+        ],
+        "surface": {
+          "offset": {
+            "x": 0.0,
+            "y": -147.0,
+            "z": 56.4
+          },
+          "yaw": -90.0,
+          "width": 100.0,
+          "depth": 56.0
+        },
+        "gate": {
+          "part": "Trunk",
+          "min_open": 0.5
+        },
+        "loot": {
+          "rolls": 3,
+          "chance": 0.5,
+          "table": "LSP_CarTrunk_Container"
+        }
+      }
+    ],
+    "layer_name": "UI.Layer.GameMenu",
+    "interaction_hold_time": 0.0,
+    "interaction_prompt_text": "Open",
+    "has_static_audio": false,
+    "has_toggled_on_audio": false,
+    "has_toggled_off_audio": false,
+    "has_static_lights": false,
+    "has_toggled_on_lights": false,
+    "has_toggled_off_lights": false,
+    "has_static_vfx": false,
+    "has_toggled_on_vfx": false,
+    "has_toggled_off_vfx": false,
     "starting_health": 146,
     "furniture_armour": 2,
     "destructible_collection": "/Game/Fab/Vehicles/VOL3_RetroCars/GeometryCollections/GCS_Car_02a.GCS_Car_02a",
@@ -105,7 +148,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Fab/Vehicles/VOL3_RetroCars/Meshes/SM_Car_02a.SM_Car_02a",
+    "static_mesh": "/Game/Fab/Vehicles/VOL3_RetroCars/Rig/SM_Car02_Closed.SM_Car02_Closed",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -113,6 +156,19 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 5000
+    "world_gen_priority": 5000,
+    "open_sound": "Container.Open.Car",
+    "close_sound": "Container.Close.Car",
+    "rig": {
+      "skeletal_mesh": "/Game/Fab/Vehicles/VOL3_RetroCars/Rig/SK_Car02.SK_Car02",
+      "parts": [
+        {
+          "name": "Trunk",
+          "motion": "Hinge",
+          "range": -75.0,
+          "snaps_to_ends": true
+        }
+      ]
+    }
   }
 }

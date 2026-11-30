@@ -98,6 +98,14 @@
         }
       }
     ],
-    "shirt_material_slot_index": 1
+    "shirt_material_slot_index": 1,
+    "carried_prop": {
+      "chance": 0.25,
+      "drop_roots": ["Combat"],
+      "props": [
+        { "furniture": "FD_Chair_DF", "weight": 3, "grip_height": 0.5 },
+        { "furniture": "FD_FloorLight_TO", "weight": 1, "grip_height": 0.55, "grip_half_width": 2, "grip_stagger": 20, "grip_offset": { "x": -18.6, "y": 6.5, "z": 0 } }
+      ]
+    }
   }
 }

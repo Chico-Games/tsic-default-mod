@@ -1,0 +1,18 @@
+{
+  "id": "ID_DurhamCooler_UP",
+  "asset_path": "/Game/Items/Inventory/DurhamCooler/ID_DurhamCooler_UP",
+  "class": "UContainerUpgradeItemDefinition",
+  "schema_version": 2,
+  "properties": {
+    "thumbnail": "mod:icons/id_durhamcooler_up",
+    "display_name": "Durham Cooler",
+    "description": "Permanent upgrade. Install it from the basket to swap your cold bag for a cooler box with a 6 by 5 grid. Sold at the shopping basket vending machine.\nDurham own-brand cooler. Keeps a picnic cold for up to four hours.",
+    "stackable": false,
+    "weight": 3.0,
+    "static_item_definition": "FD_DurhamCooler_SI",
+    "item_category_tag": "Entity.Inventory.Item.Category.Misc",
+    "storage_class": "general",
+    "material_class": "plastic",
+    "upgrade": "cooler"
+  }
+}

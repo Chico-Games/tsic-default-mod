@@ -42,7 +42,7 @@
       {
         "id": "MoveBox",
         "objective": "Move the box",
-        "hint": "Hold grab on the box and walk it out of the way",
+        "hint": "Hold [key:Grab] on the box and walk it out of the way",
         "condition": "EntityMoved",
         "target": "Box",
         "distance": 90,
@@ -141,7 +141,7 @@
       {
         "id": "MoveTable",
         "objective": "Move the coffee table next to the sofa",
-        "hint": "Hold grab on the table and walk it over",
+        "hint": "Hold [key:Grab] on the table and walk it over",
         "condition": "EntityNear",
         "target": "CoffeeTable",
         "other": "BySofa",

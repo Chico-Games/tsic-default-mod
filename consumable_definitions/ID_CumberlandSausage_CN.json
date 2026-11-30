@@ -7,7 +7,6 @@
     "thumbnail": "mod:icons/id_cumberlandsausage_cn",
     "duration": 0.0,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "...######...",
       "..#......#..",
@@ -81,7 +80,7 @@
     "storage_class": "cold",
     "material_class": "food",
     "item_category_tag": "Entity.Inventory.Item.Category.Consumable",
-    "max_stack_size": 10,
+    "max_stack_size": 6,
     "hold": {
       "mirrored": true,
       "right": {
@@ -110,6 +109,133 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.9323,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 88.79,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": 0.482,
+                "y": 0.018,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.399,
+                "y": -0.635,
+                "z": 3.159
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 1.11,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.144,
+                "y": -0.609,
+                "z": 6.317
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.14,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.115,
+                "y": 0.194,
+                "z": 9.476
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 1.11,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.141,
+                "y": 0.447,
+                "z": 12.635
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.14,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.216,
+                "y": -0.282,
+                "z": 15.793
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 1.14,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

@@ -155,7 +155,32 @@
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Legs",
     "item_category_tag": "Entity.Inventory.Item.Category.Armour",
     "inventory_layout": {
-      "cells": [ { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 0, "y": 1 }, { "x": 1, "y": 1 } ]
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        }
+      ]
     },
     "storage_class": "general",
     "material_class": "wood",
@@ -187,6 +212,33 @@
         },
         "scale": 1
       }
-    }
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.5509,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 90.6,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -0.33,
+                "y": -0.038,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

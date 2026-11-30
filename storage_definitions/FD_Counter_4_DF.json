@@ -186,27 +186,6 @@
           "rotation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.7934,
-            "w": -0.6088
-          },
-          "translation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 70.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "weight": 1000
-      },
-      {
-        "local_transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
             "z": 0.866,
             "w": -0.5
           },
@@ -348,73 +327,10 @@
           }
         },
         "weight": 1000
-      },
-      {
-        "local_transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.9659,
-            "w": -0.2588
-          },
-          "translation": {
-            "x": -59.8,
-            "y": 1.4,
-            "z": 69.5
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "weight": 1000
-      },
-      {
-        "local_transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.7071,
-            "w": 0.7071
-          },
-          "translation": {
-            "x": 60.2,
-            "y": -1.6,
-            "z": 69.5
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "weight": 1000
-      },
-      {
-        "local_transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.866,
-            "w": 0.5
-          },
-          "translation": {
-            "x": 36.2,
-            "y": 1.4,
-            "z": 69.5
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "weight": 1000
       }
     ],
     "loot_position_chance": 0.3,
-    "loot_position_rolls": 4,
+    "loot_position_rolls": 3,
     "weighted_chance": 1000,
     "world_gen_priority": 7000,
     "rig": {

@@ -6,7 +6,6 @@
   "properties": {
     "duration": 60,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "............",
       "............",
@@ -82,7 +81,7 @@
     "storage_class": "general",
     "material_class": "cloth",
     "item_category_tag": "Entity.Inventory.Item.Category.Consumable",
-    "max_stack_size": 10,
+    "max_stack_size": 3,
     "hold": {
       "mirrored": true,
       "right": {
@@ -111,6 +110,65 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.9323,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 91.38,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -0.111,
+                "y": -0.029,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.151,
+                "y": 0.094,
+                "z": 6.992
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -0.77,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.12,
+                "y": -0.068,
+                "z": 13.985
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": -2.6,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }

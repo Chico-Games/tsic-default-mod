@@ -7,7 +7,6 @@
     "thumbnail": "mod:icons/id_fullenglish_cn",
     "duration": 0.0,
     "requires_consumption_slot": true,
-
     "watch_icon": [
       "..########..",
       ".#........#.",
@@ -81,7 +80,7 @@
     "storage_class": "cold",
     "material_class": "food",
     "item_category_tag": "Entity.Inventory.Item.Category.Consumable",
-    "max_stack_size": 10,
+    "max_stack_size": 5,
     "hold": {
       "mirrored": true,
       "right": {
@@ -110,6 +109,109 @@
         },
         "scale": 1
       }
-    }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.9029,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 88.51,
+            "roll": 0.0
+          },
+          "stack_poses": [
+            {
+              "location": {
+                "x": -0.26,
+                "y": -0.45,
+                "z": 0.0
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.0,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.317,
+                "y": 0.198,
+                "z": 3.251
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 2.38,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.109,
+                "y": -0.105,
+                "z": 6.501
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 0.47,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": 0.303,
+                "y": 0.096,
+                "z": 9.752
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 2.37,
+                "roll": 0.0
+              }
+            },
+            {
+              "location": {
+                "x": -0.018,
+                "y": -0.576,
+                "z": 13.002
+              },
+              "rotation": {
+                "pitch": 0.0,
+                "yaw": 1.8,
+                "roll": 0.0
+              }
+            }
+          ]
+        }
+      }
+    ]
   }
 }
