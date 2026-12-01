@@ -16,6 +16,36 @@
     },
     "random_material_overrides": [],
     "loot_positions": [],
+    "effect_hitboxes": [
+      {
+        "offset": {
+          "x": 33.0,
+          "y": 0.0,
+          "z": 175.0
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "box_size": {
+          "x": 158.0,
+          "y": 48.0,
+          "z": 175.0
+        },
+        "gameplay_effects": [],
+        "effect_interval": 1.0,
+        "team_filter": {
+          "name": "ALL_PAWNS",
+          "value": 0
+        },
+        "carry_velocity": {
+          "x": 45.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    ],
     "weighted_chance": 1000,
     "world_gen_priority": 1000,
     "gameplay_tags": [],
