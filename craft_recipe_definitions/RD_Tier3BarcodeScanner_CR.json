@@ -1,0 +1,33 @@
+{
+  "id": "RD_Tier3BarcodeScanner_CR",
+  "asset_path": "/Game/Items/Equipment/Tools/BarcodeScanner/RD_Tier3BarcodeScanner_CR",
+  "class": "UCraftRecipeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "recipe_tags": [],
+    "input": [
+      {
+        "key": "ID_TVHeadCore_CM",
+        "value": 1
+      },
+      {
+        "key": "ID_CircuitBoard_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 2
+      }
+    ],
+    "output": [
+      {
+        "key": "ID_Tier3BarcodeScanner_EQ",
+        "value": 1
+      }
+    ],
+    "duration": 8.0,
+    "stations": [
+      "Station.CheckoutCounter"
+    ]
+  }
+}

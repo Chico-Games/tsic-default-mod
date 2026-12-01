@@ -13,6 +13,22 @@
     ],
     "constructable_item_to_grant": "ID_StairRailing_Glass_CI",
     "deconstruction_tier": 2,
+    "catalogue_type": "Fixtures",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_PlasticSheet_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 2
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -59,7 +75,7 @@
         "rotation": {
           "pitch": 0,
           "yaw": 0,
-          "roll": -0
+          "roll": 0
         },
         "box_size": {
           "x": 20,
@@ -76,7 +92,7 @@
         "rotation": {
           "pitch": 0,
           "yaw": 0,
-          "roll": -0
+          "roll": 0
         },
         "box_size": {
           "x": 30,
@@ -128,7 +144,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Shared/Meshes/SM_MERGED_BP_Smart_Railing_C_1.SM_MERGED_BP_Smart_Railing_C_1",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_MERGED_BP_Smart_Railing_C_1/SM_MERGED_BP_Smart_Railing_C_1_FP.SM_MERGED_BP_Smart_Railing_C_1_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -136,6 +152,117 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 9000
+    "world_gen_priority": 9000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_MERGED_BP_Smart_Railing_C_1/T_MERGED_BP_Smart_Railing_C_1_FP_Pos.T_MERGED_BP_Smart_Railing_C_1_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_MERGED_BP_Smart_Railing_C_1/T_MERGED_BP_Smart_Railing_C_1_FP_Rot.T_MERGED_BP_Smart_Railing_C_1_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_MERGED_BP_Smart_Railing_C_1/MI_MERGED_BP_Smart_Railing_C_1_FP_0.MI_MERGED_BP_Smart_Railing_C_1_FP_0",
+        "/Game/Furniture/FlatPack/SM_MERGED_BP_Smart_Railing_C_1/MI_MERGED_BP_Smart_Railing_C_1_FP_1.MI_MERGED_BP_Smart_Railing_C_1_FP_1",
+        "/Game/Furniture/FlatPack/SM_MERGED_BP_Smart_Railing_C_1/MI_MERGED_BP_Smart_Railing_C_1_FP_2.MI_MERGED_BP_Smart_Railing_C_1_FP_2",
+        "/Game/Furniture/FlatPack/SM_MERGED_BP_Smart_Railing_C_1/MI_MERGED_BP_Smart_Railing_C_1_FP_3.MI_MERGED_BP_Smart_Railing_C_1_FP_3",
+        "/Game/Furniture/FlatPack/SM_MERGED_BP_Smart_Railing_C_1/MI_MERGED_BP_Smart_Railing_C_1_FP_4.MI_MERGED_BP_Smart_Railing_C_1_FP_4"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": 0.0
+      },
+      "box_width": 199.27,
+      "box_depth": 135.85,
+      "box_height": 21.89,
+      "box_board": 1.22,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 142.0,
+      "screws": [
+        {
+          "seat": {
+            "x": -70.312,
+            "y": -0.0,
+            "z": 103.224
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 80.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 8.12,
+          "scale": 2.0311109754774304,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 70.312,
+            "y": -0.0,
+            "z": 228.5
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 111.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 8.12,
+          "scale": 2.0311109754774304,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": -70.312,
+            "y": -0.0,
+            "z": 99.9
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 96.0,
+          "tap_frames": 10.0,
+          "scale": 2.0311109754774304
+        },
+        {
+          "at": {
+            "x": 70.312,
+            "y": -0.0,
+            "z": 225.9
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 96.0,
+          "tap_frames": 10.0,
+          "scale": 2.0311109754774304
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

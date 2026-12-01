@@ -135,6 +135,26 @@
     ],
     "effect_hitboxes": [],
     "deconstruction_tier": 3,
+    "catalogue_type": "Production Machines",
+    "scan_level": 3,
+    "build_cost": [
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 9
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 12
+      },
+      {
+        "key": "ID_CircuitBoard_CM",
+        "value": 5
+      },
+      {
+        "key": "ID_ExtensionCord_CM",
+        "value": 5
+      }
+    ],
     "building_base": {
       "rotation": {
         "x": 0,
@@ -160,7 +180,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/ScientificDevices/Meshes/SM_ChemicalContainer01.SM_ChemicalContainer01",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_ChemicalContainer01/SM_ChemicalContainer01_FP.SM_ChemicalContainer01_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -239,6 +259,45 @@
         "action_label": "Craft",
         "working_sound": "toggled_on_audio"
       }
+    },
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_ChemicalContainer01/T_ChemicalContainer01_FP_Pos.T_ChemicalContainer01_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_ChemicalContainer01/T_ChemicalContainer01_FP_Rot.T_ChemicalContainer01_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_ChemicalContainer01/MI_ChemicalContainer01_FP_0.MI_ChemicalContainer01_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": -0.3
+      },
+      "box_width": 154.56,
+      "box_depth": 154.56,
+      "box_height": 144.85,
+      "box_board": 0.85,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 126.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
     }
   }
 }

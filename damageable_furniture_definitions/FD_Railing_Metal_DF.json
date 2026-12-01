@@ -11,6 +11,22 @@
     ],
     "constructable_item_to_grant": "ID_Railing_Metal_CI",
     "deconstruction_tier": 2,
+    "catalogue_type": "Fixtures",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 1
+      }
+    ],
     "blocking_collision_boxes": [],
     "support_collision_boxes": [
       {
@@ -57,7 +73,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Checkout/Meshes/SM_Rail_A.SM_Rail_A",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Rail_A/SM_Rail_A_FP.SM_Rail_A_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -82,6 +98,312 @@
     ],
     "release_angular_damping": 0.05000000074505806,
     "release_linear_damping": 0.009999999776482582,
-    "restitution": 0.30000001192092896
+    "restitution": 0.30000001192092896,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Rail_A/T_Rail_A_FP_Pos.T_Rail_A_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Rail_A/T_Rail_A_FP_Rot.T_Rail_A_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Rail_A/MI_Rail_A_FP_0.MI_Rail_A_FP_0",
+        "/Game/Furniture/FlatPack/SM_Rail_A/MI_Rail_A_FP_1.MI_Rail_A_FP_1"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": -0.0
+      },
+      "box_width": 149.16,
+      "box_depth": 9.87,
+      "box_height": 39.36,
+      "box_board": 0.87,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 142.0,
+      "screws": [
+        {
+          "seat": {
+            "x": 80.831,
+            "y": 0.0,
+            "z": 14.249
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 77.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.83,
+          "scale": 1.4569677776760526,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -80.831,
+            "y": 0.0,
+            "z": 14.249
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 81.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.83,
+          "scale": 1.4569677776760526,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -78.33,
+            "y": -0.0,
+            "z": 76.621
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 81.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.83,
+          "scale": 1.4569677776760526,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 78.33,
+            "y": -0.0,
+            "z": 76.621
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 94.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.83,
+          "scale": 1.4569677776760526,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 80.831,
+            "y": 0.0,
+            "z": 54.827
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 108.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.83,
+          "scale": 1.4569677776760526,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -80.831,
+            "y": 0.0,
+            "z": 54.827
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.83,
+          "scale": 1.4569677776760526,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 79.383,
+            "y": 0.0,
+            "z": 75.553
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.83,
+          "scale": 1.4569677776760526,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -79.383,
+            "y": 0.0,
+            "z": 75.553
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.83,
+          "scale": 1.4569677776760526,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": 73.279,
+            "y": 0.0,
+            "z": 14.249
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 61.0,
+          "tap_frames": 10.0,
+          "scale": 1.4569677776760526
+        },
+        {
+          "at": {
+            "x": -73.279,
+            "y": 0.0,
+            "z": 14.249
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 64.0,
+          "tap_frames": 10.0,
+          "scale": 1.4569677776760526
+        },
+        {
+          "at": {
+            "x": -78.33,
+            "y": -0.0,
+            "z": 70.34
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 112.0,
+          "tap_frames": 10.0,
+          "scale": 1.4569677776760526
+        },
+        {
+          "at": {
+            "x": 78.33,
+            "y": -0.0,
+            "z": 70.34
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 112.0,
+          "tap_frames": 10.0,
+          "scale": 1.4569677776760526
+        },
+        {
+          "at": {
+            "x": 73.279,
+            "y": 0.0,
+            "z": 54.827
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 93.0,
+          "tap_frames": 10.0,
+          "scale": 1.4569677776760526
+        },
+        {
+          "at": {
+            "x": -73.279,
+            "y": 0.0,
+            "z": 54.827
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 91.0,
+          "tap_frames": 10.0,
+          "scale": 1.4569677776760526
+        },
+        {
+          "at": {
+            "x": 73.279,
+            "y": 0.0,
+            "z": 75.553
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 115.0,
+          "tap_frames": 10.0,
+          "scale": 1.4569677776760526
+        },
+        {
+          "at": {
+            "x": -73.279,
+            "y": 0.0,
+            "z": 75.553
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 115.0,
+          "tap_frames": 10.0,
+          "scale": 1.4569677776760526
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

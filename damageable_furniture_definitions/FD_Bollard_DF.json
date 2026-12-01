@@ -13,6 +13,22 @@
     ],
     "constructable_item_to_grant": "ID_Bollard_CI",
     "deconstruction_tier": 2,
+    "catalogue_type": "Fixtures",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 1
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -89,7 +105,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/CarPark/Meshes/SM_Bollard_01a.SM_Bollard_01a",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Bollard_01a/SM_Bollard_01a_FP.SM_Bollard_01a_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -97,6 +113,80 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 4000
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Bollard_01a/T_Bollard_01a_FP_Pos.T_Bollard_01a_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Bollard_01a/T_Bollard_01a_FP_Rot.T_Bollard_01a_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Bollard_01a/MI_Bollard_01a_FP_0.MI_Bollard_01a_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": 0.022
+      },
+      "box_width": 30.69,
+      "box_depth": 86.87,
+      "box_height": 28.43,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 138.0,
+      "screws": [
+        {
+          "seat": {
+            "x": 0.058,
+            "y": -0.045,
+            "z": 0.022
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -1.0
+          },
+          "start_frame": 105.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": 0.058,
+            "y": -0.045,
+            "z": 7.361
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": 1.0
+          },
+          "start_frame": 84.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

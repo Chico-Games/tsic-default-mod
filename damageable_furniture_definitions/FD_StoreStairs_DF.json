@@ -10,6 +10,22 @@
     ],
     "constructable_item_to_grant": "ID_StoreStairs_CI",
     "deconstruction_tier": 2,
+    "catalogue_type": "Stairs",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_ConcreteBrick_CM",
+        "value": 9
+      },
+      {
+        "key": "ID_ConcreteBag_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 5
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -72,7 +88,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Fab/Straight_Staircase_V3_-_Wooden_Interior_Stairs/source/StaticMeshes/SM_StoreStairs.SM_StoreStairs",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_StoreStairs/SM_StoreStairs_FP.SM_StoreStairs_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -93,6 +109,45 @@
     "gameplay_tags": [],
     "release_angular_damping": 0.05000000074505806,
     "release_linear_damping": 0.009999999776482582,
-    "restitution": 0.30000001192092896
+    "restitution": 0.30000001192092896,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_StoreStairs/T_StoreStairs_FP_Pos.T_StoreStairs_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_StoreStairs/T_StoreStairs_FP_Rot.T_StoreStairs_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_StoreStairs/MI_StoreStairs_FP_0.MI_StoreStairs_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": 0.0
+      },
+      "box_width": 247.67,
+      "box_depth": 496.07,
+      "box_height": 61.71,
+      "box_board": 2.67,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 129.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

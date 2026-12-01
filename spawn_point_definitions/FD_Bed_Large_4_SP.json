@@ -188,6 +188,18 @@
     ],
     "constructable_item_to_grant": "ID_Bed_Large_4_CI",
     "deconstruction_tier": 1,
+    "catalogue_type": "Beds",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_UpholsteryFabric_CM",
+        "value": 2
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -303,7 +315,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Beds/Meshes/SM_Kari_Bed.SM_Kari_Bed",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Kari_Bed/SM_Kari_Bed_FP.SM_Kari_Bed_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -311,6 +323,116 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 1000
+    "world_gen_priority": 1000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Kari_Bed/T_Kari_Bed_FP_Pos.T_Kari_Bed_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Kari_Bed/T_Kari_Bed_FP_Rot.T_Kari_Bed_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Kari_Bed/MI_Kari_Bed_FP_0.MI_Kari_Bed_FP_0",
+        "/Game/Furniture/FlatPack/SM_Kari_Bed/MI_Kari_Bed_FP_1.MI_Kari_Bed_FP_1",
+        "/Game/Furniture/FlatPack/SM_Kari_Bed/MI_Kari_Bed_FP_2.MI_Kari_Bed_FP_2",
+        "/Game/Furniture/FlatPack/SM_Kari_Bed/MI_Kari_Bed_FP_3.MI_Kari_Bed_FP_3"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.006,
+        "y": -0.037,
+        "z": -5.917
+      },
+      "box_width": 222.23,
+      "box_depth": 222.93,
+      "box_height": 37.57,
+      "box_board": 1.18,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 117.0,
+      "screws": [
+        {
+          "seat": {
+            "x": 0.011,
+            "y": -96.871,
+            "z": 33.859
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 77.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 7.84,
+          "scale": 1.960235701666938,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 0.157,
+            "y": -96.871,
+            "z": 33.859
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 84.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 7.84,
+          "scale": 1.960235701666938,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": 0.234,
+            "y": -96.871,
+            "z": 33.859
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 79.0,
+          "tap_frames": 10.0,
+          "scale": 1.960235701666938
+        },
+        {
+          "at": {
+            "x": -0.065,
+            "y": -96.871,
+            "z": 33.859
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 68.0,
+          "tap_frames": 10.0,
+          "scale": 1.960235701666938
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

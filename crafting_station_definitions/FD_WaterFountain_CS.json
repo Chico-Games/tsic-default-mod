@@ -19,6 +19,26 @@
       "LD_VendingMachine"
     ],
     "deconstruction_tier": 2,
+    "catalogue_type": "Crafting Tables",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_CircuitBoard_CM",
+        "value": 1
+      },
+      {
+        "key": "ID_ExtensionCord_CM",
+        "value": 1
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {

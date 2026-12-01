@@ -18,10 +18,22 @@
                   { "widget": "image", "slot": { "anchor": "center" },
                     "bind": { "source": "\"item:{item.ItemId}\"", "size": "'40,40'" } },
                   { "widget": "text", "style": "hud.slot.count", "slot": { "anchor": "bottom-right", "offset": [-4, -3] },
-                    "bind": { "text": "item.Count", "visible": "item.Count > 1" } }
+                    "bind": { "text": "item.Count", "visible": "item.bAlwaysShowCount ? true : item.Count > 1" } }
                 ] } },
             { "id": "build-carousel-name", "widget": "text", "style": "hud.hotbar.caption", "slot": { "padding": [0, 6, 0, 0] },
-              "bind": { "text": "UI.Construction.Carousel.SelectedName" } }
+              "bind": { "text": "UI.Construction.Carousel.SelectedName" } },
+            { "id": "build-carousel-costs", "widget": "list", "layout": "vertical", "style": "list", "selectable": false, "row_key": "ItemId", "slot": { "align": "left", "padding": [0, 4, 0, 0] },
+              "bind": { "items": "UI.Construction.Carousel.Costs" },
+              "template": { "widget": "panel", "layout": "horizontal", "gap": 6, "slot": { "align": "left", "padding": [0, 1, 0, 1] },
+                "children": [
+                  { "widget": "image", "slot": { "valign": "center" },
+                    "bind": { "source": "\"item:{item.ItemId}\"", "size": "'20,20'" } },
+                  { "widget": "text", "slot": { "valign": "center" },
+                    "bind": { "text": "\"{item.Owned}/{item.Needed}\"",
+                              "style": "item.bNone ? 'hud.build.cost.count.none' : (item.bShort ? 'hud.build.cost.count.short' : 'hud.build.cost.count')" } },
+                  { "widget": "text", "style": "hud.build.cost.name", "slot": { "valign": "center" },
+                    "bind": { "text": "item.DisplayName" } }
+                ] } }
           ] }
       ]
     }

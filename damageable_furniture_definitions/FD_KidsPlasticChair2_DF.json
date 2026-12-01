@@ -13,6 +13,18 @@
     ],
     "constructable_item_to_grant": "ID_KidsPlasticChair2_CI",
     "deconstruction_tier": 1,
+    "catalogue_type": "Seating",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_PlasticScrap_CM",
+        "value": 1
+      },
+      {
+        "key": "ID_PlasticSheet_CM",
+        "value": 1
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {

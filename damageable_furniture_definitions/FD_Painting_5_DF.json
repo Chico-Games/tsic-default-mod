@@ -11,6 +11,18 @@
     "loot_dropped_on_death": [],
     "constructable_item_to_grant": "ID_Painting_5_CI",
     "deconstruction_tier": 1,
+    "catalogue_type": "Decor",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_PaperReceipt_CM",
+        "value": 1
+      },
+      {
+        "key": "ID_Tape_CM",
+        "value": 1
+      }
+    ],
     "blocking_collision_boxes": [],
     "support_collision_boxes": [
       {
@@ -79,7 +91,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/PaintingsPosters/Meshes/SM_Painting_Middle.SM_Painting_Middle",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Painting_Middle/SM_Painting_Middle_FP.SM_Painting_Middle_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -87,6 +99,47 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 3000
+    "world_gen_priority": 3000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Painting_Middle/T_Painting_Middle_FP_Pos.T_Painting_Middle_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Painting_Middle/T_Painting_Middle_FP_Rot.T_Painting_Middle_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Painting_Middle/MI_Painting_Middle_FP_0.MI_Painting_Middle_FP_0",
+        "/Game/Furniture/FlatPack/SM_Painting_Middle/MI_Painting_Middle_FP_1.MI_Painting_Middle_FP_1",
+        "/Game/Furniture/FlatPack/SM_Painting_Middle/MI_Painting_Middle_FP_2.MI_Painting_Middle_FP_2"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": -0.0
+      },
+      "box_width": 62.37,
+      "box_depth": 52.25,
+      "box_height": 4.7,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 90.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

@@ -13,6 +13,18 @@
     ],
     "constructable_item_to_grant": "ID_Chair_12_CI",
     "deconstruction_tier": 1,
+    "catalogue_type": "Seating",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_WoodenDowel_CM",
+        "value": 1
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -97,7 +109,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/MidcenturyCombo/Midcentury_VOL2/Meshes/SM_Barstool_01e.SM_Barstool_01e",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Barstool_01e/SM_Barstool_01e_FP.SM_Barstool_01e_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -105,6 +117,582 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 5000
+    "world_gen_priority": 5000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Barstool_01e/T_Barstool_01e_FP_Pos.T_Barstool_01e_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Barstool_01e/T_Barstool_01e_FP_Rot.T_Barstool_01e_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Barstool_01e/MI_Barstool_01e_FP_0.MI_Barstool_01e_FP_0",
+        "/Game/Furniture/FlatPack/SM_Barstool_01e/MI_Barstool_01e_FP_1.MI_Barstool_01e_FP_1"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.096,
+        "z": 0.379
+      },
+      "box_width": 39.97,
+      "box_depth": 75.04,
+      "box_height": 30.49,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 142.0,
+      "screws": [
+        {
+          "seat": {
+            "x": 16.804,
+            "y": 15.75,
+            "z": 30.034
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 63.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -16.837,
+            "y": 15.75,
+            "z": 30.034
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 67.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 16.726,
+            "y": -14.849,
+            "z": 30.213
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 65.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -16.2,
+            "y": -14.849,
+            "z": 30.213
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 69.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -14.924,
+            "y": -16.343,
+            "z": 30.997
+          },
+          "out": {
+            "x": 0.0,
+            "y": -1.0,
+            "z": 0.0
+          },
+          "start_frame": 71.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -14.924,
+            "y": 17.807,
+            "z": 30.997
+          },
+          "out": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "start_frame": 75.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 15.346,
+            "y": -16.176,
+            "z": 31.053
+          },
+          "out": {
+            "x": 0.0,
+            "y": -1.0,
+            "z": 0.0
+          },
+          "start_frame": 82.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 15.346,
+            "y": 17.237,
+            "z": 31.053
+          },
+          "out": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "start_frame": 86.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 14.755,
+            "y": 13.728,
+            "z": 74.079
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 86.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -14.755,
+            "y": 14.249,
+            "z": 73.919
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 106.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 13.907,
+            "y": 13.169,
+            "z": 70.493
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -13.416,
+            "y": 13.169,
+            "z": 70.493
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 13.773,
+            "y": -11.02,
+            "z": 69.6
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -13.278,
+            "y": -11.02,
+            "z": 69.6
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -15.28,
+            "y": 13.366,
+            "z": 74.127
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 3.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 15.571,
+            "y": 13.366,
+            "z": 74.127
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 3.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -15.28,
+            "y": -10.633,
+            "z": 73.545
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 3.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 15.571,
+            "y": -10.633,
+            "z": 73.545
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 3.0,
+          "scale": 1.0,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": 14.36,
+            "y": 15.75,
+            "z": 30.034
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 81.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -15.223,
+            "y": 15.75,
+            "z": 30.034
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 101.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 14.76,
+            "y": -14.849,
+            "z": 30.213
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 98.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -14.822,
+            "y": -14.849,
+            "z": 30.213
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 85.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -14.924,
+            "y": -13.414,
+            "z": 30.997
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 1.0,
+            "z": -0.0
+          },
+          "start_frame": 85.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -14.924,
+            "y": 15.592,
+            "z": 30.997
+          },
+          "axis": {
+            "x": -0.0,
+            "y": -1.0,
+            "z": -0.0
+          },
+          "start_frame": 101.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 15.346,
+            "y": -13.393,
+            "z": 31.053
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 1.0,
+            "z": -0.0
+          },
+          "start_frame": 98.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 15.346,
+            "y": 15.614,
+            "z": 31.053
+          },
+          "axis": {
+            "x": -0.0,
+            "y": -1.0,
+            "z": -0.0
+          },
+          "start_frame": 81.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 14.755,
+            "y": 13.728,
+            "z": 72.918
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 120.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -14.755,
+            "y": 14.249,
+            "z": 73.21
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 120.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 13.23,
+            "y": 13.169,
+            "z": 70.493
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 117.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -12.226,
+            "y": 13.169,
+            "z": 70.493
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 117.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 12.679,
+            "y": -11.02,
+            "z": 69.6
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 117.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -11.675,
+            "y": -11.02,
+            "z": 69.6
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 117.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

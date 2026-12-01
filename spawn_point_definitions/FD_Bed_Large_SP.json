@@ -186,6 +186,18 @@
     "loot_dropped_on_death": [],
     "constructable_item_to_grant": "ID_Bed_Large_CI",
     "deconstruction_tier": 1,
+    "catalogue_type": "Beds",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_UpholsteryFabric_CM",
+        "value": 2
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -267,7 +279,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Beds/Meshes/SM_Bed.SM_Bed",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Bed/SM_Bed_FP.SM_Bed_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -275,6 +287,117 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 1000
+    "world_gen_priority": 1000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Bed/T_Bed_FP_Pos.T_Bed_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Bed/T_Bed_FP_Rot.T_Bed_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Bed/MI_Bed_FP_0.MI_Bed_FP_0",
+        "/Game/Furniture/FlatPack/SM_Bed/MI_Bed_FP_1.MI_Bed_FP_1",
+        "/Game/Furniture/FlatPack/SM_Bed/MI_Bed_FP_2.MI_Bed_FP_2",
+        "/Game/Furniture/FlatPack/SM_Bed/MI_Bed_FP_3.MI_Bed_FP_3",
+        "/Game/Furniture/FlatPack/SM_Bed/MI_Bed_FP_4.MI_Bed_FP_4"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": -0.0
+      },
+      "box_width": 182.94,
+      "box_depth": 205.9,
+      "box_height": 33.48,
+      "box_board": 1.09,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 122.0,
+      "screws": [
+        {
+          "seat": {
+            "x": 69.48,
+            "y": -99.541,
+            "z": 9.711
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 66.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 7.24,
+          "scale": 1.8089260525173612,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -80.281,
+            "y": -99.541,
+            "z": 9.711
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 70.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 7.24,
+          "scale": 1.8089260525173612,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": 50.479,
+            "y": -99.541,
+            "z": 9.711
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 96.0,
+          "tap_frames": 10.0,
+          "scale": 1.8089260525173612
+        },
+        {
+          "at": {
+            "x": -61.28,
+            "y": -99.541,
+            "z": 9.711
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 54.0,
+          "tap_frames": 10.0,
+          "scale": 1.8089260525173612
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

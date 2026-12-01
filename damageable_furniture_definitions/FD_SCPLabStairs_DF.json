@@ -10,6 +10,22 @@
     ],
     "constructable_item_to_grant": "ID_SCPLabStairs_CI",
     "deconstruction_tier": 3,
+    "catalogue_type": "Stairs",
+    "scan_level": 3,
+    "build_cost": [
+      {
+        "key": "ID_ConcreteBrick_CM",
+        "value": 12
+      },
+      {
+        "key": "ID_ConcreteBag_CM",
+        "value": 5
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 6
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {

@@ -51,6 +51,22 @@
     "destructible_collection": "/Game/Furniture/MidCentury/GeometryCollections/GCS_Shelf02_Closed.GCS_Shelf02_Closed",
     "loot_dropped_on_death": [],
     "deconstruction_tier": 1,
+    "catalogue_type": "Storage",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 4
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_CornerBracket_CM",
+        "value": 2
+      }
+    ],
     "constructable_item_to_grant": "ID_Bookcase_3_CI",
     "building_base": {
       "rotation": {

@@ -44,6 +44,22 @@
     "starting_health": 150.0,
     "loot_dropped_on_death": [],
     "deconstruction_tier": 1,
+    "catalogue_type": "Storage",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 1
+      }
+    ],
     "constructable_item_to_grant": "ID_BikeRack_CI",
     "upgrade_recipe": null,
     "building_base": {
@@ -71,7 +87,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/MidCentury/BikeRack/Meshes/SM_BikeRack.SM_BikeRack",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_BikeRack/SM_BikeRack_FP.SM_BikeRack_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -142,6 +158,119 @@
         "yaw": -90,
         "roll": 0
       }
+    },
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_BikeRack/T_BikeRack_FP_Pos.T_BikeRack_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_BikeRack/T_BikeRack_FP_Rot.T_BikeRack_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_BikeRack/MI_BikeRack_FP_0.MI_BikeRack_FP_0",
+        "/Game/Furniture/FlatPack/SM_BikeRack/MI_BikeRack_FP_1.MI_BikeRack_FP_1"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": -0.0
+      },
+      "box_width": 66.4,
+      "box_depth": 36.4,
+      "box_height": 22.3,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 127.0,
+      "screws": [
+        {
+          "seat": {
+            "x": -28.5,
+            "y": 13.5,
+            "z": 12.5
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 88.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 3.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 28.5,
+            "y": 13.5,
+            "z": 12.5
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 90.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 3.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -28.5,
+            "y": -13.5,
+            "z": 12.5
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 92.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 3.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 28.5,
+            "y": -13.5,
+            "z": 12.5
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 94.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 3.0,
+          "scale": 1.0,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
     }
   }
 }

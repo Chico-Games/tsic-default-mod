@@ -188,6 +188,18 @@
     ],
     "constructable_item_to_grant": "ID_Bed_Large_2_CI",
     "deconstruction_tier": 1,
+    "catalogue_type": "Beds",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_UpholsteryFabric_CM",
+        "value": 2
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {

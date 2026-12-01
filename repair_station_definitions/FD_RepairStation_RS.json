@@ -22,6 +22,26 @@
     ],
     "constructable_item_to_grant": "ID_RepairStation_CI",
     "deconstruction_tier": 2,
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 7
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 9
+      },
+      {
+        "key": "ID_CircuitBoard_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_ExtensionCord_CM",
+        "value": 3
+      }
+    ],
+    "catalogue_type": "Crafting Tables",
     "building_base": {
       "rotation": {
         "x": 0.0,

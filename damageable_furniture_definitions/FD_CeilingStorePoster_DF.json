@@ -41,7 +41,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/StorePosters/Meshes/SM_Giga16x9.SM_Giga16x9",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Giga16x9/SM_Giga16x9_FP.SM_Giga16x9_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -67,6 +67,45 @@
     ],
     "release_angular_damping": 0.05000000074505806,
     "release_linear_damping": 0.009999999776482582,
-    "restitution": 0.30000001192092896
+    "restitution": 0.30000001192092896,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Giga16x9/T_Giga16x9_FP_Pos.T_Giga16x9_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Giga16x9/T_Giga16x9_FP_Rot.T_Giga16x9_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Giga16x9/MI_Giga16x9_FP_0.MI_Giga16x9_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.081,
+        "z": 0.03
+      },
+      "box_width": 128.8,
+      "box_depth": 16.4,
+      "box_height": 73.5,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 66.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

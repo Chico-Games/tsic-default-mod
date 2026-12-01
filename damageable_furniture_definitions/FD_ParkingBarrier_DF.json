@@ -13,6 +13,22 @@
     ],
     "constructable_item_to_grant": "ID_ParkingBarrier_CI",
     "deconstruction_tier": 2,
+    "catalogue_type": "Fixtures",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 1
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -89,7 +105,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/CarPark/Meshes/SM_ParkingBarrier_01a.SM_ParkingBarrier_01a",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_ParkingBarrier_01a/SM_ParkingBarrier_01a_FP.SM_ParkingBarrier_01a_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -97,6 +113,45 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 4000
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_ParkingBarrier_01a/T_ParkingBarrier_01a_FP_Pos.T_ParkingBarrier_01a_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_ParkingBarrier_01a/T_ParkingBarrier_01a_FP_Rot.T_ParkingBarrier_01a_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_ParkingBarrier_01a/MI_ParkingBarrier_01a_FP_0.MI_ParkingBarrier_01a_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": -3.106,
+        "y": -112.574,
+        "z": 0.01
+      },
+      "box_width": 40.66,
+      "box_depth": 263.67,
+      "box_height": 36.69,
+      "box_board": 1.4,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 106.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

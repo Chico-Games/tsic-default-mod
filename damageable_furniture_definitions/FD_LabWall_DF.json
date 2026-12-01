@@ -89,7 +89,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Walls/Meshes/SM_LabWall.SM_LabWall",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_LabWall/SM_LabWall_FP.SM_LabWall_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -97,6 +97,47 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 9000
+    "world_gen_priority": 9000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_LabWall/T_LabWall_FP_Pos.T_LabWall_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_LabWall/T_LabWall_FP_Rot.T_LabWall_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_LabWall/MI_LabWall_FP_0.MI_LabWall_FP_0",
+        "/Game/Furniture/FlatPack/SM_LabWall/MI_LabWall_FP_1.MI_LabWall_FP_1",
+        "/Game/Furniture/FlatPack/SM_LabWall/MI_LabWall_FP_2.MI_LabWall_FP_2"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 12.5,
+        "y": 150.0,
+        "z": 0.0
+      },
+      "box_width": 27.4,
+      "box_depth": 302.4,
+      "box_height": 352.4,
+      "box_board": 2.67,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 103.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

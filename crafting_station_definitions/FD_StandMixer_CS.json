@@ -20,6 +20,26 @@
       "LD_CraftingBenchTierOneLoot"
     ],
     "deconstruction_tier": 1,
+    "catalogue_type": "Crafting Tables",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 4
+      },
+      {
+        "key": "ID_CircuitBoard_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_ExtensionCord_CM",
+        "value": 2
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -100,7 +120,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/MidcenturyCombo/Midcentury_VOL3/Meshes/SM_Mixer_01a.SM_Mixer_01a",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Mixer_01a/SM_Mixer_01a_FP.SM_Mixer_01a_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -171,6 +191,45 @@
         "y": 1.0,
         "z": 0.0
       }
+    },
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Mixer_01a/T_Mixer_01a_FP_Pos.T_Mixer_01a_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Mixer_01a/T_Mixer_01a_FP_Rot.T_Mixer_01a_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Mixer_01a/MI_Mixer_01a_FP_0.MI_Mixer_01a_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": -2.407,
+        "y": -0.0,
+        "z": -0.001
+      },
+      "box_width": 30.93,
+      "box_depth": 20.09,
+      "box_height": 37.69,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 100.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
     }
   }
 }

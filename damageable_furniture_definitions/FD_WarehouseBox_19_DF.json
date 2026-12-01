@@ -13,6 +13,18 @@
     ],
     "constructable_item_to_grant": "ID_WarehouseBox_19_CI",
     "deconstruction_tier": 3,
+    "catalogue_type": "Warehouse",
+    "scan_level": 3,
+    "build_cost": [
+      {
+        "key": "ID_PaperReceipt_CM",
+        "value": 5
+      },
+      {
+        "key": "ID_Tape_CM",
+        "value": 3
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {

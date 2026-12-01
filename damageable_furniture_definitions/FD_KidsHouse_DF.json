@@ -13,6 +13,18 @@
     ],
     "constructable_item_to_grant": "ID_KidsHouse_CI",
     "deconstruction_tier": 2,
+    "catalogue_type": "Decor",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_PlasticScrap_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_PlasticSheet_CM",
+        "value": 2
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -161,7 +173,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Kids/Meshes/SM_House_1.SM_House_1",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_House_1/SM_House_1_FP.SM_House_1_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -169,6 +181,54 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 4000
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_House_1/T_House_1_FP_Pos.T_House_1_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_House_1/T_House_1_FP_Rot.T_House_1_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_House_1/MI_House_1_FP_0.MI_House_1_FP_0",
+        "/Game/Furniture/FlatPack/SM_House_1/MI_House_1_FP_1.MI_House_1_FP_1",
+        "/Game/Furniture/FlatPack/SM_House_1/MI_House_1_FP_2.MI_House_1_FP_2",
+        "/Game/Furniture/FlatPack/SM_House_1/MI_House_1_FP_3.MI_House_1_FP_3",
+        "/Game/Furniture/FlatPack/SM_House_1/MI_House_1_FP_4.MI_House_1_FP_4",
+        "/Game/Furniture/FlatPack/SM_House_1/MI_House_1_FP_5.MI_House_1_FP_5",
+        "/Game/Furniture/FlatPack/SM_House_1/MI_House_1_FP_6.MI_House_1_FP_6",
+        "/Game/Furniture/FlatPack/SM_House_1/MI_House_1_FP_7.MI_House_1_FP_7",
+        "/Game/Furniture/FlatPack/SM_House_1/MI_House_1_FP_8.MI_House_1_FP_8",
+        "/Game/Furniture/FlatPack/SM_House_1/MI_House_1_FP_9.MI_House_1_FP_9"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.127,
+        "y": -0.002,
+        "z": -0.003
+      },
+      "box_width": 134.04,
+      "box_depth": 121.27,
+      "box_height": 69.03,
+      "box_board": 1.0,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 117.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

@@ -209,6 +209,22 @@
     "destruction_impulse_strength": 0,
     "loot_dropped_on_death": [],
     "deconstruction_tier": 2,
+    "catalogue_type": "Storage",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 5
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_CornerBracket_CM",
+        "value": 2
+      }
+    ],
     "constructable_item_to_grant": "ID_Shelf_Double_CI",
     "blocking_collision_boxes": [
       {

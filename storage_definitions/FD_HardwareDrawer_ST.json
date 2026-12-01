@@ -78,6 +78,22 @@
     "destructible_collection": "/Game/Furniture/HardwareDrawer/GeometryCollections/GCS_HardwareDrawer_Closed.GCS_HardwareDrawer_Closed",
     "loot_dropped_on_death": [],
     "deconstruction_tier": 1,
+    "catalogue_type": "Storage",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 1
+      }
+    ],
     "constructable_item_to_grant": "ID_HardwareDrawer_CI",
     "upgrade_recipe": null,
     "building_base": {

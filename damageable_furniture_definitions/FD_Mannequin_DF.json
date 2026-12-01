@@ -13,6 +13,18 @@
     ],
     "constructable_item_to_grant": "ID_Mannequin_CI",
     "deconstruction_tier": 1,
+    "catalogue_type": "Decor",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_PlasticScrap_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_PlasticSheet_CM",
+        "value": 1
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -181,7 +193,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Mannequins/Meshes/SM_HurtMannequin.SM_HurtMannequin",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_HurtMannequin/SM_HurtMannequin_FP.SM_HurtMannequin_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -189,6 +201,45 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 4000
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_HurtMannequin/T_HurtMannequin_FP_Pos.T_HurtMannequin_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_HurtMannequin/T_HurtMannequin_FP_Rot.T_HurtMannequin_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_HurtMannequin/MI_HurtMannequin_FP_0.MI_HurtMannequin_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.272,
+        "y": -0.081,
+        "z": 0.492
+      },
+      "box_width": 39.79,
+      "box_depth": 47.82,
+      "box_height": 55.18,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 119.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

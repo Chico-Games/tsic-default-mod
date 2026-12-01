@@ -13,6 +13,18 @@
     ],
     "constructable_item_to_grant": "ID_Chair_14_CI",
     "deconstruction_tier": 1,
+    "catalogue_type": "Seating",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 1
+      },
+      {
+        "key": "ID_WoodenDowel_CM",
+        "value": 1
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -95,7 +107,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/MidcenturyCombo/Midcentury_VOL2/Meshes/SM_Chair_05b.SM_Chair_05b",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Chair_05b/SM_Chair_05b_FP.SM_Chair_05b_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -103,6 +115,46 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 5000
+    "world_gen_priority": 5000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Chair_05b/T_Chair_05b_FP_Pos.T_Chair_05b_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Chair_05b/T_Chair_05b_FP_Rot.T_Chair_05b_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Chair_05b/MI_Chair_05b_FP_0.MI_Chair_05b_FP_0",
+        "/Game/Furniture/FlatPack/SM_Chair_05b/MI_Chair_05b_FP_1.MI_Chair_05b_FP_1"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": -0.0
+      },
+      "box_width": 154.15,
+      "box_depth": 76.42,
+      "box_height": 62.63,
+      "box_board": 0.81,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 119.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

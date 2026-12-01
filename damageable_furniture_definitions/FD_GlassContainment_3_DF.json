@@ -11,6 +11,22 @@
     "loot_dropped_on_death": [],
     "constructable_item_to_grant": "ID_GlassContainment_3_CI",
     "deconstruction_tier": 2,
+    "catalogue_type": "Fixtures",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_PlasticSheet_CM",
+        "value": 4
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 2
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {

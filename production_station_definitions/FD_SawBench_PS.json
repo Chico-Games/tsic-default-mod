@@ -30,6 +30,22 @@
       "LD_CraftingBenchTierOneLoot"
     ],
     "deconstruction_tier": 2,
+    "catalogue_type": "Production Machines",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 10
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 8
+      },
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 4
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -93,7 +109,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/CraftingBenches/SawBench/Meshes/SM_TableSaw.SM_TableSaw",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_TableSaw/SM_TableSaw_FP.SM_TableSaw_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -183,6 +199,120 @@
         "working_sound": "toggled_on_audio"
       }
     },
-    "gameplay_event_tag": "UI.GameScreen.Inventory"
+    "gameplay_event_tag": "UI.GameScreen.Inventory",
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_TableSaw/T_TableSaw_FP_Pos.T_TableSaw_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_TableSaw/T_TableSaw_FP_Rot.T_TableSaw_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_TableSaw/MI_TableSaw_FP_0.MI_TableSaw_FP_0",
+        "/Game/Furniture/FlatPack/SM_TableSaw/MI_TableSaw_FP_1.MI_TableSaw_FP_1",
+        "/Game/Furniture/FlatPack/SM_TableSaw/MI_TableSaw_FP_2.MI_TableSaw_FP_2",
+        "/Game/Furniture/FlatPack/SM_TableSaw/MI_TableSaw_FP_3.MI_TableSaw_FP_3",
+        "/Game/Furniture/FlatPack/SM_TableSaw/MI_TableSaw_FP_4.MI_TableSaw_FP_4",
+        "/Game/Furniture/FlatPack/SM_TableSaw/MI_TableSaw_FP_5.MI_TableSaw_FP_5",
+        "/Game/Furniture/FlatPack/SM_TableSaw/MI_TableSaw_FP_6.MI_TableSaw_FP_6",
+        "/Game/Furniture/FlatPack/SM_TableSaw/MI_TableSaw_FP_7.MI_TableSaw_FP_7"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.8,
+        "y": -0.0,
+        "z": -0.0
+      },
+      "box_width": 76.0,
+      "box_depth": 52.57,
+      "box_height": 46.12,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 142.0,
+      "screws": [
+        {
+          "seat": {
+            "x": 0.002,
+            "y": 16.6,
+            "z": 90.2
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 108.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 0.002,
+            "y": 16.6,
+            "z": 14.6
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -1.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": 0.002,
+            "y": 16.6,
+            "z": 87.291
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 116.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 0.002,
+            "y": 16.6,
+            "z": 19.883
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": 1.0
+          },
+          "start_frame": 91.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

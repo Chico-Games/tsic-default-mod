@@ -82,6 +82,26 @@
     "destructible_collection": "/Game/Furniture/MidCentury/GeometryCollections/GCS_Fridge01_Closed.GCS_Fridge01_Closed",
     "loot_dropped_on_death": [],
     "deconstruction_tier": 2,
+    "catalogue_type": "Storage",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 4
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 5
+      },
+      {
+        "key": "ID_CircuitBoard_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_ExtensionCord_CM",
+        "value": 2
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -146,7 +166,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/MidCentury/Fridge01/SM_Fridge01_Closed.SM_Fridge01_Closed",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Fridge01_Closed/SM_Fridge01_Closed_FP.SM_Fridge01_Closed_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -191,6 +211,45 @@
           "range": -110.0
         }
       ]
+    },
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Fridge01_Closed/T_Fridge01_Closed_FP_Pos.T_Fridge01_Closed_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Fridge01_Closed/T_Fridge01_Closed_FP_Rot.T_Fridge01_Closed_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Fridge01_Closed/MI_Fridge01_Closed_FP_0.MI_Fridge01_Closed_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.47,
+        "y": 5.895,
+        "z": 0.0
+      },
+      "box_width": 182.55,
+      "box_depth": 94.23,
+      "box_height": 77.79,
+      "box_board": 0.96,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 99.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
     }
   }
 }

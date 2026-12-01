@@ -13,6 +13,18 @@
     ],
     "constructable_item_to_grant": "ID_Table_12_CI",
     "deconstruction_tier": 2,
+    "catalogue_type": "Tables & Counters",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_WoodenDowel_CM",
+        "value": 2
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
@@ -97,7 +109,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/MidcenturyCombo/Midcentury_VOL6/Meshes/SM_Table_16a.SM_Table_16a",
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Table_16a/SM_Table_16a_FP.SM_Table_16a_FP",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -297,6 +309,149 @@
     "loot_position_chance": 0.25,
     "loot_position_rolls": 3,
     "weighted_chance": 1000,
-    "world_gen_priority": 6000
+    "world_gen_priority": 6000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Table_16a/T_Table_16a_FP_Pos.T_Table_16a_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Table_16a/T_Table_16a_FP_Rot.T_Table_16a_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Table_16a/MI_Table_16a_FP_0.MI_Table_16a_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0
+      },
+      "box_width": 219.23,
+      "box_depth": 133.16,
+      "box_height": 45.9,
+      "box_board": 1.16,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 140.0,
+      "screws": [
+        {
+          "seat": {
+            "x": -101.67,
+            "y": 58.635,
+            "z": 21.97
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 93.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.78,
+          "scale": 1.927398681640625,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -96.418,
+            "y": 58.083,
+            "z": 71.825
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 101.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 7.71,
+          "scale": 1.927398681640625,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -96.418,
+            "y": 58.083,
+            "z": 17.86
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -1.0
+          },
+          "start_frame": 105.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 7.71,
+          "scale": 1.927398681640625,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -101.67,
+            "y": 58.635,
+            "z": 45.357
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 107.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.78,
+          "scale": 1.927398681640625,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": -96.418,
+            "y": 58.083,
+            "z": 65.702
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 120.0,
+          "tap_frames": 10.0,
+          "scale": 1.927398681640625
+        },
+        {
+          "at": {
+            "x": -96.418,
+            "y": 58.083,
+            "z": 22.034
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": 1.0
+          },
+          "start_frame": 88.0,
+          "tap_frames": 10.0,
+          "scale": 1.927398681640625
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
   }
 }

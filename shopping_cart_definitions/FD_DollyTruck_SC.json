@@ -19,6 +19,22 @@
     "starting_health": 300.0,
     "loot_dropped_on_death": [],
     "deconstruction_tier": 2,
+    "catalogue_type": "Storage",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 7
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 5
+      },
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 3
+      }
+    ],
     "blocking_collision_boxes": [
       {
         "offset": {
