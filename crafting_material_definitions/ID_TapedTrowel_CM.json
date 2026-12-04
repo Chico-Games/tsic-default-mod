@@ -1,0 +1,18 @@
+{
+  "id": "ID_TapedTrowel_CM",
+  "asset_path": "/Game/Items/EntryTools/ID_TapedTrowel_CM",
+  "class": "UCraftingMaterialDefinition",
+  "schema_version": 2,
+  "properties": {
+    "thumbnail": "mod:icons/id_tapedtrowel_cm",
+    "display_name": "Taped Trowel",
+    "description": "A garden trowel with a taped grip. Jam it in a sliding door and lean on it: the door gives, and so does the neck.",
+    "stackable": false,
+    "weight": 0.4,
+    "static_item_definition": "FD_TapedTrowel_SI",
+    "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
+    "max_stack_size": 1,
+    "storage_class": "general",
+    "material_class": "metal"
+  }
+}

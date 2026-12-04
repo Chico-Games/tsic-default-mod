@@ -1,0 +1,18 @@
+{
+  "id": "ID_LatchWedge_CM",
+  "asset_path": "/Game/Items/EntryTools/ID_LatchWedge_CM",
+  "class": "UCraftingMaterialDefinition",
+  "schema_version": 2,
+  "properties": {
+    "thumbnail": "mod:icons/id_latchwedge_cm",
+    "display_name": "Wooden Wedge",
+    "description": "A slat whittled from a flat-pack offcut. Slide it down a door latch to slip it open. It snaps after one use.",
+    "stackable": true,
+    "weight": 0.2,
+    "static_item_definition": "FD_LatchWedge_SI",
+    "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
+    "max_stack_size": 3,
+    "storage_class": "general",
+    "material_class": "wood"
+  }
+}

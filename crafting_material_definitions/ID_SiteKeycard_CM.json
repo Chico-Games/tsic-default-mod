@@ -1,0 +1,18 @@
+{
+  "id": "ID_SiteKeycard_CM",
+  "asset_path": "/Game/Items/EntryTools/ID_SiteKeycard_CM",
+  "class": "UCraftingMaterialDefinition",
+  "schema_version": 2,
+  "properties": {
+    "thumbnail": "mod:icons/id_sitekeycard_cm",
+    "display_name": "Site Keycard",
+    "description": "A staff keycard with restricted access.",
+    "stackable": false,
+    "weight": 0.05,
+    "static_item_definition": "FD_SiteKeycard_SI",
+    "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
+    "max_stack_size": 1,
+    "storage_class": "general",
+    "material_class": "plastic"
+  }
+}
