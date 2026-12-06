@@ -22,6 +22,7 @@
     ],
     "constructable_item_to_grant": "ID_ArmorBenchTier1_CI",
     "deconstruction_tier": 2,
+    "catalogue_type": "Crafting Tables",
     "scan_level": 2,
     "build_cost": [
       {
@@ -37,13 +38,12 @@
         "value": 3
       }
     ],
-    "catalogue_type": "Crafting Tables",
     "blocking_collision_boxes": [
       {
         "offset": {
           "x": 0.0,
           "y": 0.0,
-          "z": 85.6
+          "z": 84.0
         },
         "rotation": {
           "pitch": 0,
@@ -51,8 +51,8 @@
           "roll": 0
         },
         "box_size": {
-          "x": 74.67,
-          "y": 32.66,
+          "x": 42.0,
+          "y": 25.7,
           "z": 1.55
         }
       }
@@ -61,8 +61,8 @@
       {
         "offset": {
           "x": 0.0,
-          "y": -0.06,
-          "z": 93.39
+          "y": 0.0,
+          "z": 66.0
         },
         "rotation": {
           "pitch": 0,
@@ -70,9 +70,9 @@
           "roll": 0
         },
         "box_size": {
-          "x": 83.0,
-          "y": 38.06,
-          "z": 96.61
+          "x": 48.0,
+          "y": 30.5,
+          "z": 69.0
         }
       }
     ],
@@ -85,7 +85,7 @@
       },
       "translation": {
         "x": 0.0,
-        "y": -35.0,
+        "y": -27.5,
         "z": 0.0
       },
       "scale3_d": {
@@ -136,13 +136,13 @@
         ],
         "surface": {
           "offset": {
-            "x": -30.0,
-            "y": 4.0,
-            "z": 87.0
+            "x": -17.0,
+            "y": 2.0,
+            "z": 86.0
           },
           "yaw": 90.0,
-          "width": 96,
-          "depth": 60
+          "width": 54,
+          "depth": 46
         }
       },
       {
@@ -157,13 +157,13 @@
         "visible_when_empty": false,
         "surface": {
           "offset": {
-            "x": 50.0,
-            "y": 4.0,
-            "z": 87.0
+            "x": 28.0,
+            "y": 2.0,
+            "z": 86.0
           },
           "yaw": 90.0,
-          "width": 56,
-          "depth": 60
+          "width": 30,
+          "depth": 46
         }
       }
     ],
@@ -183,9 +183,9 @@
     },
     "container_view": {
       "location": {
-        "x": -83.7,
-        "y": 343.9,
-        "z": 306.2
+        "x": -9.9,
+        "y": 256.9,
+        "z": 244.1
       },
       "rotation": {
         "pitch": -31.8,

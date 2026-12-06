@@ -21,6 +21,7 @@
       "LD_CraftingBenchTierOneLoot"
     ],
     "deconstruction_tier": 1,
+    "catalogue_type": "Crafting Tables",
     "scan_level": 1,
     "build_cost": [
       {
@@ -32,13 +33,12 @@
         "value": 6
       }
     ],
-    "catalogue_type": "Crafting Tables",
     "blocking_collision_boxes": [
       {
         "offset": {
           "x": 0.0,
           "y": 0.0,
-          "z": 85.6
+          "z": 84.0
         },
         "rotation": {
           "pitch": 0,
@@ -46,8 +46,8 @@
           "roll": 0
         },
         "box_size": {
-          "x": 74.67,
-          "y": 32.66,
+          "x": 42.0,
+          "y": 25.7,
           "z": 1.55
         }
       }
@@ -56,8 +56,8 @@
       {
         "offset": {
           "x": 0.0,
-          "y": -0.06,
-          "z": 93.39
+          "y": 0.0,
+          "z": 66.0
         },
         "rotation": {
           "pitch": 0,
@@ -65,9 +65,9 @@
           "roll": 0
         },
         "box_size": {
-          "x": 83.0,
-          "y": 38.06,
-          "z": 96.61
+          "x": 48.0,
+          "y": 30.5,
+          "z": 69.0
         }
       }
     ],
@@ -80,7 +80,7 @@
       },
       "translation": {
         "x": 0.0,
-        "y": -35.0,
+        "y": -27.5,
         "z": 0.0
       },
       "scale3_d": {
@@ -132,13 +132,13 @@
         ],
         "surface": {
           "offset": {
-            "x": -30.0,
-            "y": 4.0,
-            "z": 87.0
+            "x": -17.0,
+            "y": 2.0,
+            "z": 86.0
           },
           "yaw": 90.0,
-          "width": 96,
-          "depth": 60,
+          "width": 54,
+          "depth": 46,
           "camera_distance": 250.0,
           "camera_pitch": -38.0
         }
@@ -156,13 +156,13 @@
         "visible_when_empty": false,
         "surface": {
           "offset": {
-            "x": 50.0,
-            "y": 4.0,
-            "z": 87.0
+            "x": 28.0,
+            "y": 2.0,
+            "z": 86.0
           },
           "yaw": 90.0,
-          "width": 56,
-          "depth": 60
+          "width": 30,
+          "depth": 46
         }
       }
     ],
@@ -183,9 +183,9 @@
     "gameplay_event_tag": "UI.GameScreen.Inventory",
     "container_view": {
       "location": {
-        "x": -77.1,
-        "y": 250.8,
-        "z": 374.3
+        "x": -14.0,
+        "y": 165.5,
+        "z": 288.0
       },
       "rotation": {
         "pitch": -51,

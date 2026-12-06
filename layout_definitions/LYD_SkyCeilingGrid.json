@@ -12,11 +12,11 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": -1,
+          "seed_offset": 841,
           "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
+          "spawn_chance_under": 0.93
         },
         "furniture_definition": "FD_CeilingLight_TO",
         "transform": {
@@ -29,7 +29,73 @@
           "translation": {
             "x": 0.0,
             "y": -0.0,
-            "z": -25.023406582237428
+            "z": -130.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 841,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.93,
+          "spawn_chance_under": 0.965
+        },
+        "furniture_definition": "FD_CeilingLight_Broken_A_TO",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -130.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 841,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.965,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_CeilingLight_Broken_B_TO",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -130.0
           },
           "scale3_d": {
             "x": 1.0,

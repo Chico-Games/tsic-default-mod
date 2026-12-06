@@ -39,8 +39,8 @@
             "w": 0.7071067873572183
           },
           "translation": {
-            "x": 600.998608,
-            "y": -575.998619,
+            "x": 599.9996,
+            "y": -574.9996,
             "z": 0.0
           },
           "scale3_d": {
@@ -437,98 +437,8 @@
             "w": 0.7071067664118278
           },
           "translation": {
-            "x": 600.998608,
-            "y": 274.00138100000004,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.Size.Small",
-                "Layout.Type.Nook",
-                "Tile.Biome.Kids"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": -0.0,
-            "z": 0.7071067935278889,
-            "w": 0.7071067688452061
-          },
-          "translation": {
-            "x": 750.998608,
-            "y": 724.001381,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.Size.Small",
-                "Layout.Type.Nook",
-                "Tile.Biome.Kids"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": -0.0,
-            "z": 2.3537274072735178e-08,
-            "w": 0.9999999999999997
-          },
-          "translation": {
-            "x": 725.998608,
-            "y": 449.00138100000004,
+            "x": 599.9996,
+            "y": 274.0014,
             "z": 0.0
           },
           "scale3_d": {
@@ -892,6 +802,94 @@
           "translation": {
             "x": -335.0,
             "y": 135.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_LightboxSign_AisleSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.707107,
+            "w": 0.707107
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 500.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_LightboxSign_AisleSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 500.0,
+            "y": 0.0,
             "z": 0.0
           },
           "scale3_d": {

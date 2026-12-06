@@ -408,50 +408,6 @@
         "size": 12,
         "colour": "$colours.overlay.dark.text.dim"
       },
-      "notebook.hint": {
-        "background": "$colours.paper",
-        "padding": [
-          6,
-          14
-        ],
-        "border": {
-          "colour": "$colours.ink",
-          "width": 2
-        },
-        "shadow": {
-          "offset": [
-            4,
-            4
-          ],
-          "colour": "$colours.ink"
-        }
-      },
-      "notebook.page": {
-        "font": "$fonts.display",
-        "size": 18,
-        "tracking": 0.04,
-        "case": "upper",
-        "colour": "$colours.ink"
-      },
-      "notebook.hint.text": {
-        "font": "$fonts.body",
-        "size": 12,
-        "colour": "$colours.ink"
-      },
-      "notebook.kbd": {
-        "font": "$fonts.body.bold",
-        "size": 12,
-        "colour": "$colours.ink",
-        "padding": [
-          0,
-          5
-        ],
-        "radius": 3,
-        "border": {
-          "colour": "$colours.ink",
-          "width": 1
-        }
-      },
       "cheat.root": {
         "background": "$colours.cheat.root.bg",
         "padding": [

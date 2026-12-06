@@ -1,0 +1,39 @@
+{
+  "id": "FD_LightboxSign_Aisle",
+  "asset_path": "/Game/Furniture/Signs/Furniture/FD_LightboxSign_Aisle",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "display_name": "Aisle Lightbox Sign",
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/Signs/Meshes/SM_LightboxSign_Hanging.SM_LightboxSign_Hanging",
+    "casts_shadow": false,
+    "collision_profile_name": {
+      "name": "NoCollision"
+    },
+    "random_material_overrides": [
+      {
+        "key": 0,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Sofas.MI_Lightbox_Hanging_Sofas",
+            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Chairs.MI_Lightbox_Hanging_Chairs",
+            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Materials.MI_Lightbox_Hanging_Materials",
+            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Tables.MI_Lightbox_Hanging_Tables",
+            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Beds.MI_Lightbox_Hanging_Beds",
+            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Lighting.MI_Lightbox_Hanging_Lighting",
+            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Storage.MI_Lightbox_Hanging_Storage",
+            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Rugs.MI_Lightbox_Hanging_Rugs"
+          ]
+        }
+      }
+    ],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 5000,
+    "gameplay_tags": []
+  }
+}

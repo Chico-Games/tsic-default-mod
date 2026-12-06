@@ -2,10 +2,15 @@
   "id": "HK_NotebookPrevPage",
   "class": "HotkeyDefinition",
   "properties": {
-    "keyboard_remappable": false,
-    "gamepad_remappable": false,
+    "keyboard_remappable": true,
+    "gamepad_remappable": true,
     "display_name": "Previous Page",
     "category": "Notebook",
-    "gamepad_key": { "key_name": "Gamepad_LeftTrigger" }
+    "keyboard_key": {
+      "key_name": "Left"
+    },
+    "gamepad_key": {
+      "key_name": "Gamepad_LeftTrigger"
+    }
   }
 }

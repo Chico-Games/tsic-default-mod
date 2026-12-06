@@ -1,0 +1,31 @@
+{
+  "id": "FD_PromoSign_FreeRefills_Broken",
+  "asset_path": "/Game/Furniture/Signs/Furniture/FD_PromoSign_FreeRefills_Broken",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "display_name": "Broken Free Refills On All Hot Drinks Banner",
+    "description": "Store signage.",
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/Signs/Meshes/SM_PromoSign_FreeRefills_Broken.SM_PromoSign_FreeRefills_Broken",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "NoCollision"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 150,
+    "world_gen_priority": 5000,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.CanBeRandom",
+      "Entity.PromoSign",
+      "Entity.PromoSign.Cafe"
+    ],
+    "has_static_lights": false,
+    "starting_health": 80,
+    "furniture_armour": 0
+  }
+}

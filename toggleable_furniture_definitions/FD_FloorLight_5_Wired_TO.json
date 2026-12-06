@@ -137,12 +137,12 @@
               "z": 1
             }
           },
-          "intensity": 1000,
-          "attenuation_radius": 500,
+          "intensity": 500,
+          "attenuation_radius": 800,
           "casts_shadows": false,
           "light_color": {
-            "b": 214,
-            "g": 244,
+            "b": 107,
+            "g": 180,
             "r": 255,
             "a": 255
           },
@@ -348,7 +348,7 @@
     },
     "random_material_overrides": [],
     "loot_positions": [],
-    "weighted_chance": 450,
+    "weighted_chance": 4000,
     "world_gen_priority": 8000
   }
 }

@@ -464,6 +464,16 @@
                 "Tile.Biome.SCPBase"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Entity.RandomGeneration.Size.Medium"
+              ],
+              "b_not": true
             }
           ],
           "tile_requirements": [

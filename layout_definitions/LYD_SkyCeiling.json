@@ -12,13 +12,79 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": -1,
+          "seed_offset": 841,
           "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
+          "spawn_chance_under": 0.93
         },
         "furniture_definition": "FD_CeilingLight_TO",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -25.023406582237428
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 841,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.93,
+          "spawn_chance_under": 0.965
+        },
+        "furniture_definition": "FD_CeilingLight_Broken_A_TO",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -25.023406582237428
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 841,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.965,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_CeilingLight_Broken_B_TO",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -49,7 +115,7 @@
           "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.9
+          "spawn_chance_under": 0.8
         },
         "furniture_definition": "FD_UnderFloor",
         "transform": {
@@ -81,8 +147,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.9,
-          "spawn_chance_under": 0.901528
+          "spawn_chance_over": 0.8,
+          "spawn_chance_under": 0.803056
         },
         "furniture_definition": "FD_BlockDamage_Cap_L01",
         "transform": {
@@ -114,8 +180,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.901528,
-          "spawn_chance_under": 0.903056
+          "spawn_chance_over": 0.803056,
+          "spawn_chance_under": 0.806111
         },
         "furniture_definition": "FD_BlockDamage_Cap_L01",
         "transform": {
@@ -147,8 +213,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.903056,
-          "spawn_chance_under": 0.904583
+          "spawn_chance_over": 0.806111,
+          "spawn_chance_under": 0.809167
         },
         "furniture_definition": "FD_BlockDamage_Cap_L01",
         "transform": {
@@ -180,8 +246,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.904583,
-          "spawn_chance_under": 0.906111
+          "spawn_chance_over": 0.809167,
+          "spawn_chance_under": 0.812222
         },
         "furniture_definition": "FD_BlockDamage_Cap_L01",
         "transform": {
@@ -213,8 +279,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.906111,
-          "spawn_chance_under": 0.907639
+          "spawn_chance_over": 0.812222,
+          "spawn_chance_under": 0.815278
         },
         "furniture_definition": "FD_BlockDamage_Cap_L02",
         "transform": {
@@ -246,8 +312,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.907639,
-          "spawn_chance_under": 0.909167
+          "spawn_chance_over": 0.815278,
+          "spawn_chance_under": 0.818333
         },
         "furniture_definition": "FD_BlockDamage_Cap_L02",
         "transform": {
@@ -279,8 +345,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.909167,
-          "spawn_chance_under": 0.910694
+          "spawn_chance_over": 0.818333,
+          "spawn_chance_under": 0.821389
         },
         "furniture_definition": "FD_BlockDamage_Cap_L02",
         "transform": {
@@ -312,8 +378,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.910694,
-          "spawn_chance_under": 0.912222
+          "spawn_chance_over": 0.821389,
+          "spawn_chance_under": 0.824444
         },
         "furniture_definition": "FD_BlockDamage_Cap_L02",
         "transform": {
@@ -345,8 +411,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.912222,
-          "spawn_chance_under": 0.91375
+          "spawn_chance_over": 0.824444,
+          "spawn_chance_under": 0.8275
         },
         "furniture_definition": "FD_BlockDamage_Cap_L03",
         "transform": {
@@ -378,8 +444,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.91375,
-          "spawn_chance_under": 0.915278
+          "spawn_chance_over": 0.8275,
+          "spawn_chance_under": 0.830556
         },
         "furniture_definition": "FD_BlockDamage_Cap_L03",
         "transform": {
@@ -411,8 +477,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.915278,
-          "spawn_chance_under": 0.916806
+          "spawn_chance_over": 0.830556,
+          "spawn_chance_under": 0.833611
         },
         "furniture_definition": "FD_BlockDamage_Cap_L03",
         "transform": {
@@ -444,8 +510,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.916806,
-          "spawn_chance_under": 0.918333
+          "spawn_chance_over": 0.833611,
+          "spawn_chance_under": 0.836667
         },
         "furniture_definition": "FD_BlockDamage_Cap_L03",
         "transform": {
@@ -477,8 +543,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.918333,
-          "spawn_chance_under": 0.919861
+          "spawn_chance_over": 0.836667,
+          "spawn_chance_under": 0.839722
         },
         "furniture_definition": "FD_BlockDamage_Cap_L04",
         "transform": {
@@ -510,8 +576,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.919861,
-          "spawn_chance_under": 0.921389
+          "spawn_chance_over": 0.839722,
+          "spawn_chance_under": 0.842778
         },
         "furniture_definition": "FD_BlockDamage_Cap_L04",
         "transform": {
@@ -543,8 +609,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.921389,
-          "spawn_chance_under": 0.922917
+          "spawn_chance_over": 0.842778,
+          "spawn_chance_under": 0.845833
         },
         "furniture_definition": "FD_BlockDamage_Cap_L04",
         "transform": {
@@ -576,8 +642,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.922917,
-          "spawn_chance_under": 0.924444
+          "spawn_chance_over": 0.845833,
+          "spawn_chance_under": 0.848889
         },
         "furniture_definition": "FD_BlockDamage_Cap_L04",
         "transform": {
@@ -609,8 +675,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.924444,
-          "spawn_chance_under": 0.925972
+          "spawn_chance_over": 0.848889,
+          "spawn_chance_under": 0.851944
         },
         "furniture_definition": "FD_BlockDamage_Cap_L05",
         "transform": {
@@ -642,8 +708,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.925972,
-          "spawn_chance_under": 0.9275
+          "spawn_chance_over": 0.851944,
+          "spawn_chance_under": 0.855
         },
         "furniture_definition": "FD_BlockDamage_Cap_L05",
         "transform": {
@@ -675,8 +741,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.9275,
-          "spawn_chance_under": 0.929028
+          "spawn_chance_over": 0.855,
+          "spawn_chance_under": 0.858056
         },
         "furniture_definition": "FD_BlockDamage_Cap_L05",
         "transform": {
@@ -708,8 +774,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.929028,
-          "spawn_chance_under": 0.930556
+          "spawn_chance_over": 0.858056,
+          "spawn_chance_under": 0.861111
         },
         "furniture_definition": "FD_BlockDamage_Cap_L05",
         "transform": {
@@ -741,8 +807,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.930556,
-          "spawn_chance_under": 0.932083
+          "spawn_chance_over": 0.861111,
+          "spawn_chance_under": 0.864167
         },
         "furniture_definition": "FD_BlockDamage_Cap_L06",
         "transform": {
@@ -774,8 +840,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.932083,
-          "spawn_chance_under": 0.933611
+          "spawn_chance_over": 0.864167,
+          "spawn_chance_under": 0.867222
         },
         "furniture_definition": "FD_BlockDamage_Cap_L06",
         "transform": {
@@ -807,8 +873,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.933611,
-          "spawn_chance_under": 0.935139
+          "spawn_chance_over": 0.867222,
+          "spawn_chance_under": 0.870278
         },
         "furniture_definition": "FD_BlockDamage_Cap_L06",
         "transform": {
@@ -840,8 +906,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.935139,
-          "spawn_chance_under": 0.936667
+          "spawn_chance_over": 0.870278,
+          "spawn_chance_under": 0.873333
         },
         "furniture_definition": "FD_BlockDamage_Cap_L06",
         "transform": {
@@ -873,8 +939,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.936667,
-          "spawn_chance_under": 0.938194
+          "spawn_chance_over": 0.873333,
+          "spawn_chance_under": 0.876389
         },
         "furniture_definition": "FD_BlockDamage_Cap_L07",
         "transform": {
@@ -906,8 +972,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.938194,
-          "spawn_chance_under": 0.939722
+          "spawn_chance_over": 0.876389,
+          "spawn_chance_under": 0.879444
         },
         "furniture_definition": "FD_BlockDamage_Cap_L07",
         "transform": {
@@ -939,8 +1005,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.939722,
-          "spawn_chance_under": 0.94125
+          "spawn_chance_over": 0.879444,
+          "spawn_chance_under": 0.8825
         },
         "furniture_definition": "FD_BlockDamage_Cap_L07",
         "transform": {
@@ -972,8 +1038,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.94125,
-          "spawn_chance_under": 0.942778
+          "spawn_chance_over": 0.8825,
+          "spawn_chance_under": 0.885556
         },
         "furniture_definition": "FD_BlockDamage_Cap_L07",
         "transform": {
@@ -1005,8 +1071,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.942778,
-          "spawn_chance_under": 0.944306
+          "spawn_chance_over": 0.885556,
+          "spawn_chance_under": 0.888611
         },
         "furniture_definition": "FD_BlockDamage_Cap_L08",
         "transform": {
@@ -1038,8 +1104,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.944306,
-          "spawn_chance_under": 0.945833
+          "spawn_chance_over": 0.888611,
+          "spawn_chance_under": 0.891667
         },
         "furniture_definition": "FD_BlockDamage_Cap_L08",
         "transform": {
@@ -1071,8 +1137,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.945833,
-          "spawn_chance_under": 0.947361
+          "spawn_chance_over": 0.891667,
+          "spawn_chance_under": 0.894722
         },
         "furniture_definition": "FD_BlockDamage_Cap_L08",
         "transform": {
@@ -1104,8 +1170,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.947361,
-          "spawn_chance_under": 0.948889
+          "spawn_chance_over": 0.894722,
+          "spawn_chance_under": 0.897778
         },
         "furniture_definition": "FD_BlockDamage_Cap_L08",
         "transform": {
@@ -1137,8 +1203,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.948889,
-          "spawn_chance_under": 0.950417
+          "spawn_chance_over": 0.897778,
+          "spawn_chance_under": 0.900833
         },
         "furniture_definition": "FD_BlockDamage_Cap_L09",
         "transform": {
@@ -1170,8 +1236,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.950417,
-          "spawn_chance_under": 0.951944
+          "spawn_chance_over": 0.900833,
+          "spawn_chance_under": 0.903889
         },
         "furniture_definition": "FD_BlockDamage_Cap_L09",
         "transform": {
@@ -1203,8 +1269,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.951944,
-          "spawn_chance_under": 0.953472
+          "spawn_chance_over": 0.903889,
+          "spawn_chance_under": 0.906944
         },
         "furniture_definition": "FD_BlockDamage_Cap_L09",
         "transform": {
@@ -1236,8 +1302,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.953472,
-          "spawn_chance_under": 0.955
+          "spawn_chance_over": 0.906944,
+          "spawn_chance_under": 0.91
         },
         "furniture_definition": "FD_BlockDamage_Cap_L09",
         "transform": {
@@ -1269,8 +1335,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.955,
-          "spawn_chance_under": 0.956031
+          "spawn_chance_over": 0.91,
+          "spawn_chance_under": 0.912063
         },
         "furniture_definition": "FD_BlockDamage_Cap_M01",
         "transform": {
@@ -1302,8 +1368,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.956031,
-          "spawn_chance_under": 0.957063
+          "spawn_chance_over": 0.912063,
+          "spawn_chance_under": 0.914125
         },
         "furniture_definition": "FD_BlockDamage_Cap_M01",
         "transform": {
@@ -1335,8 +1401,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.957063,
-          "spawn_chance_under": 0.958094
+          "spawn_chance_over": 0.914125,
+          "spawn_chance_under": 0.916188
         },
         "furniture_definition": "FD_BlockDamage_Cap_M01",
         "transform": {
@@ -1368,8 +1434,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.958094,
-          "spawn_chance_under": 0.959125
+          "spawn_chance_over": 0.916188,
+          "spawn_chance_under": 0.91825
         },
         "furniture_definition": "FD_BlockDamage_Cap_M01",
         "transform": {
@@ -1401,8 +1467,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.959125,
-          "spawn_chance_under": 0.960156
+          "spawn_chance_over": 0.91825,
+          "spawn_chance_under": 0.920313
         },
         "furniture_definition": "FD_BlockDamage_Cap_M02",
         "transform": {
@@ -1434,8 +1500,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.960156,
-          "spawn_chance_under": 0.961188
+          "spawn_chance_over": 0.920313,
+          "spawn_chance_under": 0.922375
         },
         "furniture_definition": "FD_BlockDamage_Cap_M02",
         "transform": {
@@ -1467,8 +1533,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.961188,
-          "spawn_chance_under": 0.962219
+          "spawn_chance_over": 0.922375,
+          "spawn_chance_under": 0.924438
         },
         "furniture_definition": "FD_BlockDamage_Cap_M02",
         "transform": {
@@ -1500,8 +1566,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.962219,
-          "spawn_chance_under": 0.96325
+          "spawn_chance_over": 0.924438,
+          "spawn_chance_under": 0.9265
         },
         "furniture_definition": "FD_BlockDamage_Cap_M02",
         "transform": {
@@ -1533,8 +1599,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.96325,
-          "spawn_chance_under": 0.964281
+          "spawn_chance_over": 0.9265,
+          "spawn_chance_under": 0.928563
         },
         "furniture_definition": "FD_BlockDamage_Cap_M03",
         "transform": {
@@ -1566,8 +1632,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.964281,
-          "spawn_chance_under": 0.965313
+          "spawn_chance_over": 0.928563,
+          "spawn_chance_under": 0.930625
         },
         "furniture_definition": "FD_BlockDamage_Cap_M03",
         "transform": {
@@ -1599,8 +1665,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.965313,
-          "spawn_chance_under": 0.966344
+          "spawn_chance_over": 0.930625,
+          "spawn_chance_under": 0.932688
         },
         "furniture_definition": "FD_BlockDamage_Cap_M03",
         "transform": {
@@ -1632,8 +1698,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.966344,
-          "spawn_chance_under": 0.967375
+          "spawn_chance_over": 0.932688,
+          "spawn_chance_under": 0.93475
         },
         "furniture_definition": "FD_BlockDamage_Cap_M03",
         "transform": {
@@ -1665,8 +1731,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.967375,
-          "spawn_chance_under": 0.968406
+          "spawn_chance_over": 0.93475,
+          "spawn_chance_under": 0.936813
         },
         "furniture_definition": "FD_BlockDamage_Cap_M04",
         "transform": {
@@ -1698,8 +1764,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.968406,
-          "spawn_chance_under": 0.969438
+          "spawn_chance_over": 0.936813,
+          "spawn_chance_under": 0.938875
         },
         "furniture_definition": "FD_BlockDamage_Cap_M04",
         "transform": {
@@ -1731,8 +1797,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.969438,
-          "spawn_chance_under": 0.970469
+          "spawn_chance_over": 0.938875,
+          "spawn_chance_under": 0.940938
         },
         "furniture_definition": "FD_BlockDamage_Cap_M04",
         "transform": {
@@ -1764,8 +1830,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.970469,
-          "spawn_chance_under": 0.9715
+          "spawn_chance_over": 0.940938,
+          "spawn_chance_under": 0.943
         },
         "furniture_definition": "FD_BlockDamage_Cap_M04",
         "transform": {
@@ -1797,8 +1863,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.9715,
-          "spawn_chance_under": 0.972531
+          "spawn_chance_over": 0.943,
+          "spawn_chance_under": 0.945063
         },
         "furniture_definition": "FD_BlockDamage_Cap_M05",
         "transform": {
@@ -1830,8 +1896,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.972531,
-          "spawn_chance_under": 0.973563
+          "spawn_chance_over": 0.945063,
+          "spawn_chance_under": 0.947125
         },
         "furniture_definition": "FD_BlockDamage_Cap_M05",
         "transform": {
@@ -1863,8 +1929,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.973563,
-          "spawn_chance_under": 0.974594
+          "spawn_chance_over": 0.947125,
+          "spawn_chance_under": 0.949188
         },
         "furniture_definition": "FD_BlockDamage_Cap_M05",
         "transform": {
@@ -1896,8 +1962,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.974594,
-          "spawn_chance_under": 0.975625
+          "spawn_chance_over": 0.949188,
+          "spawn_chance_under": 0.95125
         },
         "furniture_definition": "FD_BlockDamage_Cap_M05",
         "transform": {
@@ -1929,8 +1995,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.975625,
-          "spawn_chance_under": 0.976656
+          "spawn_chance_over": 0.95125,
+          "spawn_chance_under": 0.953313
         },
         "furniture_definition": "FD_BlockDamage_Cap_M06",
         "transform": {
@@ -1962,8 +2028,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.976656,
-          "spawn_chance_under": 0.977688
+          "spawn_chance_over": 0.953313,
+          "spawn_chance_under": 0.955375
         },
         "furniture_definition": "FD_BlockDamage_Cap_M06",
         "transform": {
@@ -1995,8 +2061,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.977688,
-          "spawn_chance_under": 0.978719
+          "spawn_chance_over": 0.955375,
+          "spawn_chance_under": 0.957438
         },
         "furniture_definition": "FD_BlockDamage_Cap_M06",
         "transform": {
@@ -2028,8 +2094,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.978719,
-          "spawn_chance_under": 0.97975
+          "spawn_chance_over": 0.957438,
+          "spawn_chance_under": 0.9595
         },
         "furniture_definition": "FD_BlockDamage_Cap_M06",
         "transform": {
@@ -2061,8 +2127,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.97975,
-          "spawn_chance_under": 0.980781
+          "spawn_chance_over": 0.9595,
+          "spawn_chance_under": 0.961563
         },
         "furniture_definition": "FD_BlockDamage_Cap_M07",
         "transform": {
@@ -2094,8 +2160,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.980781,
-          "spawn_chance_under": 0.981813
+          "spawn_chance_over": 0.961563,
+          "spawn_chance_under": 0.963625
         },
         "furniture_definition": "FD_BlockDamage_Cap_M07",
         "transform": {
@@ -2127,8 +2193,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.981813,
-          "spawn_chance_under": 0.982844
+          "spawn_chance_over": 0.963625,
+          "spawn_chance_under": 0.965688
         },
         "furniture_definition": "FD_BlockDamage_Cap_M07",
         "transform": {
@@ -2160,8 +2226,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.982844,
-          "spawn_chance_under": 0.983875
+          "spawn_chance_over": 0.965688,
+          "spawn_chance_under": 0.96775
         },
         "furniture_definition": "FD_BlockDamage_Cap_M07",
         "transform": {
@@ -2193,8 +2259,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.983875,
-          "spawn_chance_under": 0.984906
+          "spawn_chance_over": 0.96775,
+          "spawn_chance_under": 0.969813
         },
         "furniture_definition": "FD_BlockDamage_Cap_M08",
         "transform": {
@@ -2226,8 +2292,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.984906,
-          "spawn_chance_under": 0.985938
+          "spawn_chance_over": 0.969813,
+          "spawn_chance_under": 0.971875
         },
         "furniture_definition": "FD_BlockDamage_Cap_M08",
         "transform": {
@@ -2259,8 +2325,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.985938,
-          "spawn_chance_under": 0.986969
+          "spawn_chance_over": 0.971875,
+          "spawn_chance_under": 0.973938
         },
         "furniture_definition": "FD_BlockDamage_Cap_M08",
         "transform": {
@@ -2292,10 +2358,274 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.986969,
+          "spawn_chance_over": 0.973938,
+          "spawn_chance_under": 0.976
+        },
+        "furniture_definition": "FD_BlockDamage_Cap_M08",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": -0.7071067811865475
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 836,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.976,
+          "spawn_chance_under": 0.9775
+        },
+        "furniture_definition": "FD_BlockDamage_Cap_H01",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 836,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.9775,
+          "spawn_chance_under": 0.979
+        },
+        "furniture_definition": "FD_BlockDamage_Cap_H01",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 836,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.979,
+          "spawn_chance_under": 0.9805
+        },
+        "furniture_definition": "FD_BlockDamage_Cap_H01",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.0,
+            "w": 6.123233995736766e-17
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 836,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.9805,
+          "spawn_chance_under": 0.982
+        },
+        "furniture_definition": "FD_BlockDamage_Cap_H01",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": -0.7071067811865475
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 836,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.982,
+          "spawn_chance_under": 0.9835
+        },
+        "furniture_definition": "FD_BlockDamage_Cap_H02",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 836,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.9835,
+          "spawn_chance_under": 0.985
+        },
+        "furniture_definition": "FD_BlockDamage_Cap_H02",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 836,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.985,
+          "spawn_chance_under": 0.9865
+        },
+        "furniture_definition": "FD_BlockDamage_Cap_H02",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.0,
+            "w": 6.123233995736766e-17
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 836,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.9865,
           "spawn_chance_under": 0.988
         },
-        "furniture_definition": "FD_BlockDamage_Cap_M08",
+        "furniture_definition": "FD_BlockDamage_Cap_H02",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -2326,48 +2656,15 @@
           "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.988,
-          "spawn_chance_under": 0.98875
+          "spawn_chance_under": 0.9895
         },
-        "furniture_definition": "FD_BlockDamage_Cap_H01",
+        "furniture_definition": "FD_BlockDamage_Cap_H03",
         "transform": {
           "rotation": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0,
             "w": 1.0
-          },
-          "translation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 836,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.98875,
-          "spawn_chance_under": 0.9895
-        },
-        "furniture_definition": "FD_BlockDamage_Cap_H01",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.7071067811865476,
-            "w": 0.7071067811865476
           },
           "translation": {
             "x": 0.0,
@@ -2392,108 +2689,9 @@
           "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.9895,
-          "spawn_chance_under": 0.99025
-        },
-        "furniture_definition": "FD_BlockDamage_Cap_H01",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 1.0,
-            "w": 6.123233995736766e-17
-          },
-          "translation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 836,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.99025,
           "spawn_chance_under": 0.991
         },
-        "furniture_definition": "FD_BlockDamage_Cap_H01",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.7071067811865476,
-            "w": -0.7071067811865475
-          },
-          "translation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 836,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.991,
-          "spawn_chance_under": 0.99175
-        },
-        "furniture_definition": "FD_BlockDamage_Cap_H02",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 836,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.99175,
-          "spawn_chance_under": 0.9925
-        },
-        "furniture_definition": "FD_BlockDamage_Cap_H02",
+        "furniture_definition": "FD_BlockDamage_Cap_H03",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -2523,10 +2721,10 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.9925,
-          "spawn_chance_under": 0.99325
+          "spawn_chance_over": 0.991,
+          "spawn_chance_under": 0.9925
         },
-        "furniture_definition": "FD_BlockDamage_Cap_H02",
+        "furniture_definition": "FD_BlockDamage_Cap_H03",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -2556,10 +2754,10 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.99325,
+          "spawn_chance_over": 0.9925,
           "spawn_chance_under": 0.994
         },
-        "furniture_definition": "FD_BlockDamage_Cap_H02",
+        "furniture_definition": "FD_BlockDamage_Cap_H03",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -2590,48 +2788,15 @@
           "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.994,
-          "spawn_chance_under": 0.99475
+          "spawn_chance_under": 0.9955
         },
-        "furniture_definition": "FD_BlockDamage_Cap_H03",
+        "furniture_definition": "FD_BlockDamage_Cap_H04",
         "transform": {
           "rotation": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0,
             "w": 1.0
-          },
-          "translation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 836,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.99475,
-          "spawn_chance_under": 0.9955
-        },
-        "furniture_definition": "FD_BlockDamage_Cap_H03",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.7071067811865476,
-            "w": 0.7071067811865476
           },
           "translation": {
             "x": 0.0,
@@ -2656,106 +2821,7 @@
           "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.9955,
-          "spawn_chance_under": 0.99625
-        },
-        "furniture_definition": "FD_BlockDamage_Cap_H03",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 1.0,
-            "w": 6.123233995736766e-17
-          },
-          "translation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 836,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.99625,
           "spawn_chance_under": 0.997
-        },
-        "furniture_definition": "FD_BlockDamage_Cap_H03",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.7071067811865476,
-            "w": -0.7071067811865475
-          },
-          "translation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 836,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.997,
-          "spawn_chance_under": 0.99775
-        },
-        "furniture_definition": "FD_BlockDamage_Cap_H04",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 836,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.99775,
-          "spawn_chance_under": 0.9985
         },
         "furniture_definition": "FD_BlockDamage_Cap_H04",
         "transform": {
@@ -2787,8 +2853,8 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.9985,
-          "spawn_chance_under": 0.99925
+          "spawn_chance_over": 0.997,
+          "spawn_chance_under": 0.9985
         },
         "furniture_definition": "FD_BlockDamage_Cap_H04",
         "transform": {
@@ -2820,7 +2886,7 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.99925,
+          "spawn_chance_over": 0.9985,
           "spawn_chance_under": 1.0
         },
         "furniture_definition": "FD_BlockDamage_Cap_H04",
@@ -2853,7 +2919,7 @@
           "seed_offset": 836,
           "search_queries": [],
           "tile_requirements": [],
-          "spawn_chance_over": 0.9,
+          "spawn_chance_over": 0.8,
           "spawn_chance_under": 1.0
         },
         "furniture_definition": "FD_UnderFloor",

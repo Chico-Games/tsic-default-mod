@@ -172,7 +172,7 @@
     },
     "starting_health": 134,
     "furniture_armour": 2,
-    "destructible_collection": "/Game/Furniture/Televisions/GeometryCollections/GCS_TV_65inches.GCS_TV_65inches",
+    "destructible_collection": "/Game/Furniture/Televisions/GeometryCollections/GCS_TV_CRT.GCS_TV_CRT",
     "destruction_impulse_strength": 0,
     "loot_dropped_on_death": [
       "LD_TelevisionLoot"
@@ -198,9 +198,9 @@
     "blocking_collision_boxes": [
       {
         "offset": {
-          "x": 0.01,
-          "y": 1.18,
-          "z": 46.0
+          "x": 0,
+          "y": -5.05,
+          "z": 25.6
         },
         "rotation": {
           "pitch": 0,
@@ -208,18 +208,18 @@
           "roll": 0
         },
         "box_size": {
-          "x": 68.01,
-          "y": 1.73,
-          "z": 40.51
+          "x": 39.0,
+          "y": 24.0,
+          "z": 25.0
         }
       }
     ],
     "support_collision_boxes": [
       {
         "offset": {
-          "x": 0.01,
-          "y": 0.1,
-          "z": 44.76
+          "x": 0,
+          "y": -5.05,
+          "z": 25.6
         },
         "rotation": {
           "pitch": 0,
@@ -227,9 +227,9 @@
           "roll": 0
         },
         "box_size": {
-          "x": 75.87,
-          "y": 15.92,
-          "z": 47.74
+          "x": 40.5,
+          "y": 25.5,
+          "z": 26.0
         }
       }
     ],
@@ -280,7 +280,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/FlatPack/SM_TV_65inches/SM_TV_65inches_FP.SM_TV_65inches_FP",
+    "static_mesh": "/Game/Furniture/Televisions/Meshes/SM_TV_CRT.SM_TV_CRT",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -288,46 +288,6 @@
     "random_material_overrides": [],
     "loot_positions": [],
     "weighted_chance": 1000,
-    "world_gen_priority": 6000,
-    "flat_pack": {
-      "position_texture": "/Game/Furniture/FlatPack/SM_TV_65inches/T_TV_65inches_FP_Pos.T_TV_65inches_FP_Pos",
-      "rotation_texture": "/Game/Furniture/FlatPack/SM_TV_65inches/T_TV_65inches_FP_Rot.T_TV_65inches_FP_Rot",
-      "assemble_materials": [
-        "/Game/Furniture/FlatPack/SM_TV_65inches/MI_TV_65inches_FP_0.MI_TV_65inches_FP_0",
-        "/Game/Furniture/FlatPack/SM_TV_65inches/MI_TV_65inches_FP_1.MI_TV_65inches_FP_1"
-      ],
-      "frames": 150,
-      "frames_per_second": 30.0,
-      "box_centre": {
-        "x": 0.005,
-        "y": 0.101,
-        "z": 0.02
-      },
-      "box_width": 148.13,
-      "box_depth": 85.39,
-      "box_height": 16.25,
-      "box_board": 0.8,
-      "flap_frames": {
-        "x": 1.0,
-        "y": 12.0
-      },
-      "flat_frames": {
-        "x": 26.0,
-        "y": 54.0
-      },
-      "fade_frames": {
-        "x": 36.0,
-        "y": 54.0
-      },
-      "dowels_gone_frame": 97.0,
-      "screws": [],
-      "dowels": [],
-      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
-      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
-      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
-      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
-      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
-      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
-    }
+    "world_gen_priority": 6000
   }
 }

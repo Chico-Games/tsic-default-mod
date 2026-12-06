@@ -43,9 +43,9 @@
     "blocking_collision_boxes": [
       {
         "offset": {
-          "x": 1.27,
-          "y": 1.58,
-          "z": 11.83
+          "x": 2.5,
+          "y": -22.5,
+          "z": 59.2
         },
         "rotation": {
           "pitch": 0,
@@ -53,52 +53,18 @@
           "roll": 0
         },
         "box_size": {
-          "x": 18.26,
-          "y": 32.55,
-          "z": 5.44
-        }
-      },
-      {
-        "offset": {
-          "x": -1.67,
-          "y": -3.71,
-          "z": 45.71
-        },
-        "rotation": {
-          "pitch": 0,
-          "yaw": 0,
-          "roll": 0
-        },
-        "box_size": {
-          "x": 10.97,
-          "y": 30.42,
-          "z": 9.67
-        }
-      },
-      {
-        "offset": {
-          "x": -0.83,
-          "y": -19.53,
-          "z": 26.65
-        },
-        "rotation": {
-          "pitch": 0,
-          "yaw": 0,
-          "roll": 0
-        },
-        "box_size": {
-          "x": 10.13,
-          "y": 11.07,
-          "z": 5.43
+          "x": 27.5,
+          "y": 47.5,
+          "z": 59.2
         }
       }
     ],
     "support_collision_boxes": [
       {
         "offset": {
-          "x": 0.11,
-          "y": 0.18,
-          "z": 29.13
+          "x": 2.5,
+          "y": -22.5,
+          "z": 59.2
         },
         "rotation": {
           "pitch": 0,
@@ -106,9 +72,9 @@
           "roll": 0
         },
         "box_size": {
-          "x": 24.37,
-          "y": 39.89,
-          "z": 32.65
+          "x": 30.5,
+          "y": 50.5,
+          "z": 62.0
         }
       }
     ],
@@ -120,9 +86,9 @@
         "w": 1
       },
       "translation": {
-        "x": -0.72,
-        "y": 24.14,
-        "z": 0.75
+        "x": 2.5,
+        "y": -22.5,
+        "z": 0
       },
       "scale3_d": {
         "x": 1,
@@ -131,13 +97,13 @@
       }
     },
     "is_draggable": true,
-    "display_name": "Sewing Machine",
+    "display_name": "Sewing Station",
     "description": "A sturdy sewing machine for processing fabric. Turns frayed fabric into hemmed fabric suitable for clothing and equipment.",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/FlatPack/SM_SewingMachine/SM_SewingMachine_FP.SM_SewingMachine_FP",
+    "static_mesh": "/Game/Furniture/SewingStation/Meshes/SM_SewingStation.SM_SewingStation",
     "casts_shadow": false,
     "collision_profile_name": {
       "name": "Furniture"
@@ -183,9 +149,9 @@
         "presentation": "flat",
         "surface": {
           "offset": {
-            "x": 9.0,
-            "y": 4.4,
-            "z": 18.8
+            "x": 9.6,
+            "y": -19.9,
+            "z": 79.2
           },
           "yaw": 0.0,
           "width": 22.0,
@@ -207,9 +173,9 @@
         "visible_when_empty": false,
         "surface": {
           "offset": {
-            "x": -9.0,
-            "y": 4.4,
-            "z": 18.8
+            "x": -8.4,
+            "y": -19.9,
+            "z": 79.2
           },
           "yaw": 0.0,
           "width": 22.0,
@@ -233,50 +199,10 @@
           "hz": 18.0
         },
         "action_label": "Sew",
-        "anim": "/Game/Furniture/SewingMachine/Animations/A_SewingRunFast.A_SewingRunFast",
-        "anim_mesh": "/Game/Furniture/SewingMachine/Meshes/SKM_SewingMachine.SKM_SewingMachine",
+        "anim": "/Game/Furniture/SewingStation/Animations/A_SewingStationRunFast.A_SewingStationRunFast",
+        "anim_mesh": "/Game/Furniture/SewingStation/Meshes/SKM_SewingStation.SKM_SewingStation",
         "working_sound": "toggled_on_audio"
       }
-    },
-    "flat_pack": {
-      "position_texture": "/Game/Furniture/FlatPack/SM_SewingMachine/T_SewingMachine_FP_Pos.T_SewingMachine_FP_Pos",
-      "rotation_texture": "/Game/Furniture/FlatPack/SM_SewingMachine/T_SewingMachine_FP_Rot.T_SewingMachine_FP_Rot",
-      "assemble_materials": [
-        "/Game/Furniture/FlatPack/SM_SewingMachine/MI_SewingMachine_FP_0.MI_SewingMachine_FP_0",
-        "/Game/Furniture/FlatPack/SM_SewingMachine/MI_SewingMachine_FP_1.MI_SewingMachine_FP_1"
-      ],
-      "frames": 150,
-      "frames_per_second": 30.0,
-      "box_centre": {
-        "x": -0.004,
-        "y": -0.001,
-        "z": -0.0
-      },
-      "box_width": 44.47,
-      "box_depth": 75.58,
-      "box_height": 60.45,
-      "box_board": 0.8,
-      "flap_frames": {
-        "x": 1.0,
-        "y": 12.0
-      },
-      "flat_frames": {
-        "x": 26.0,
-        "y": 54.0
-      },
-      "fade_frames": {
-        "x": 36.0,
-        "y": 54.0
-      },
-      "dowels_gone_frame": 63.0,
-      "screws": [],
-      "dowels": [],
-      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
-      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
-      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
-      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
-      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
-      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
     }
   }
 }
