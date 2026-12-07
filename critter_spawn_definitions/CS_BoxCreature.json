@@ -1,0 +1,27 @@
+{
+  "id": "CS_BoxCreature",
+  "class": "CritterSpawnDefinition",
+  "schema_version": 2,
+  "properties": {
+    "creature": "/Script/TSIC.BoxCreature",
+    "interval": 150.0,
+    "chance": 0.5,
+    "ahead_min": 1800.0,
+    "ahead_max": 3200.0,
+    "max_alive": 3,
+    "hidden_share": 0.5,
+    "despawn_distance": 7000.0,
+    "death_drop_table": [
+      {
+        "world_item": "FD_Tape_SI",
+        "count": 1,
+        "weight": 1
+      },
+      {
+        "world_item": "FD_MetalScrews_SI",
+        "count": 2,
+        "weight": 1
+      }
+    ]
+  }
+}
