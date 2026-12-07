@@ -6,6 +6,7 @@
   "properties": {
     "starting_health": 40,
     "furniture_armour": 1,
+    "ambush": {"creature": "/Script/TSIC.BoxCreature", "chance": 0.1},
     "break_ragdoll": {
       "skeletal_mesh": "/Game/Furniture/WareHouse/CardboardBoxBreak/SK_CardboardBoxBreak.SK_CardboardBoxBreak",
       "target_animation": "/Game/Furniture/WareHouse/CardboardBoxBreak/AS_CardboardBoxBreak_Open.AS_CardboardBoxBreak_Open",
