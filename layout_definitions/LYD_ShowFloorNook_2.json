@@ -7,6 +7,49 @@
     "layout_objects": [
       {
         "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Entity.RandomGeneration.FurnitureType.Television"
+              ],
+              "b_not": false
+            }
+          ],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 142.0,
+            "y": -2.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
           "name": "PROXY_ACTOR",
           "value": 0
         },
@@ -113,134 +156,6 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FlatscreenTelevisionTV_FC",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": -0.0,
-            "z": 0.7071067940926234,
-            "w": 0.7071067682804715
-          },
-          "translation": {
-            "x": 114.85,
-            "y": -2.035734613763225,
-            "z": 79.10941089361107
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureCategory.LivingRoom"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.Table"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Entity.RandomGeneration.Size.Small"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "furniture_definition": "FD_TVShelf_DF",
-        "transform": {
-          "rotation": {
-            "x": -0.0,
-            "y": 0.0,
-            "z": -0.7071067793179014,
-            "w": 0.7071067830551937
-          },
-          "translation": {
-            "x": 130.381,
-            "y": 62.5,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureCategory.LivingRoom"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.Table"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Entity.RandomGeneration.Size.Small"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -249,7 +164,7 @@
             "w": 1.0
           },
           "translation": {
-            "x": 25.091,
+            "x": 20.0,
             "y": 31.306,
             "z": 2.2737367544323206e-13
           },

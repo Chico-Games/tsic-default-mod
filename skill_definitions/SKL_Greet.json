@@ -37,16 +37,19 @@
         "actions": [
           {
             "do": "face",
-            "target": "$In.Target"
-          },
-          {
-            "do": "wait",
-            "seconds": 1.5
+            "target": "$In.Target",
+            "track": true
           }
         ],
         "transitions": [
           {
-            "on": "actions_succeeded",
+            "on": "tick",
+            "conditions": [
+              {
+                "if": "timer_elapsed",
+                "seconds": 1.5
+              }
+            ],
             "to": "Stamp"
           },
           {
@@ -60,16 +63,19 @@
         "actions": [
           {
             "do": "face",
-            "target": "$In.Target"
-          },
-          {
-            "do": "wait",
-            "seconds": 4
+            "target": "$In.Target",
+            "track": true
           }
         ],
         "transitions": [
           {
-            "on": "actions_succeeded",
+            "on": "tick",
+            "conditions": [
+              {
+                "if": "timer_elapsed",
+                "seconds": 4
+              }
+            ],
             "to": "Stamp"
           },
           {
