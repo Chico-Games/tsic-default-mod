@@ -8,7 +8,7 @@
       "id": "buildsite-root", "widget": "panel", "layout": "overlay", "style": "panel.flat",
       "bind": { "visible": "UI.Hud.Visibility[all].bHidden ? false : UI.BuildSite.Target.EntityId > 0" },
       "children": [
-        { "id": "buildsite-card", "widget": "panel", "layout": "vertical", "style": "hud.buildsite.card", "gap": 2, "width": 240, "slot": { "anchor": "right-center", "offset": [-24, 0] },
+        { "id": "buildsite-card", "widget": "panel", "layout": "vertical", "style": "hud.buildsite.card", "gap": 2, "width": 290, "slot": { "anchor": "right-center", "offset": [-24, 0] },
           "children": [
             { "widget": "text", "style": "hud.buildsite.eyebrow", "text": "Blueprint" },
             { "widget": "text", "style": "hud.buildsite.name", "wrap": true, "slot": { "padding": [0, 0, 0, 6] }, "bind": { "text": "UI.BuildSite.Target.FurnitureName" } },
@@ -19,9 +19,11 @@
                   { "widget": "panel", "style": "hud.buildsite.icon", "width": 20, "height": 20, "slot": { "valign": "center" },
                     "children": [ { "widget": "image", "bind": { "source": "\"item:{item.ItemId}\"", "size": "'18,18'" } } ] },
                   { "widget": "text", "slot": { "fill": true, "valign": "center" },
-                    "bind": { "text": "item.Name", "style": "item.Added >= item.Needed ? 'hud.buildsite.done' : (item.Added == 0 ? 'hud.buildsite.none' : 'hud.buildsite.part')" } },
+                    "bind": { "text": "item.Name", "style": "item.Added >= item.Needed ? 'hud.buildsite.done' : (item.Owned > 0 ? 'hud.buildsite.part' : 'hud.buildsite.none')" } },
                   { "widget": "text", "slot": { "valign": "center" },
-                    "bind": { "text": "\"{item.Added} / {item.Needed}\"", "style": "item.Added >= item.Needed ? 'hud.buildsite.done' : (item.Added == 0 ? 'hud.buildsite.none' : 'hud.buildsite.part')" } }
+                    "bind": { "text": "\"{item.Added} / {item.Needed}\"", "style": "item.Added >= item.Needed ? 'hud.buildsite.done' : (item.Owned > 0 ? 'hud.buildsite.part' : 'hud.buildsite.none')" } },
+                  { "widget": "text", "slot": { "valign": "center" },
+                    "bind": { "text": "\"have {item.Owned}\"", "visible": "item.Added < item.Needed", "style": "item.Owned > 0 ? 'hud.buildsite.part' : 'hud.buildsite.none'" } }
                 ] } },
             { "widget": "panel", "style": "hud.buildsite.rule", "height": 1, "slot": { "padding": [0, 7, 0, 6] } },
             { "widget": "text", "wrap": true,

@@ -83,20 +83,20 @@
                 { "id": "action-divider", "widget": "panel", "style": "hud.rule", "height": 1, "slot": { "padding": [0, 6, 0, 6] },
                   "bind": { "visible": "UI.Hud.Visibility[interaction].bHidden ? false : UI.Interaction.Targets.Targets.Num > 0" } },
                 { "id": "action-rows", "widget": "list", "style": "list", "selectable": false, "row_key": "BehaviorTagName",
-                  "bind": { "items": "UI.BehaviorBar.Entries.Entries" }, "where": "item.bVisible ? item.StatusInt != 1 : false",
+                  "bind": { "items": "UI.BehaviorBar.Entries.Entries" }, "where": "item.bVisible ? (item.StatusInt != 1 ? true : item.SubText != '') : false",
                   "template": { "widget": "panel", "layout": "horizontal", "gap": 6, "slot": { "padding": [0, 2, 0, 2] },
                     "children": [
                       { "widget": "panel", "slot": { "fill": true } },
                       { "widget": "text", "slot": { "valign": "center" },
                         "bind": {
                           "text": "item.DisplayName",
-                          "style": "item.StatusInt == 2 ? 'hud.action.cooldown' : (item.StatusInt == 3 ? 'hud.action.used' : 'hud.action.row')"
+                          "style": "item.StatusInt == 2 ? 'hud.action.cooldown' : (item.StatusInt == 1 ? 'hud.action.used' : (item.StatusInt == 3 ? 'hud.action.used' : 'hud.action.row'))"
                         } },
                       { "widget": "text", "max_chars": 30, "slot": { "valign": "center" },
                         "bind": {
                           "text": "item.SubText",
                           "visible": "item.SubText != ''",
-                          "style": "item.StatusInt == 3 ? 'hud.action.sub.used' : 'hud.action.sub'"
+                          "style": "item.StatusInt == 1 ? 'hud.action.sub.used' : (item.StatusInt == 3 ? 'hud.action.sub.used' : 'hud.action.sub')"
                         } },
                       { "widget": "panel", "layout": "overlay", "height": 29, "slot": { "valign": "center" },
                         "children": [
