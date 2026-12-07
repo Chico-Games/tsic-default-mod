@@ -3444,6 +3444,98 @@
                         {
                           "widget": "text",
                           "style": "cheat.section.title",
+                          "text": "SPAWN CRITTERS AND ODDITIES",
+                          "slot": {
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              8
+                            ]
+                          }
+                        },
+                        {
+                          "widget": "panel",
+                          "layout": "horizontal",
+                          "wrap": true,
+                          "gap": 6,
+                          "slot": {
+                            "padding": [
+                              0,
+                              0,
+                              0,
+                              6
+                            ]
+                          },
+                          "children": [
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Box Scuttler",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-box-scuttler",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_BoxCreature 1 {#cm-target.value}"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Box Scuttler (shut)",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-box-scuttler-shut",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_BoxCreature 0 {#cm-target.value}"
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "widget": "text",
+                          "style": "cheat.meta",
+                          "wrap": true,
+                          "text": "Spawns in front of the target player. Shut ones sit as a loot box until nobody is near or looking.",
+                          "slot": {
+                            "padding": [
+                              0,
+                              2,
+                              0,
+                              0
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "widget": "panel",
+                      "layout": "vertical",
+                      "style": "cheat.section",
+                      "slot": {
+                        "padding": [
+                          0,
+                          0,
+                          0,
+                          10
+                        ]
+                      },
+                      "children": [
+                        {
+                          "widget": "text",
+                          "style": "cheat.section.title",
                           "text": "BEHAVIOUR",
                           "slot": {
                             "padding": [
