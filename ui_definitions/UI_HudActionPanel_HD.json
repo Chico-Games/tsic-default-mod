@@ -3,7 +3,7 @@
   "class": "UiScreenDefinition",
   "properties": {
     "layer": "hud",
-    "uses": [ "UI.Hud.Visibility", "UI.BehaviorBar.Entries", "UI.Interaction.Targets", "UI.Upgrade.Target", "UI.Input.Mode.Changed", "UI.CircularProgress.State" ],
+    "uses": [ "UI.Hud.Visibility", "UI.BehaviorBar.Entries", "UI.Interaction.Targets", "UI.Upgrade.Target", "UI.Input.Mode.Changed", "UI.CircularProgress.State", "UI.BuildSite.Target" ],
     "tree": {
       "id": "action-root", "widget": "panel", "layout": "overlay", "style": "panel.flat",
       "bind": { "visible": "UI.Hud.Visibility[actionbar].bHidden ? false : !UI.Hud.Visibility[all].bHidden" },
@@ -20,7 +20,7 @@
                       "bind": { "glyph": "UI.Interaction.Targets.Targets[0].Category == '' ? 'interact' : UI.Interaction.Targets.Targets[0].Category" } },
                     { "id": "target-name-text", "widget": "text", "style": "hud.target.name", "justify": "Right", "wrap_at": 320, "slot": { "valign": "center" },
                       "bind": {
-                        "text": "UI.Interaction.Targets.Targets[0].Name",
+                        "text": "UI.BuildSite.Target.EntityId > 0 ? \"{UI.BuildSite.Target.FurnitureName} blueprint\" : UI.Interaction.Targets.Targets[0].Name",
                         "colour": "UI.Interaction.Targets.Targets[0].Category == 'crafting' ? '#f0cd8a' : (UI.Interaction.Targets.Targets[0].Category == 'plantable' ? '#a9e2a0' : (UI.Interaction.Targets.Targets[0].Category == 'storage' ? '#d9c9f2' : (UI.Interaction.Targets.Targets[0].Category == 'door' ? '#c9d9ea' : (UI.Interaction.Targets.Targets[0].Category == 'toggle' ? '#f2e394' : (UI.Interaction.Targets.Targets[0].Category == 'loot' ? '#f2d3a4' : (UI.Interaction.Targets.Targets[0].Category == 'cart' ? '#98d4c8' : (UI.Interaction.Targets.Targets[0].Category == 'elevator' ? '#d5e0a8' : (UI.Interaction.Targets.Targets[0].Category == 'teleporter' ? '#c5a8f0' : (UI.Interaction.Targets.Targets[0].Category == 'text' ? '#e8d8b0' : '#e8e2d5')))))))))"
                       } }
                   ] },
@@ -62,6 +62,18 @@
                         "visible": "UI.Interaction.Targets.Targets[0].HoldStatus == '' ? false : UI.Interaction.Targets.Targets[0].HoldStatus != 'Available'"
                       } }
                   ] },
+                { "id": "target-costs", "widget": "list", "style": "list", "selectable": false, "row_key": "ItemId", "slot": { "align": "right", "padding": [0, 4, 0, 0] },
+                  "bind": { "items": "UI.BuildSite.Target.Costs", "visible": "UI.Hud.Visibility[interaction].bHidden ? false : UI.BuildSite.Target.EntityId > 0" },
+                  "template": { "widget": "panel", "layout": "horizontal", "gap": 6, "slot": { "align": "right", "padding": [0, 1, 0, 1] },
+                    "children": [
+                      { "widget": "panel", "slot": { "fill": true } },
+                      { "widget": "text", "slot": { "valign": "center" },
+                        "bind": { "text": "item.Name", "style": "item.Added >= item.Needed ? 'hud.buildsite.done' : (item.Added == 0 ? 'hud.buildsite.none' : 'hud.buildsite.part')" } },
+                      { "widget": "text", "slot": { "valign": "center" },
+                        "bind": { "text": "\"{item.Added}/{item.Needed}\"", "style": "item.Added >= item.Needed ? 'hud.buildsite.done' : (item.Added == 0 ? 'hud.buildsite.none' : 'hud.buildsite.part')" } },
+                      { "widget": "image", "slot": { "valign": "center" },
+                        "bind": { "source": "\"item:{item.ItemId}\"", "size": "'20,20'" } }
+                    ] } },
                 { "id": "upgradable-badge", "widget": "panel", "layout": "horizontal", "gap": 6, "slot": { "align": "right" },
                   "bind": { "visible": "UI.Upgrade.Target.EntityId > 0 ? UI.Upgrade.Target.bHasUpgradeTool : false" },
                   "children": [
