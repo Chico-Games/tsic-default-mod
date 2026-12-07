@@ -136,7 +136,7 @@
       {
         "id": "bed",
         "layout": "Grid",
-        "width": 2,
+        "width": 1,
         "height": 3,
         "accepts": [
           "wood"
@@ -144,21 +144,22 @@
         "presentation": "flat",
         "surface": {
           "offset": {
-            "x": 19.0,
-            "y": 10.4,
+            "x": 38.0,
+            "y": -0.5,
             "z": 90.2
           },
-          "yaw": 0.0,
-          "width": 20.0,
-          "depth": 34,
+          "yaw": 180.0,
+          "width": 15.4,
+          "depth": 46.2,
           "camera_distance": 220.0,
-          "camera_pitch": -52.0
+          "camera_pitch": -52.0,
+          "cell_size": 15.4
         }
       },
       {
         "id": "outfeed",
         "layout": "Grid",
-        "width": 2,
+        "width": 1,
         "height": 3,
         "accepts": [
           "wood"
@@ -168,13 +169,14 @@
         "visible_when_empty": false,
         "surface": {
           "offset": {
-            "x": -19.0,
-            "y": 10.4,
+            "x": -38.0,
+            "y": -4.7,
             "z": 90.2
           },
-          "yaw": 0.0,
-          "width": 20.0,
-          "depth": 34
+          "yaw": 180.0,
+          "width": 15.4,
+          "depth": 46.2,
+          "cell_size": 15.4
         }
       }
     ],
@@ -194,8 +196,19 @@
           "hz": 18.0
         },
         "action_label": "Saw",
-        "anim": "/Game/Furniture/CraftingBenches/SawBench/Meshes/A_TableSaw_Run.A_TableSaw_Run",
+        "anim": "/Game/Furniture/CraftingBenches/SawBench/Meshes/A_TableSaw_Cut.A_TableSaw_Cut",
         "anim_mesh": "/Game/Furniture/CraftingBenches/SawBench/Meshes/SKM_TableSaw.SKM_TableSaw",
+        "anim_follows_work": true,
+        "workpiece": {
+          "mesh": "/Game/Furniture/CraftingBenches/SawBench/Meshes/SKM_Plank.SKM_Plank",
+          "anim": "/Game/Furniture/CraftingBenches/SawBench/Meshes/A_Plank_RipCut.A_Plank_RipCut",
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "yaw": 0.0
+        },
         "working_sound": "toggled_on_audio"
       }
     },

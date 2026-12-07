@@ -1,0 +1,117 @@
+{
+  "id": "FD_GardenLadder_LA",
+  "asset_path": "/Game/Furniture/GardenDeck/Furniture/FD_GardenLadder_LA",
+  "class": "ULadderDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 100,
+    "furniture_armour": 1,
+    "destructible_collection": "/Game/Furniture/GardenDeck/GeometryCollections/GCS_GardenLadder.GCS_GardenLadder",
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_WoodenStepStoolLoot"
+    ],
+    "constructable_item_to_grant": "ID_GardenLadder_CI",
+    "deconstruction_tier": 1,
+    "catalogue_type": "Fixtures",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_WoodenPlank_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 1
+      }
+    ],
+    "blocking_collision_boxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 126
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 24,
+          "y": 35,
+          "z": 126
+        }
+      }
+    ],
+    "building_base": {
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "upgrade_recipe": "",
+    "is_draggable": true,
+    "drag_tier": 0,
+    "drag_mass": 1,
+    "friction": 0.7,
+    "restitution": 0.3,
+    "drag_linear_damping": 5,
+    "drag_angular_damping": 1.25,
+    "drag_max_angular_velocity": 90,
+    "release_linear_damping": 0.01,
+    "release_angular_damping": 0.05,
+    "display_name": "Wooden Ladder",
+    "description": "A long pine ladder with steel tie rods. Lean it on a wall and climb.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/GardenDeck/Meshes/SM_GardenLadder.SM_GardenLadder",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 6000,
+    "interaction_hold_time": 0.0,
+    "interaction_prompt_text": "Climb",
+    "climb_path": {
+      "bottom": {
+        "x": 0.0,
+        "y": 33.65,
+        "z": 0.0
+      },
+      "top": {
+        "x": 0.0,
+        "y": -33.65,
+        "z": 251.14
+      },
+      "climb_side": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "rung_spacing": 28.0,
+      "first_rung": 25.0
+    }
+  }
+}

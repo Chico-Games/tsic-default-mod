@@ -15,7 +15,16 @@
     "collision_profile_name": {
       "name": "Furniture"
     },
-    "random_material_overrides": [],
+    "random_material_overrides": [
+      {
+        "key": 0,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Floors/Carpet70s/MI_Carpet60sKids_Stars.MI_Carpet60sKids_Stars"
+          ]
+        }
+      }
+    ],
     "loot_positions": [],
     "weighted_chance": 1000,
     "world_gen_priority": 10000,
