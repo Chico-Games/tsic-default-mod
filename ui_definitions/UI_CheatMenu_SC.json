@@ -3501,6 +3501,23 @@
                                   }
                                 }
                               }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Rat",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-rat",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_Rat 1 {#cm-target.value}"
+                                  }
+                                }
+                              }
                             }
                           ]
                         },

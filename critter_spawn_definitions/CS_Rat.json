@@ -1,0 +1,23 @@
+{
+  "id": "CS_Rat",
+  "class": "CritterSpawnDefinition",
+  "schema_version": 2,
+  "properties": {
+    "creature": "/Script/TSIC.RatCreature",
+    "interval": 45.0,
+    "chance": 0.6,
+    "ahead_min": 1200.0,
+    "ahead_max": 2600.0,
+    "max_alive": 4,
+    "hidden_share": 0.0,
+    "despawn_distance": 5000.0,
+    "drop_chance": 0.34,
+    "death_drop_table": [
+      {
+        "world_item": "FD_RatMeat_SI",
+        "count": 1,
+        "weight": 1
+      }
+    ]
+  }
+}
