@@ -1,0 +1,17 @@
+{
+  "id": "CS_Flies",
+  "class": "CritterSpawnDefinition",
+  "schema_version": 2,
+  "properties": {
+    "creature": "/Script/TSIC.FlySwarm",
+    "interval": 75.0,
+    "chance": 0.6,
+    "ahead_min": 1000.0,
+    "ahead_max": 2400.0,
+    "max_alive": 2,
+    "hidden_share": 0.0,
+    "despawn_distance": 4500.0,
+    "drop_chance": 0.0,
+    "death_drop_table": []
+  }
+}

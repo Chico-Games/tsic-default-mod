@@ -3518,6 +3518,57 @@
                                   }
                                 }
                               }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Cockroaches",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-roach",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_Cockroach 1 {#cm-target.value}"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Pigeons",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-pigeon",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_Pigeon 1 {#cm-target.value}"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Flies",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-flies",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_Flies 1 {#cm-target.value}"
+                                  }
+                                }
+                              }
                             }
                           ]
                         },
