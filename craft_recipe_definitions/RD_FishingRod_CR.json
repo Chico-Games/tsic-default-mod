@@ -1,0 +1,37 @@
+{
+  "id": "RD_FishingRod_CR",
+  "asset_path": "/Game/Items/Equipment/Tools/FishingRod/RD_FishingRod_CR",
+  "class": "UCraftRecipeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "recipe_tags": [],
+    "input": [
+      {
+        "key": "ID_WoodenDowel_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_PlantFibre_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_Tape_CM",
+        "value": 1
+      },
+      {
+        "key": "ID_BentFork_CM",
+        "value": 1
+      }
+    ],
+    "output": [
+      {
+        "key": "ID_FishingRod_EQ",
+        "value": 1
+      }
+    ],
+    "duration": 4.0,
+    "stations": [
+      "Station.CraftingTableTierOne"
+    ]
+  }
+}

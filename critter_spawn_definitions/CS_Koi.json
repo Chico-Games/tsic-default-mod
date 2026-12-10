@@ -3,17 +3,11 @@
   "class": "CritterSpawnDefinition",
   "schema_version": 2,
   "properties": {
-    "creature": "/Script/TSIC.KoiShoal",
+    "creature": "/Script/TSIC.FishShoal",
     "interval": 600.0,
     "chance": 0.0,
     "max_alive": 0,
-    "drop_chance": 1.0,
-    "death_drop_table": [
-      {
-        "world_item": "FD_WholeKoi_SI",
-        "count": 1,
-        "weight": 1
-      }
-    ]
+    "drop_chance": 0.0,
+    "death_drop_table": []
   }
 }
