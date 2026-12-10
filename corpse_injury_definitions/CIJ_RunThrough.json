@@ -1,0 +1,29 @@
+{
+  "id": "CIJ_RunThrough",
+  "class": "CorpseInjuryDefinition",
+  "schema_version": 2,
+  "properties": {
+    "weight": 2.0,
+    "blood_min": 0.65,
+    "blood_max": 0.85,
+    "weapons": [
+      {
+        "mesh": "/Game/Items/Equipment/Weapons/SpoonSpear/Meshes/SM_SpoonSpear_Pickup.SM_SpoonSpear_Pickup",
+        "turned": false,
+        "sunk": 0.25
+      },
+      {
+        "mesh": "/Game/Items/Equipment/Weapons/PizzaCutterLamp/Meshes/SM_PizzaCutterLamp_Pickup.SM_PizzaCutterLamp_Pickup",
+        "turned": false,
+        "sunk": 0.25
+      },
+      {
+        "mesh": "/Game/Items/Equipment/Weapons/Crowbar/Meshes/SM_Crowbar_Pickup.SM_Crowbar_Pickup",
+        "turned": false,
+        "sunk": 0.25
+      }
+    ],
+    "weapon_chance": 1.0,
+    "chunks_max": 1
+  }
+}

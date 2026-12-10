@@ -1,0 +1,29 @@
+{
+  "id": "CIJ_Mauled",
+  "class": "CorpseInjuryDefinition",
+  "schema_version": 2,
+  "properties": {
+    "weight": 1.6,
+    "blood_min": 0.85,
+    "blood_max": 1.0,
+    "wounds": [
+      {
+        "bone": "spine_04",
+        "radius": 30
+      },
+      {
+        "bone": "spine_02",
+        "radius": 26
+      },
+      {
+        "bone": "thigh",
+        "radius": 22
+      },
+      {
+        "bone": "head",
+        "radius": 20
+      }
+    ],
+    "chunks_max": 6
+  }
+}

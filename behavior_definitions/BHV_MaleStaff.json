@@ -191,6 +191,20 @@
                   },
                   {
                     "if": "chance",
+                    "p": 0.6
+                  }
+                ],
+                "to": "InspectBody"
+              },
+              {
+                "on": "actions_succeeded",
+                "conditions": [
+                  {
+                    "if": "carrying_prop",
+                    "negate": true
+                  },
+                  {
+                    "if": "chance",
                     "p": 0.5
                   }
                 ],
@@ -198,6 +212,25 @@
               },
               {
                 "on": "actions_succeeded",
+                "to": "Wander"
+              }
+            ]
+          },
+          {
+            "name": "InspectBody",
+            "actions": [
+              {
+                "do": "run_skill",
+                "skill": "SKL_InspectBody"
+              }
+            ],
+            "transitions": [
+              {
+                "on": "actions_succeeded",
+                "to": "Wander"
+              },
+              {
+                "on": "action_failed",
                 "to": "Wander"
               }
             ]

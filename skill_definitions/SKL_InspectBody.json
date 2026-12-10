@@ -1,0 +1,105 @@
+{
+  "id": "SKL_InspectBody",
+  "class": "SkillDefinition",
+  "properties": {
+    "vars": {
+      "Piece": "actor"
+    },
+    "states": [
+      {
+        "name": "Find",
+        "initial": true,
+        "actions": [
+          {
+            "do": "find_furniture",
+            "out": "$Var.Piece",
+            "radius": 3000,
+            "max_size": 130,
+            "require_tag": "Entity.RandomGeneration.FurnitureType.Blood"
+          }
+        ],
+        "transitions": [
+          {
+            "on": "actions_succeeded",
+            "to": "Approach"
+          },
+          {
+            "on": "action_failed",
+            "result": "failed"
+          }
+        ]
+      },
+      {
+        "name": "Approach",
+        "actions": [
+          {
+            "do": "move_to",
+            "target": "$Var.Piece",
+            "acceptance_from_actor": "$Var.Piece",
+            "acceptance": 70,
+            "speed_profile": "walk"
+          }
+        ],
+        "transitions": [
+          {
+            "on": "tick",
+            "conditions": [
+              {
+                "if": "is_valid",
+                "ref": "$Var.Piece",
+                "negate": true
+              }
+            ],
+            "result": "failed"
+          },
+          {
+            "on": "actions_succeeded",
+            "to": "Face"
+          },
+          {
+            "on": "action_failed",
+            "result": "failed"
+          }
+        ]
+      },
+      {
+        "name": "Face",
+        "actions": [
+          {
+            "do": "face",
+            "target": "$Var.Piece"
+          }
+        ],
+        "transitions": [
+          {
+            "on": "actions_succeeded",
+            "to": "Inspect"
+          },
+          {
+            "on": "action_failed",
+            "result": "failed"
+          }
+        ]
+      },
+      {
+        "name": "Inspect",
+        "actions": [
+          {
+            "do": "play_animation",
+            "animation": "/Game/Characters/Enemies/MaleStaff/Animations/UE5/AM_MaleStaff_Inspect.AM_MaleStaff_Inspect"
+          }
+        ],
+        "transitions": [
+          {
+            "on": "actions_succeeded",
+            "result": "succeeded"
+          },
+          {
+            "on": "action_failed",
+            "result": "failed"
+          }
+        ]
+      }
+    ]
+  }
+}

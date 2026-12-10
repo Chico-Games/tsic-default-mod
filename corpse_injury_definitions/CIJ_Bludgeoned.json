@@ -1,0 +1,21 @@
+{
+  "id": "CIJ_Bludgeoned",
+  "class": "CorpseInjuryDefinition",
+  "schema_version": 2,
+  "properties": {
+    "weight": 1.0,
+    "blood_min": 0.65,
+    "blood_max": 0.85,
+    "wounds": [
+      {
+        "bone": "head",
+        "radius": 30
+      },
+      {
+        "bone": "spine_04",
+        "radius": 20
+      }
+    ],
+    "chunks_max": 2
+  }
+}

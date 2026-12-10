@@ -3569,6 +3569,74 @@
                                   }
                                 }
                               }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Ants",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-ants",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_Ants 1 {#cm-target.value}"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Koi Pond",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-koi-pond",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnFurniture FD_KoiPond_DF"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Dead customer",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-corpse-customer",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnFurniture FD_Corpse_Customer"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Dead staff",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-corpse-staff",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnFurniture FD_Corpse_Staff"
+                                  }
+                                }
+                              }
                             }
                           ]
                         },

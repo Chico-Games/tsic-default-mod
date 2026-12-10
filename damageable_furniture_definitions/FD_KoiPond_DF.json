@@ -1,0 +1,47 @@
+{
+  "id": "FD_KoiPond_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 600,
+    "furniture_armour": 6,
+    "loot_dropped_on_death": [],
+    "deconstruction_tier": 0,
+    "constructable_item_to_grant": null,
+    "upgrade_recipe": null,
+    "is_draggable": false,
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0,
+          "y": 0,
+          "z": 24
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 104,
+          "y": 104,
+          "z": 24
+        }
+      }
+    ],
+    "display_name": "Koi Pond",
+    "resident": "/Script/TSIC.KoiShoal",
+    "static_mesh": "/Game/Furniture/Gardening/KoiPond/Meshes/SM_KoiPond.SM_KoiPond",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "weighted_chance": 1000,
+    "world_gen_priority": 4000,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureCategory.Garden",
+      "Entity.RandomGeneration.Size.Large",
+      "Tile.Biome.Gardening"
+    ]
+  }
+}

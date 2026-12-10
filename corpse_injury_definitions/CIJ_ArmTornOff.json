@@ -1,0 +1,17 @@
+{
+  "id": "CIJ_ArmTornOff",
+  "class": "CorpseInjuryDefinition",
+  "schema_version": 2,
+  "properties": {
+    "weight": 1.8,
+    "blood_min": 0.7,
+    "blood_max": 0.9,
+    "sever": [
+      "upperarm",
+      "lowerarm"
+    ],
+    "sever_min": 1,
+    "sever_max": 1,
+    "chunks_max": 3
+  }
+}

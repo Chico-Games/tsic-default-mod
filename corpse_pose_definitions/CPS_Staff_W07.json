@@ -1,0 +1,27 @@
+{
+  "id": "CPS_Staff_W07",
+  "class": "CorpsePoseDefinition",
+  "schema_version": 2,
+  "properties": {
+    "rig": "Staff",
+    "pelvis_bone": "pelvis",
+    "pelvis_location": { "x": 0.0, "y": 0.0, "z": 31.22096 },
+    "pelvis_rotation": { "x": 0.47378, "y": -0.12596, "z": -0.09866, "w": -0.86599 },
+    "wall_distance": 32.33804,
+    "bones": [
+      { "bone": "Head", "rotation": { "x": 0.16423, "y": -0.401, "z": 0.1654, "w": -0.88593 } },
+      { "bone": "upperarm_l", "rotation": { "x": -0.08834, "y": -0.60881, "z": 0.02326, "w": -0.78804 } },
+      { "bone": "lowerarm_l", "rotation": { "x": 0.46267, "y": 0.34404, "z": -0.52697, "w": -0.6244 } },
+      { "bone": "hand_l", "rotation": { "x": -0.1436, "y": -0.09517, "z": -0.5274, "w": 0.83197 } },
+      { "bone": "upperarm_r", "rotation": { "x": -0.53542, "y": 0.63657, "z": 0.43016, "w": -0.35081 } },
+      { "bone": "lowerarm_r", "rotation": { "x": 0.41714, "y": 0.15174, "z": -0.12254, "w": -0.88767 } },
+      { "bone": "hand_r", "rotation": { "x": 0.34834, "y": -0.36294, "z": -0.15727, "w": 0.84982 } },
+      { "bone": "thigh_l", "rotation": { "x": 0.83019, "y": -0.20773, "z": -0.15844, "w": -0.49248 } },
+      { "bone": "calf_l", "rotation": { "x": 0.05426, "y": 0.09288, "z": 0.05112, "w": -0.99288 } },
+      { "bone": "foot_l", "rotation": { "x": -0.51927, "y": -0.33468, "z": 0.31661, "w": -0.7198 } },
+      { "bone": "thigh_r", "rotation": { "x": 0.78987, "y": -0.15628, "z": 0.45795, "w": -0.37678 } },
+      { "bone": "calf_r", "rotation": { "x": -0.03708, "y": 0.01316, "z": 0.03046, "w": -0.99876 } },
+      { "bone": "foot_r", "rotation": { "x": -0.5056, "y": 0.30951, "z": -0.3853, "w": -0.70718 } }
+    ]
+  }
+}

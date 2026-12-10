@@ -1,0 +1,20 @@
+{
+  "id": "CIJ_TornApart",
+  "class": "CorpseInjuryDefinition",
+  "schema_version": 2,
+  "properties": {
+    "weight": 1.4,
+    "blood_min": 0.9,
+    "blood_max": 1.0,
+    "sever": [
+      "upperarm",
+      "lowerarm",
+      "thigh",
+      "calf",
+      "head"
+    ],
+    "sever_min": 2,
+    "sever_max": 3,
+    "chunks_max": 8
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "FD_Corpse_Staff",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "display_name": "Body",
+    "resident": "/Script/TSIC.DeadStaff",
+    "static_mesh": "/Game/Characters/Corpses/Meshes/SM_GoreChunk.SM_GoreChunk",
+    "casts_shadow": false,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 2000,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureType.Blood",
+      "Entity.RandomGeneration.Size.Medium"
+    ]
+  }
+}
