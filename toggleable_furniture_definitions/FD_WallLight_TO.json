@@ -140,7 +140,11 @@
           "max_draw_distance": 0,
           "max_distance_fade_range": 0,
           "inner_cone_angle": 38.49189758300781,
-          "outer_cone_angle": 63.70154571533203
+          "outer_cone_angle": 63.70154571533203,
+          "contact_shadow_length": 0.02,
+          "volumetric_scattering_intensity": 1.0,
+          "ies_texture": "/Game/Shared/Lights/IES/IES_WallSconce.IES_WallSconce",
+          "flicker_chance": 0.01
         }
       ]
     },

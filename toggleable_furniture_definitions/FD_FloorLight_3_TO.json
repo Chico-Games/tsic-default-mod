@@ -140,7 +140,11 @@
           "max_draw_distance": 5000,
           "max_distance_fade_range": 0,
           "inner_cone_angle": 49.66400146484375,
-          "outer_cone_angle": 56.00799560546875
+          "outer_cone_angle": 56.00799560546875,
+          "contact_shadow_length": 0.02,
+          "volumetric_scattering_intensity": 1.0,
+          "ies_texture": "/Game/Shared/Lights/IES/IES_FloorLampShade.IES_FloorLampShade",
+          "flicker_chance": 0.008
         }
       ]
     },

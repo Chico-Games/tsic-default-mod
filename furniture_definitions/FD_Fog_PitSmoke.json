@@ -1,0 +1,53 @@
+{
+  "id": "FD_Fog_PitSmoke",
+  "asset_path": "/Game/Shared/Fog/FD_Fog_PitSmoke",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "casts_shadow": false,
+    "collision_profile_name": {
+      "name": "NoCollision"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "fog_volumes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 150.0
+        },
+        "extent": {
+          "x": 950.0,
+          "y": 950.0,
+          "z": 450.0
+        },
+        "radial_density": 0.35,
+        "height_density": 0.8,
+        "height_falloff": 400.0,
+        "height_offset": -0.3,
+        "phase_g": 0.35,
+        "albedo": {
+          "r": 0.45,
+          "g": 0.414,
+          "b": 0.387,
+          "a": 1.0
+        },
+        "emissive": {
+          "r": 0.35,
+          "g": 0.105,
+          "b": 0.0175,
+          "a": 1.0
+        },
+        "sort_priority": 0
+      }
+    ],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "gameplay_tags": []
+  }
+}

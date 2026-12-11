@@ -1,0 +1,53 @@
+{
+  "id": "FD_Fog_WarehouseDust",
+  "asset_path": "/Game/Shared/Fog/FD_Fog_WarehouseDust",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "casts_shadow": false,
+    "collision_profile_name": {
+      "name": "NoCollision"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "fog_volumes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 250.0
+        },
+        "extent": {
+          "x": 1000.0,
+          "y": 1000.0,
+          "z": 500.0
+        },
+        "radial_density": 0.18,
+        "height_density": 0.35,
+        "height_falloff": 300.0,
+        "height_offset": 0.0,
+        "phase_g": 0.6,
+        "albedo": {
+          "r": 0.78,
+          "g": 0.72,
+          "b": 0.62,
+          "a": 1.0
+        },
+        "emissive": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "sort_priority": 0
+      }
+    ],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "gameplay_tags": []
+  }
+}

@@ -66,7 +66,11 @@
           "max_draw_distance": 2000.0,
           "max_distance_fade_range": 400.0,
           "inner_cone_angle": 28.0,
-          "outer_cone_angle": 62.0
+          "outer_cone_angle": 62.0,
+          "contact_shadow_length": 0.02,
+          "volumetric_scattering_intensity": 1.0,
+          "ies_texture": "/Game/Shared/Lights/IES/IES_Downlight.IES_Downlight",
+          "flicker_chance": 0.0
         },
         {
           "light_type": {
@@ -106,7 +110,11 @@
           "max_draw_distance": 2000.0,
           "max_distance_fade_range": 400.0,
           "inner_cone_angle": 28.0,
-          "outer_cone_angle": 62.0
+          "outer_cone_angle": 62.0,
+          "contact_shadow_length": 0.02,
+          "volumetric_scattering_intensity": 1.0,
+          "ies_texture": "/Game/Shared/Lights/IES/IES_Downlight.IES_Downlight",
+          "flicker_chance": 0.0
         }
       ]
     },
