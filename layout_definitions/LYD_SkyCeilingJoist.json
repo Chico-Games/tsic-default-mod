@@ -117,7 +117,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 0.8
         },
-        "furniture_definition": "FD_UnderFloor",
+        "furniture_definition": "FD_UnderFloor_SkyWindows",
         "transform": {
           "rotation": {
             "x": -0.9999999999999999,
@@ -2922,7 +2922,7 @@
           "spawn_chance_over": 0.8,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_UnderFloor",
+        "furniture_definition": "FD_UnderFloor_SkyWindows",
         "transform": {
           "rotation": {
             "x": -0.9999999999999999,
@@ -4269,6 +4269,72 @@
             "x": 1.0,
             "y": 1.0,
             "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 836,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.8
+        },
+        "furniture_definition": "FD_UnderFloor_SkyGlass",
+        "transform": {
+          "rotation": {
+            "x": -0.9999999999999999,
+            "y": -0.0,
+            "z": 0.0,
+            "w": 6.123233995736766e-17
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0015,
+            "y": 1.0015,
+            "z": 9000.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 836,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.8,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_UnderFloor_SkyGlass",
+        "transform": {
+          "rotation": {
+            "x": -0.9999999999999999,
+            "y": -0.0,
+            "z": 0.0,
+            "w": 6.123233995736766e-17
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 500.0
+          },
+          "scale3_d": {
+            "x": 1.0015,
+            "y": 1.0015,
+            "z": 8990.0
           }
         }
       }

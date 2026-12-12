@@ -20,6 +20,17 @@
             "on": "tick",
             "conditions": [
               {
+                "if": "target_within",
+                "distance": 1200,
+                "invert": true
+              }
+            ],
+            "to": "Peer"
+          },
+          {
+            "on": "tick",
+            "conditions": [
+              {
                 "if": "day_section",
                 "is": "Gameplay.DaySection.Night"
               }
@@ -28,17 +39,22 @@
           },
           {
             "on": "tick",
-            "to": "GreetDay"
+            "to": "WaveApproach"
           }
         ]
       },
       {
-        "name": "GreetDay",
+        "name": "Peer",
         "actions": [
           {
             "do": "face",
-            "target": "$In.Target",
+            "target": "$Perception.TargetLocation",
             "track": true
+          },
+          {
+            "do": "gesture",
+            "gesture": "peer",
+            "target": "$Perception.TargetLocation"
           }
         ],
         "transitions": [
@@ -47,7 +63,95 @@
             "conditions": [
               {
                 "if": "timer_elapsed",
-                "seconds": 1.5
+                "seconds": 2.5
+              },
+              {
+                "if": "day_section",
+                "is": "Gameplay.DaySection.Night"
+              }
+            ],
+            "to": "GreetNight"
+          },
+          {
+            "on": "tick",
+            "conditions": [
+              {
+                "if": "timer_elapsed",
+                "seconds": 2.5
+              }
+            ],
+            "to": "WaveApproach"
+          },
+          {
+            "on": "action_failed",
+            "result": "failed"
+          }
+        ]
+      },
+      {
+        "name": "WaveApproach",
+        "actions": [
+          {
+            "do": "move_to",
+            "target": "$In.Target",
+            "acceptance": 380,
+            "speed_profile": "walk",
+            "repath_if_moved": 100
+          },
+          {
+            "do": "gesture",
+            "gesture": "wave",
+            "target": "$In.Target"
+          }
+        ],
+        "transitions": [
+          {
+            "on": "tick",
+            "conditions": [
+              {
+                "if": "target_within",
+                "distance": 420
+              }
+            ],
+            "to": "WaveStand"
+          },
+          {
+            "on": "tick",
+            "conditions": [
+              {
+                "if": "timer_elapsed",
+                "seconds": 8
+              }
+            ],
+            "to": "WaveStand"
+          },
+          {
+            "on": "action_failed",
+            "to": "WaveStand"
+          }
+        ]
+      },
+      {
+        "name": "WaveStand",
+        "actions": [
+          {
+            "do": "face",
+            "target": "$In.Target",
+            "track": true
+          },
+          {
+            "do": "gesture",
+            "gesture": "wave",
+            "target": "$In.Target"
+          }
+        ],
+        "transitions": [
+          {
+            "on": "tick",
+            "conditions": [
+              {
+                "if": "timer_elapsed",
+                "seconds": 2.2
               }
             ],
             "to": "Stamp"

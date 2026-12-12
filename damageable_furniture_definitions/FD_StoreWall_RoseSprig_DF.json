@@ -6,6 +6,7 @@
   "properties": {
     "extends": "FD_StoreWall_DF",
     "static_mesh": "/Game/Furniture/Walls/Meshes/SM_StoreWall_Skirting.SM_StoreWall_Skirting",
+    "destructible_collection": "/Game/Furniture/Walls/GeometryCollections/GCS_StoreWall_Skirting.GCS_StoreWall_Skirting",
     "random_material_overrides": [
       {
         "key": 0,

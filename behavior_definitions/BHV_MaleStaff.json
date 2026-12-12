@@ -166,6 +166,22 @@
         ]
       },
       {
+        "name": "Peer",
+        "when": [
+          {
+            "if": "heard_noise_within",
+            "seconds": 6
+          }
+        ],
+        "hold_seconds": 3,
+        "actions": [
+          {
+            "do": "run_skill",
+            "skill": "SKL_Peer"
+          }
+        ]
+      },
+      {
         "name": "Patrol",
         "states": [
           {

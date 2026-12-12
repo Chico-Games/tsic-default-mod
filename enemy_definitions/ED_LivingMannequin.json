@@ -8,7 +8,11 @@
     "display_name": "Living Mannequin",
     "enemy_class": "/Game/Characters/Enemies/LivingMannequin/Blueprints/CH_LivingMannequin.CH_LivingMannequin_C",
     "death_drop_table": [
-      { "world_item": "FD_MannequinArm_SI", "count": 1, "weight": 1 }
+      {
+        "world_item": "FD_MannequinArm_SI",
+        "count": 1,
+        "weight": 1
+      }
     ],
     "weighted_chance": 1000,
     "world_gen_priority": 1000,
@@ -19,6 +23,33 @@
       "below": 0.5
     },
     "perception": "PRC_LivingMannequin",
+    "stride": {
+      "step_h_walk": 0.08,
+      "heel_strike_walk": 0.0,
+      "toe_off_walk": 0.25,
+      "heel_off_walk": 0.8,
+      "bob_walk": 0.008,
+      "sway_walk": 0.0,
+      "twist_walk": 0.0,
+      "counter": 0.0,
+      "drop_walk": 0.0,
+      "lean_walk": 0.0,
+      "lean_accel": 0.2,
+      "arm_walk": 0.12,
+      "elbow_walk": 0.02,
+      "shrug": 0.0,
+      "arm_hz": 4.0,
+      "arm_zeta": 1.0,
+      "idle_step_time": 0.25,
+      "head_hz": 9.0,
+      "head_lead": 0.0,
+      "thorax_hz": 7.0,
+      "thorax_lead": 0.0,
+      "knee_out": 0.0,
+      "turn_idle": 4.0,
+      "turn_accel_idle": 30.0,
+      "turn_delay": 0.35
+    },
     "attacks": [
       {
         "ability": "AI.LivingMannequin.Attack.Grab",
@@ -33,6 +64,14 @@
         "weight": 0.4
       }
     ],
+    "attack_layer": {
+      "enabled": true,
+      "montage_name_contains": "Attack_Hit",
+      "planted_abilities": [
+        "AI.LivingMannequin.Attack.Grab",
+        "AI.LivingMannequin.Attack.PowerSwing.Forward"
+      ]
+    },
     "movement_profiles": [
       {
         "name": "walk",
@@ -65,40 +104,93 @@
     ],
     "variants": [
       {
-        "key": { "name": "EASY", "value": 1 },
+        "key": {
+          "name": "EASY",
+          "value": 1
+        },
         "value": {
           "damage_multiplier": 1.0,
           "health_multiplier": 1.0,
           "death_drop_table": [
-            { "world_item": "FD_MannequinArm_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_Mannequin_2_SI", "count": 1, "weight": 1 },
-            { "world_item": "FD_UpholsteryFabric_SI", "count": 1, "weight": 1 }
+            {
+              "world_item": "FD_MannequinArm_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_Mannequin_2_SI",
+              "count": 1,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_UpholsteryFabric_SI",
+              "count": 1,
+              "weight": 1
+            }
           ]
         }
       },
       {
-        "key": { "name": "MEDIUM", "value": 2 },
+        "key": {
+          "name": "MEDIUM",
+          "value": 2
+        },
         "value": {
           "damage_multiplier": 2.0,
           "health_multiplier": 2.0,
           "death_drop_table": [
-            { "world_item": "FD_MannequinArm_SI", "count": 3, "weight": 1 },
-            { "world_item": "FD_Mannequin_2_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_UpholsteryFabric_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_Tape_SI", "count": 1, "weight": 1 }
+            {
+              "world_item": "FD_MannequinArm_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_Mannequin_2_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_UpholsteryFabric_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_Tape_SI",
+              "count": 1,
+              "weight": 1
+            }
           ]
         }
       },
       {
-        "key": { "name": "HARD", "value": 3 },
+        "key": {
+          "name": "HARD",
+          "value": 3
+        },
         "value": {
           "damage_multiplier": 3.0,
           "health_multiplier": 3.0,
           "death_drop_table": [
-            { "world_item": "FD_MannequinArm_SI", "count": 3, "weight": 2 },
-            { "world_item": "FD_Mannequin_3_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_UpholsteryFabric_SI", "count": 3, "weight": 1 },
-            { "world_item": "FD_WoodenDowel_SI", "count": 2, "weight": 1 }
+            {
+              "world_item": "FD_MannequinArm_SI",
+              "count": 3,
+              "weight": 2
+            },
+            {
+              "world_item": "FD_Mannequin_3_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_UpholsteryFabric_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_WoodenDowel_SI",
+              "count": 2,
+              "weight": 1
+            }
           ]
         }
       }

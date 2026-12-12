@@ -5,6 +5,7 @@
   "schema_version": 2,
   "properties": {
     "gameplay_tags": [],
+    "bleeds": true,
     "display_name": "Gardener",
     "enemy_class": "/Game/Characters/Enemies/Gardener/Blueprints/CH_Gardener.CH_Gardener_C",
     "death_drop_table": [
@@ -26,6 +27,9 @@
         "weight": 1
       }
     ],
+    "attack_layer": {
+      "enabled": true
+    },
     "movement_profiles": [
       {
         "name": "walk",
