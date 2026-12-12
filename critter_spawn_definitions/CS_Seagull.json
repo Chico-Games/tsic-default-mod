@@ -1,0 +1,22 @@
+{
+  "id": "CS_Seagull",
+  "class": "CritterSpawnDefinition",
+  "schema_version": 2,
+  "properties": {
+    "creature": "/Script/TSIC.SeagullCreature",
+    "interval": 120.0,
+    "chance": 0.45,
+    "ahead_min": 1600.0,
+    "ahead_max": 3000.0,
+    "max_alive": 3,
+    "hidden_share": 0.0,
+    "group_min": 1,
+    "group_max": 3,
+    "group_spread": 220.0,
+    "despawn_distance": 6500.0,
+    "from_hour": 5.0,
+    "to_hour": 21.0,
+    "drop_chance": 0.0,
+    "death_drop_table": []
+  }
+}

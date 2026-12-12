@@ -3590,6 +3590,74 @@
                             {
                               "widget": "button",
                               "style": "cheat.exec",
+                              "label": "Moths",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-moths",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_Moths 1 {#cm-target.value}"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Feral cat",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-cat",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_Cat 1 {#cm-target.value}"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Bats",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-bats",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_Bat 1 {#cm-target.value}"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
+                              "label": "Seagulls",
+                              "slot": {
+                                "valign": "center"
+                              },
+                              "id": "cm-spawn-seagulls",
+                              "on": {
+                                "click": {
+                                  "cmd": "UI.Cmd.Cheat.Execute",
+                                  "args": {
+                                    "Command": "SpawnCritter CS_Seagull 1 {#cm-target.value}"
+                                  }
+                                }
+                              }
+                            },
+                            {
+                              "widget": "button",
+                              "style": "cheat.exec",
                               "label": "Koi Pond",
                               "slot": {
                                 "valign": "center"
