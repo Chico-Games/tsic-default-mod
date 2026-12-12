@@ -3,24 +3,12 @@
   "class": "CritterSpawnDefinition",
   "schema_version": 2,
   "properties": {
-    "creature": "/Script/TSIC.CockroachCreature",
-    "interval": 40.0,
-    "chance": 0.6,
-    "ahead_min": 900.0,
-    "ahead_max": 2200.0,
-    "max_alive": 8,
-    "hidden_share": 0.0,
-    "group_min": 2,
-    "group_max": 5,
-    "group_spread": 110.0,
-    "despawn_distance": 4000.0,
-    "drop_chance": 0.25,
-    "death_drop_table": [
-      {
-        "world_item": "FD_DeadCockroach_SI",
-        "count": 1,
-        "weight": 1
-      }
-    ]
+    "creature": "/Script/TSIC.CockroachBurst",
+    "trigger": "FurnitureLifted",
+    "effect": "/Game/Characters/Critters/Cockroach/FX/NS_Cockroaches.NS_Cockroaches",
+    "active_within": 1500.0,
+    "chance": 0.03,
+    "max_alive": 2,
+    "despawn_distance": 4000.0
   }
 }

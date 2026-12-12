@@ -1,0 +1,71 @@
+{
+  "id": "ID_LavaLamp_CM",
+  "asset_path": "/Game/Items/CraftingMaterials/LavaLamp/ID_LavaLamp_CM",
+  "class": "UCraftingMaterialDefinition",
+  "schema_version": 2,
+  "properties": {
+    "thumbnail": "mod:icons/id_lavalamp_cm",
+    "display_name": "Lava Lamp",
+    "description": "Found on show floor shelves.\nA chrome lava lamp, still warm. The wax keeps rising and sinking with nobody left to watch it.",
+    "stackable": false,
+    "weight": 1.0,
+    "static_item_definition": "FD_LavaLamp_SI",
+    "item_category_tag": "Entity.Inventory.Item.Category.CraftingMaterial",
+    "storage_class": "general",
+    "material_class": "electronic",
+    "hold": {
+      "mirrored": true,
+      "right": {
+        "location": {
+          "x": 0.73,
+          "y": 3.45,
+          "z": 0.47
+        },
+        "rotation": {
+          "pitch": 17.3,
+          "yaw": 0,
+          "roll": -3.1
+        },
+        "scale": 1
+      },
+      "left": {
+        "location": {
+          "x": -0.72,
+          "y": -3.44,
+          "z": -0.56
+        },
+        "rotation": {
+          "pitch": -16.9,
+          "yaw": 179.8,
+          "roll": -175.4
+        },
+        "scale": 1
+      }
+    },
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        }
+      ]
+    },
+    "presentations": [
+      {
+        "key": "default",
+        "value": {
+          "scale": 0.6,
+          "rotation": {
+            "pitch": 0.0,
+            "yaw": 90.0,
+            "roll": 0.0
+          }
+        }
+      }
+    ]
+  }
+}

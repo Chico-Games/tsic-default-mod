@@ -1,0 +1,12 @@
+{
+  "id": "CS_MothsLight",
+  "class": "CritterSpawnDefinition",
+  "schema_version": 2,
+  "properties": {
+    "trigger": "LightLit",
+    "effect": "/Game/Moths/FX/NS_moths.NS_moths",
+    "active_within": 1200.0,
+    "chance": 0.4,
+    "max_alive": 6
+  }
+}
