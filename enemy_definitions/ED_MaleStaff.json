@@ -5,6 +5,7 @@
   "schema_version": 2,
   "properties": {
     "gameplay_tags": [],
+    "bleeds": true,
     "display_name": "Male Staff",
     "enemy_class": "/Game/Characters/Enemies/MaleStaff/Blueprints/CH_MaleStaff.CH_MaleStaff_C",
     "death_drop_table": [
@@ -108,6 +109,9 @@
         { "furniture": "FD_Chair_DF", "weight": 3, "grip_height": 0.5 },
         { "furniture": "FD_FloorLight_TO", "weight": 1, "grip_height": 0.55, "grip_half_width": 2, "grip_stagger": 20, "grip_offset": { "x": -18.6, "y": 6.5, "z": 0 } }
       ]
+    },
+    "attack_layer": {
+      "enabled": true
     }
   }
 }

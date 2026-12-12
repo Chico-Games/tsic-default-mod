@@ -43,9 +43,9 @@
     "blocking_collision_boxes": [
       {
         "offset": {
-          "x": -7.06,
-          "y": -0.0,
-          "z": 16.43
+          "x": 0.0,
+          "y": -0.4,
+          "z": 42.1
         },
         "rotation": {
           "pitch": 0,
@@ -53,16 +53,16 @@
           "roll": 0
         },
         "box_size": {
-          "x": 3.3,
-          "y": 2.92,
-          "z": 14.43
+          "x": 33.0,
+          "y": 26.2,
+          "z": 42.1
         }
       },
       {
         "offset": {
-          "x": 6.16,
-          "y": 0.0,
-          "z": 16.21
+          "x": 0.0,
+          "y": -2.5,
+          "z": 112.0
         },
         "rotation": {
           "pitch": 0,
@@ -70,18 +70,18 @@
           "roll": 0
         },
         "box_size": {
-          "x": 2.1,
-          "y": 1.45,
-          "z": 14.21
+          "x": 14.0,
+          "y": 22.0,
+          "z": 28.0
         }
       }
     ],
     "support_collision_boxes": [
       {
         "offset": {
-          "x": -2.26,
-          "y": 0.0,
-          "z": 17.65
+          "x": 0.0,
+          "y": -0.4,
+          "z": 42.1
         },
         "rotation": {
           "pitch": 0,
@@ -89,9 +89,9 @@
           "roll": 0
         },
         "box_size": {
-          "x": 17.42,
-          "y": 11.84,
-          "z": 20.65
+          "x": 33.5,
+          "y": 26.6,
+          "z": 42.1
         }
       }
     ],
@@ -115,12 +115,12 @@
     },
     "is_draggable": true,
     "display_name": "Stand Mixer",
-    "description": "A countertop mixer with a tilting head and a steel bowl, for working flour and water into dough.",
+    "description": "A walnut kitchen cabinet with a stand mixer built into the top. Tilt the head back to get at the bowl, then mix flour and water into dough.",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/FlatPack/SM_Mixer_01a/SM_Mixer_01a_FP.SM_Mixer_01a_FP",
+    "static_mesh": "/Game/Furniture/MidCentury/MixerCabinet01/SM_MixerCabinet01_Closed.SM_MixerCabinet01_Closed",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -134,7 +134,7 @@
     "drag_linear_damping": 5.0,
     "drag_mass": 1.0,
     "drag_max_angular_velocity": 90.0,
-    "drag_tier": 1,
+    "drag_tier": 2,
     "friction": 0.699999988079071,
     "furniture_armour": 1,
     "gameplay_tags": [],
@@ -152,17 +152,21 @@
         "accepts": [
           "cold"
         ],
+        "gate": {
+          "part": "Head",
+          "min_open": 0.5
+        },
         "surface": {
           "offset": {
-            "x": -7.1,
-            "y": 0.0,
-            "z": 3.7
+            "x": 0.0,
+            "y": 4.5,
+            "z": 90.0
           },
           "yaw": 90.0,
-          "width": 7.6,
-          "depth": 7.6,
-          "camera_distance": 70.0,
-          "camera_pitch": -35.0
+          "width": 14.0,
+          "depth": 14.0,
+          "camera_distance": 90.0,
+          "camera_pitch": -55.0
         }
       }
     ],
@@ -179,57 +183,29 @@
         "action_label": "Craft"
       }
     },
-    "section_cut": {
-      "material": "/Game/Furniture/Cooking/StandMixer/Materials/MI_Mixer_01a_Clip.MI_Mixer_01a_Clip",
-      "point": {
-        "x": -7.1,
-        "y": 0.5,
-        "z": 0.0
-      },
-      "normal": {
-        "x": 0.0,
-        "y": 1.0,
-        "z": 0.0
-      }
+    "rig": {
+      "skeletal_mesh": "/Game/Furniture/MidCentury/MixerCabinet01/SK_MixerCabinet01.SK_MixerCabinet01",
+      "parts": [
+        {
+          "name": "Head",
+          "motion": "Hinge",
+          "range": 55.0,
+          "opens_for_screen": true
+        }
+      ]
     },
-    "flat_pack": {
-      "position_texture": "/Game/Furniture/FlatPack/SM_Mixer_01a/T_Mixer_01a_FP_Pos.T_Mixer_01a_FP_Pos",
-      "rotation_texture": "/Game/Furniture/FlatPack/SM_Mixer_01a/T_Mixer_01a_FP_Rot.T_Mixer_01a_FP_Rot",
-      "assemble_materials": [
-        "/Game/Furniture/FlatPack/SM_Mixer_01a/MI_Mixer_01a_FP_0.MI_Mixer_01a_FP_0"
-      ],
-      "frames": 150,
-      "frames_per_second": 30.0,
-      "box_centre": {
-        "x": -2.407,
-        "y": -0.0,
-        "z": -0.001
+    "destructible_collection": "/Game/Furniture/MidCentury/GeometryCollections/GCS_MixerCabinet01_Closed.GCS_MixerCabinet01_Closed",
+    "container_view": {
+      "location": {
+        "x": -40.0,
+        "y": 152.5,
+        "z": 266.0
       },
-      "box_width": 30.93,
-      "box_depth": 20.09,
-      "box_height": 37.69,
-      "box_board": 0.8,
-      "flap_frames": {
-        "x": 1.0,
-        "y": 12.0
-      },
-      "flat_frames": {
-        "x": 26.0,
-        "y": 54.0
-      },
-      "fade_frames": {
-        "x": 36.0,
-        "y": 54.0
-      },
-      "dowels_gone_frame": 100.0,
-      "screws": [],
-      "dowels": [],
-      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
-      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
-      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
-      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
-      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
-      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+      "rotation": {
+        "pitch": -50.0,
+        "yaw": -90.0,
+        "roll": 0
+      }
     }
   }
 }

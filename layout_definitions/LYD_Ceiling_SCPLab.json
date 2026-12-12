@@ -68,6 +68,16 @@
                 "Tile.Layer.Underground"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Elevator.Shaft"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -89,6 +99,222 @@
           "scale3_d": {
             "x": 1.0,
             "y": 1.0,
+            "z": 4.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Layer.Underground"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Elevator.Shaft"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Ceiling_ScpLab",
+        "transform": {
+          "rotation": {
+            "x": -0.9999999999999999,
+            "y": -0.0,
+            "z": 0.0,
+            "w": 1.2167965141200097e-08
+          },
+          "translation": {
+            "x": 454.0,
+            "y": 0.0,
+            "z": 300.0
+          },
+          "scale3_d": {
+            "x": 0.39466666666666667,
+            "y": 1.0,
+            "z": 4.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Layer.Underground"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Elevator.Shaft"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Ceiling_ScpLab",
+        "transform": {
+          "rotation": {
+            "x": -0.9999999999999999,
+            "y": -0.0,
+            "z": 0.0,
+            "w": 1.2167965141200097e-08
+          },
+          "translation": {
+            "x": -454.0,
+            "y": 0.0,
+            "z": 300.0
+          },
+          "scale3_d": {
+            "x": 0.39466666666666667,
+            "y": 1.0,
+            "z": 4.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Layer.Underground"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Elevator.Shaft"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Ceiling_ScpLab",
+        "transform": {
+          "rotation": {
+            "x": -0.9999999999999999,
+            "y": -0.0,
+            "z": 0.0,
+            "w": 1.2167965141200097e-08
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 454.0,
+            "z": 300.0
+          },
+          "scale3_d": {
+            "x": 0.21066666666666667,
+            "y": 0.39466666666666667,
+            "z": 4.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Layer.Underground"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Elevator.Shaft"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Ceiling_ScpLab",
+        "transform": {
+          "rotation": {
+            "x": -0.9999999999999999,
+            "y": -0.0,
+            "z": 0.0,
+            "w": 1.2167965141200097e-08
+          },
+          "translation": {
+            "x": 0.0,
+            "y": -454.0,
+            "z": 300.0
+          },
+          "scale3_d": {
+            "x": 0.21066666666666667,
+            "y": 0.39466666666666667,
             "z": 4.0
           }
         }

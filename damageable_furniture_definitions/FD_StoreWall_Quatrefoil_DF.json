@@ -6,6 +6,7 @@
   "properties": {
     "extends": "FD_StoreWall_DF",
     "static_mesh": "/Game/Furniture/Walls/Meshes/SM_StoreWall_ShowFloor.SM_StoreWall_ShowFloor",
+    "destructible_collection": "/Game/Furniture/Walls/GeometryCollections/GCS_StoreWall_ShowFloor.GCS_StoreWall_ShowFloor",
     "random_material_overrides": [
       {
         "key": 0,

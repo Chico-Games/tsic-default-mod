@@ -242,7 +242,9 @@
     "actions": [
      {
       "do": "activate_ability",
-      "ability": "$In.Attack"
+      "ability": "$In.Attack",
+      "chase": "$In.Target",
+      "chase_profile": "walk_medium"
      }
     ],
     "transitions": [

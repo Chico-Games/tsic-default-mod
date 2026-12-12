@@ -5,6 +5,7 @@
   "schema_version": 2,
   "properties": {
     "gameplay_tags": [],
+    "bleeds": true,
     "display_name": "Heavy Staff",
     "enemy_class": "/Game/Characters/Enemies/HeavyStaff/Blueprints/CH_HeavyStaff.CH_HeavyStaff_C",
     "death_drop_table": [
@@ -20,6 +21,44 @@
       "below": 0.5
     },
     "perception": "PRC_HeavyStaff",
+    "hit_reaction": {
+      "spine_gain": 0.35,
+      "head_gain": 1.2,
+      "body_mass": 140.0,
+      "shove": 0.6
+    },
+    "stride": {
+      "walk_f0": 0.7,
+      "walk_f1": 0.45,
+      "step_h_walk": 0.035,
+      "width_walk": 0.13,
+      "width_run": 0.08,
+      "heel_strike_walk": 0.15,
+      "toe_off_walk": 0.6,
+      "heel_off_walk": 0.55,
+      "bob_walk": 0.012,
+      "bob_run": 0.02,
+      "crouch_stand": 0.01,
+      "crouch_walk": 0.02,
+      "sway_walk": 0.065,
+      "sway_run": 0.03,
+      "twist_walk": 0.05,
+      "counter": 0.8,
+      "drop_walk": 0.04,
+      "lean_walk": -0.03,
+      "arm_walk": 0.18,
+      "elbow_walk": 0.45,
+      "arm_abd": 0.38,
+      "shrug": 0.08,
+      "arm_hz": 1.8,
+      "idle_step_time": 0.5,
+      "weight_shift": 0.8,
+      "head_hz": 2.5,
+      "thorax_hz": 1.6,
+      "knee_out": 0.18,
+      "turn_idle": 1.6,
+      "turn_accel_idle": 5.0
+    },
     "attacks": [
       {
         "ability": "AI.HeavyStaff.Attack.Melee",
@@ -104,6 +143,12 @@
         }
       }
     ],
-    "shirt_material_slot_index": 2
+    "shirt_material_slot_index": 2,
+    "attack_layer": {
+      "enabled": true,
+      "planted_abilities": [
+        "AI.HeavyStaff.Attack.GroundPound"
+      ]
+    }
   }
 }

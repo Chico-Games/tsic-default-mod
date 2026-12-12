@@ -113,7 +113,11 @@
           "max_draw_distance": 0,
           "max_distance_fade_range": 0,
           "inner_cone_angle": 51.95856475830078,
-          "outer_cone_angle": 78.57075500488281
+          "outer_cone_angle": 78.57075500488281,
+          "contact_shadow_length": 0.02,
+          "volumetric_scattering_intensity": 1.0,
+          "ies_texture": "/Game/Shared/Lights/IES/IES_Troffer.IES_Troffer",
+          "flicker_chance": 0.01
         }
       ]
     }

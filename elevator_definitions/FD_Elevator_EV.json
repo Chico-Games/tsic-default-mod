@@ -5,9 +5,9 @@
   "schema_version": 2,
   "properties": {
     "floor_offset": {
-      "x": 1000,
+      "x": 0,
       "y": 0,
-      "z": 0
+      "z": -1000
     },
     "left_door_closed_transform": {
       "rotation": {
@@ -17,14 +17,14 @@
         "w": 1
       },
       "translation": {
-        "x": -74.16,
-        "y": 129.8271629051397,
+        "x": -27.5,
+        "y": 141.5,
         "z": 0
       },
       "scale3_d": {
-        "x": 1.0299999713897705,
-        "y": 1.0299999713897705,
-        "z": 1.0299999713897705
+        "x": 1,
+        "y": 1,
+        "z": 1
       }
     },
     "right_door_closed_transform": {
@@ -35,23 +35,23 @@
         "w": 1
       },
       "translation": {
-        "x": 0,
-        "y": 129.8271629051397,
+        "x": 27.5,
+        "y": 141.5,
         "z": 0
       },
       "scale3_d": {
-        "x": 1.0299999713897705,
-        "y": 1.0299999713897705,
-        "z": 1.0299999713897705
+        "x": 1,
+        "y": 1,
+        "z": 1
       }
     },
     "left_door_open_offset": {
-      "x": -74.16,
+      "x": -54,
       "y": 0,
       "z": 0
     },
     "right_door_open_offset": {
-      "x": 74.16,
+      "x": 54,
       "y": 0,
       "z": 0
     },
@@ -63,9 +63,9 @@
         "w": 1
       },
       "translation": {
-        "x": 6.732080497506843e-7,
-        "y": 116.89832708914346,
-        "z": 119.56475532806456
+        "x": 0,
+        "y": 145,
+        "z": 106
       },
       "scale3_d": {
         "x": 1,
@@ -74,9 +74,9 @@
       }
     },
     "doorway_volume_extent": {
-      "x": 70,
-      "y": 15,
-      "z": 115
+      "x": 55,
+      "y": 10,
+      "z": 105
     },
     "interior_volume_transform": {
       "rotation": {
@@ -86,9 +86,9 @@
         "w": 1
       },
       "translation": {
-        "x": 0.000001330311712344212,
-        "y": -5.938163252244941,
-        "z": 130.74697583104052
+        "x": 0,
+        "y": 23,
+        "z": 127.5
       },
       "scale3_d": {
         "x": 1,
@@ -97,9 +97,9 @@
       }
     },
     "interior_volume_extent": {
-      "x": 140,
-      "y": 110,
-      "z": 130
+      "x": 128,
+      "y": 108,
+      "z": 125
     },
     "call_sound": "Elevator.Call",
     "blocked_sound": "Elevator.Blocked",
@@ -107,27 +107,6 @@
     "door_close_sound": "Elevator.DoorClose",
     "moving_sound": "Elevator.Moving",
     "arrived_sound": "Elevator.Arrived",
-    "cab_mesh": "/Game/Fab/Office80s/Models/Walls/SM_Elevator.SM_Elevator",
-    "door_mesh": "/Game/Fab/Office80s/Models/Walls/SM_ElevatorDoors.SM_ElevatorDoors",
-    "floor_mesh": "/Game/Furniture/Floors/Meshes/SM_FloorLab.SM_FloorLab",
-    "floor_mesh_transform": {
-      "rotation": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "w": 1.0
-      },
-      "translation": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 1.0
-      },
-      "scale3_d": {
-        "x": 0.17677,
-        "y": 0.16611,
-        "z": 0.2
-      }
-    },
     "interaction_hold_time": 0,
     "interaction_prompt_text": "Call Elevator",
     "has_static_audio": false,
@@ -166,7 +145,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "casts_shadow": false,
+    "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
     },
@@ -189,7 +168,68 @@
     "release_angular_damping": 0.05000000074505806,
     "release_linear_damping": 0.009999999776482582,
     "restitution": 0.30000001192092896,
-    "teleport_delay": 1.5,
-    "travel_duration": 2
+    "landing_left_door_closed_transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": -27.5,
+        "y": 147,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "landing_right_door_closed_transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 27.5,
+        "y": 147,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "shaft_segment_height": 250,
+    "solid_segments_below_upper_landing": 2,
+    "cable_anchor": {
+      "x": 0,
+      "y": 0,
+      "z": 80
+    },
+    "cab_cable_attach_z": 290,
+    "cab_light_location": {
+      "x": 0,
+      "y": 23,
+      "z": 240
+    },
+    "cab_light_lumens": 300,
+    "cab_light_radius": 400,
+    "travel_speed": 200,
+    "travel_accel_seconds": 1.0,
+    "static_mesh": "/Game/Furniture/Elevator/WindowLift/Meshes/SM_WindowLift_ShaftLanding.SM_WindowLift_ShaftLanding",
+    "cab_mesh": "/Game/Furniture/Elevator/WindowLift/Meshes/SM_WindowLift_Cab.SM_WindowLift_Cab",
+    "cab_door_mesh": "/Game/Furniture/Elevator/WindowLift/Meshes/SM_WindowLift_CabDoorLeaf.SM_WindowLift_CabDoorLeaf",
+    "landing_door_mesh": "/Game/Furniture/Elevator/WindowLift/Meshes/SM_WindowLift_LandingDoorLeaf.SM_WindowLift_LandingDoorLeaf",
+    "shaft_segment_mesh": "/Game/Furniture/Elevator/WindowLift/Meshes/SM_WindowLift_ShaftSegment_Windows.SM_WindowLift_ShaftSegment_Windows",
+    "shaft_solid_segment_mesh": "/Game/Furniture/Elevator/WindowLift/Meshes/SM_WindowLift_ShaftSegment_Solid.SM_WindowLift_ShaftSegment_Solid",
+    "shaft_landing_mesh": "/Game/Furniture/Elevator/WindowLift/Meshes/SM_WindowLift_ShaftLanding.SM_WindowLift_ShaftLanding",
+    "shaft_pit_mesh": "/Game/Furniture/Elevator/WindowLift/Meshes/SM_WindowLift_ShaftPit.SM_WindowLift_ShaftPit",
+    "shaft_head_mesh": "/Game/Furniture/Elevator/WindowLift/Meshes/SM_WindowLift_ShaftHead.SM_WindowLift_ShaftHead",
+    "cable_mesh": "/Game/Furniture/Elevator/WindowLift/Meshes/SM_WindowLift_Cables.SM_WindowLift_Cables"
   }
 }

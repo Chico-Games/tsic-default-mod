@@ -33,6 +33,14 @@
         "weight": 0.3
       }
     ],
+    "attack_layer": {
+      "enabled": true,
+      "montage_name_contains": "Manager_Melee",
+      "planted_abilities": [
+        "AI.BoneHead.Attack.Charge",
+        "AI.BoneHead.Attack.Throw"
+      ]
+    },
     "movement_profiles": [
       {
         "name": "walk",

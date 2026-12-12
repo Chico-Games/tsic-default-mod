@@ -29,6 +29,65 @@
         "craft_sound": "Shop.Buy",
         "action_label": "Buy"
       }
+    },
+    "compartments": [
+      {
+        "id": "coins",
+        "layout": "Slot",
+        "accepts": [
+          "general"
+        ],
+        "include_items": [
+          "ID_Coins_CM"
+        ],
+        "surface": {
+          "offset": {
+            "x": 28.0,
+            "y": 36.4,
+            "z": 105.0
+          },
+          "yaw": 90.0,
+          "width": 16.0,
+          "depth": 12.0
+        }
+      },
+      {
+        "id": "tray",
+        "layout": "Grid",
+        "width": 3,
+        "height": 1,
+        "accepts": [
+          "cold",
+          "fasteners",
+          "general",
+          "seed",
+          "wood"
+        ],
+        "take_only": true,
+        "visible_when_empty": false,
+        "surface": {
+          "offset": {
+            "x": 0.0,
+            "y": 41.4,
+            "z": 32.0
+          },
+          "yaw": 90.0,
+          "width": 40.0,
+          "depth": 16.0
+        }
+      }
+    ],
+    "container_view": {
+      "location": {
+        "x": -45.0,
+        "y": 262.0,
+        "z": 206.0
+      },
+      "rotation": {
+        "pitch": -25.0,
+        "yaw": -90.0,
+        "roll": 0
+      }
     }
   }
 }

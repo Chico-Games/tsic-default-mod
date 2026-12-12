@@ -46,22 +46,6 @@
                   ] },
                 { "id": "target-drag", "widget": "text", "style": "hud.target.verb", "text": "Drag", "justify": "Right", "slot": { "align": "right" },
                   "bind": { "visible": "UI.Hud.Visibility[interaction].bHidden ? false : (UI.Interaction.Targets.Targets.Num > 0 ? (UI.Interaction.Targets.Targets[0].Status == '' ? (UI.Interaction.Targets.Targets[0].Label == '' ? (UI.Interaction.Targets.Targets[0].HoldLabel == '' ? UI.Interaction.Targets.bDraggable : false) : false) : false) : false)" } },
-                { "id": "target-hold", "widget": "panel", "layout": "horizontal", "gap": 6, "slot": { "align": "right" },
-                  "bind": { "visible": "UI.Hud.Visibility[interaction].bHidden ? false : (UI.Interaction.Targets.Targets.Num > 0 ? UI.Interaction.Targets.Targets[0].HoldLabel != '' : false)" },
-                  "children": [
-                    { "widget": "panel", "style": "hud.hold.tag", "slot": { "valign": "center" },
-                      "children": [ { "widget": "text", "style": "hud.hold.tag", "text": "Hold" } ] },
-                    { "widget": "text", "slot": { "valign": "center" },
-                      "bind": {
-                        "text": "UI.Interaction.Targets.Targets[0].HoldLabel",
-                        "style": "UI.Interaction.Targets.Targets[0].HoldStatus == '' ? 'hud.target.hold' : (UI.Interaction.Targets.Targets[0].HoldStatus == 'Available' ? 'hud.target.hold' : 'hud.target.used')"
-                      } },
-                    { "widget": "text", "style": "hud.target.reason", "slot": { "valign": "center" },
-                      "bind": {
-                        "text": "UI.Interaction.Targets.Targets[0].HoldSubText",
-                        "visible": "UI.Interaction.Targets.Targets[0].HoldStatus == '' ? false : UI.Interaction.Targets.Targets[0].HoldStatus != 'Available'"
-                      } }
-                  ] },
                 { "id": "target-costs", "widget": "list", "style": "list", "selectable": false, "row_key": "ItemId", "slot": { "align": "right", "padding": [0, 4, 0, 0] },
                   "bind": { "items": "UI.BuildSite.Target.Costs", "visible": "UI.Hud.Visibility[interaction].bHidden ? false : UI.BuildSite.Target.EntityId > 0" },
                   "template": { "widget": "panel", "layout": "horizontal", "gap": 6, "slot": { "align": "right", "padding": [0, 1, 0, 1] },
@@ -82,6 +66,42 @@
                   ] },
                 { "id": "action-divider", "widget": "panel", "style": "hud.rule", "height": 1, "slot": { "padding": [0, 6, 0, 6] },
                   "bind": { "visible": "UI.Hud.Visibility[interaction].bHidden ? false : UI.Interaction.Targets.Targets.Num > 0" } },
+                { "id": "hold-rows", "widget": "list", "style": "list", "selectable": false, "row_key": "BehaviorTagName",
+                  "bind": { "items": "UI.BehaviorBar.Entries.Entries", "visible": "UI.Hud.Visibility[interaction].bHidden ? false : (UI.Interaction.Targets.Targets.Num > 0 ? UI.Interaction.Targets.Targets[0].HoldLabel != '' : false)" },
+                  "where": "item.BehaviorTagName == 'Input.Behavior.Interact'",
+                  "template": { "widget": "panel", "layout": "horizontal", "gap": 6, "slot": { "padding": [0, 2, 0, 2] },
+                    "children": [
+                      { "widget": "panel", "slot": { "fill": true } },
+                      { "widget": "panel", "style": "hud.hold.tag", "slot": { "valign": "center" },
+                        "children": [ { "widget": "text", "style": "hud.hold.tag", "text": "Hold" } ] },
+                      { "widget": "text", "slot": { "valign": "center" },
+                        "bind": {
+                          "text": "UI.Interaction.Targets.Targets[0].HoldLabel",
+                          "style": "UI.Interaction.Targets.Targets[0].HoldStatus == '' ? 'hud.action.row' : (UI.Interaction.Targets.Targets[0].HoldStatus == 'Available' ? 'hud.action.row' : 'hud.action.used')"
+                        } },
+                      { "widget": "text", "max_chars": 30, "slot": { "valign": "center" },
+                        "bind": {
+                          "text": "UI.Interaction.Targets.Targets[0].HoldSubText",
+                          "visible": "UI.Interaction.Targets.Targets[0].HoldStatus == '' ? false : (UI.Interaction.Targets.Targets[0].HoldStatus == 'Available' ? false : UI.Interaction.Targets.Targets[0].HoldSubText != '')",
+                          "style": "'hud.action.sub.used'"
+                        } },
+                      { "widget": "panel", "layout": "overlay", "height": 29, "slot": { "valign": "center" },
+                        "children": [
+                          { "widget": "panel", "style": "hud.action.key", "layout": "overlay", "slot": { "anchor": "center" },
+                            "children": [
+                              { "widget": "text", "style": "hud.action.keytext", "justify": "Center", "case": "Upper",
+                                "bind": {
+                                  "text": "item.KeyboardKeyText",
+                                  "visible": "UI.Input.Mode.Changed.Mode != 'Gamepad'"
+                                } },
+                              { "widget": "image", "size": { "x": 24, "y": 24 }, "slot": { "anchor": "center" },
+                                "bind": {
+                                  "source": "\"key:{UI.Input.Mode.Changed.Glyphs}/{item.GamepadKeyText}\"",
+                                  "visible": "UI.Input.Mode.Changed.Mode == 'Gamepad'"
+                                } }
+                            ] }
+                        ] }
+                    ] } },
                 { "id": "action-rows", "widget": "list", "style": "list", "selectable": false, "row_key": "BehaviorTagName",
                   "bind": { "items": "UI.BehaviorBar.Entries.Entries" }, "where": "item.bVisible ? (item.StatusInt != 1 ? true : item.SubText != '') : false",
                   "template": { "widget": "panel", "layout": "horizontal", "gap": 6, "slot": { "padding": [0, 2, 0, 2] },

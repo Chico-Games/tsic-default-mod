@@ -211,12 +211,24 @@
         "type": "Click_Bench"
       },
       "work": {
-        "type": "Instant"
+        "type": "Attended"
       },
       "feedback": {
         "start_sound": "Container.Vending.Coin",
         "craft_sound": "Shop.Buy",
         "action_label": "Fill"
+      }
+    },
+    "container_view": {
+      "location": {
+        "x": -36.6,
+        "y": 196.4,
+        "z": 233.3
+      },
+      "rotation": {
+        "pitch": -45,
+        "yaw": -90.0,
+        "roll": 0
       }
     }
   }

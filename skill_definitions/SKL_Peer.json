@@ -1,0 +1,40 @@
+{
+  "id": "SKL_Peer",
+  "class": "SkillDefinition",
+  "properties": {
+    "states": [
+      {
+        "name": "Peer",
+        "initial": true,
+        "actions": [
+          {
+            "do": "face",
+            "target": "$Perception.PointOfInterest",
+            "track": true
+          },
+          {
+            "do": "gesture",
+            "gesture": "peer",
+            "target": "$Perception.PointOfInterest"
+          }
+        ],
+        "transitions": [
+          {
+            "on": "tick",
+            "conditions": [
+              {
+                "if": "timer_elapsed",
+                "seconds": 4
+              }
+            ],
+            "result": "succeeded"
+          },
+          {
+            "on": "action_failed",
+            "result": "failed"
+          }
+        ]
+      }
+    ]
+  }
+}

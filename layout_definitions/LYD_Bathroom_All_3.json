@@ -587,8 +587,8 @@
             "w": 0.707107
           },
           "translation": {
-            "x": -420.0,
-            "y": 150.0,
+            "x": -320.0,
+            "y": 220.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -631,8 +631,8 @@
             "w": 1.0
           },
           "translation": {
-            "x": 150.0,
-            "y": -420.0,
+            "x": -210.0,
+            "y": -520.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -675,7 +675,7 @@
             "w": 1.0
           },
           "translation": {
-            "x": 150.0,
+            "x": 190.0,
             "y": 420.0,
             "z": 0.0
           },
@@ -720,7 +720,7 @@
           },
           "translation": {
             "x": 420.0,
-            "y": 150.0,
+            "y": 330.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -730,6 +730,105 @@
           }
         },
         "layout_definition": "LYD_ScanSign_Spot"
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_Mannequin_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.766044,
+            "w": 0.642788
+          },
+          "translation": {
+            "x": -605.0,
+            "y": 455.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_Mannequin_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.642788,
+            "w": 0.766044
+          },
+          "translation": {
+            "x": -615.0,
+            "y": -435.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_Mannequin_FloorSpot",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.130526,
+            "w": 0.991445
+          },
+          "translation": {
+            "x": 615.0,
+            "y": 525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
       }
     ],
     "weighted_chance": 1000,

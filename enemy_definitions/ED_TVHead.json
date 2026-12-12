@@ -5,6 +5,7 @@
   "schema_version": 2,
   "properties": {
     "gameplay_tags": [],
+    "bleeds": true,
     "display_name": "TV Head",
     "enemy_class": "/Game/Characters/Enemies/TVHead/Blueprints/CH_TVHead.CH_TVHead_C",
     "death_drop_table": [
@@ -30,6 +31,12 @@
         "weight": 0.5
       }
     ],
+    "attack_layer": {
+      "enabled": true,
+      "planted_abilities": [
+        "Ability.TVHead.Spotlight"
+      ]
+    },
     "movement_profiles": [
       {
         "name": "walk",
