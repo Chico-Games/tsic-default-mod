@@ -1,0 +1,49 @@
+{
+  "id": "FD_GardenButterflies_FC",
+  "asset_path": "/Game/Furniture/Gardening/FD_GardenButterflies_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "casts_shadow": false,
+    "collision_profile_name": {
+      "name": "NoCollision"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "has_static_v_f_x": true,
+    "static_v_f_x": {
+      "v_f_x_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 120
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "b_attach_to_entity": true,
+      "attach_socket_name": "None",
+      "niagara_system": "/Game/Characters/Critters/Butterfly/FX/NS_GardenButterflies.NS_GardenButterflies"
+    },
+    "has_static_lights": false,
+    "static_light": {
+      "light_datas": []
+    },
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "gameplay_tags": []
+  }
+}

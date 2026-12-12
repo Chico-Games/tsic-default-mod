@@ -4,40 +4,10 @@
   "schema_version": 2,
   "properties": {
     "creature": "/Script/TSIC.AntTrail",
-    "interval": 80.0,
-    "chance": 0.6,
-    "ahead_min": 900.0,
-    "ahead_max": 2200.0,
-    "max_alive": 2,
-    "hidden_share": 0.0,
-    "despawn_distance": 5000.0,
-    "drop_chance": 0.5,
-    "death_drop_table": [
-      {
-        "world_item": "FD_Crumpets_SI",
-        "count": 1,
-        "weight": 3
-      },
-      {
-        "world_item": "FD_StrawberryJam_SI",
-        "count": 1,
-        "weight": 2
-      },
-      {
-        "world_item": "FD_VictoriaSponge_SI",
-        "count": 1,
-        "weight": 1
-      },
-      {
-        "world_item": "FD_CornishPasty_SI",
-        "count": 1,
-        "weight": 1
-      },
-      {
-        "world_item": "FD_Strawberry_SI",
-        "count": 1,
-        "weight": 2
-      }
-    ]
+    "trigger": "FoodSettled",
+    "active_within": 2000.0,
+    "chance": 0.01,
+    "max_alive": 3,
+    "despawn_distance": 5000.0
   }
 }
