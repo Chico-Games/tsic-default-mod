@@ -16,7 +16,18 @@
     "perception": "PRC_Snail",
     "attacks": [
       {
+        "id": "crush",
         "ability": "AI.Snail.Attack.Crush",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 110,
+          "max": 170
+        },
+        "max_angle": 70,
+        "token_cost": 2,
+        "smashes_furniture": true,
         "weight": 1
       }
     ],
@@ -50,6 +61,12 @@
         "braking_deceleration": 75
       }
     ],
-    "token_cost": 1
+    "combat_ai": {
+      "priority": 1,
+      "recovery_seconds": 1.5,
+      "spacing": {
+        "desired_distance": 250
+      }
+    }
   }
 }

@@ -1,0 +1,13 @@
+{
+  "id": "FD_IntroPartsBox_DF",
+  "asset_path": "/Game/Furniture/WareHouse/Furniture/FD_IntroPartsBox_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "extends": "FD_IntroBox_DF",
+    "description": "Flat-pack. Coffee table, some assembly required.",
+    "loot_dropped_on_death": [
+      "LD_IntroTableParts"
+    ]
+  }
+}

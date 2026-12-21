@@ -42,18 +42,12 @@
     "observed": {
       "enabled": false
     },
-    "stalemate": {
-      "give_up_seconds": 8,
-      "resume_seconds": 20,
-      "search_near_spawn": true,
-      "hold_near_home_distance": 3000
-    },
     "targeting": {
-      "target_priority": [
-        "strongest_attacker",
-        "closest_spotted"
-      ],
-      "switch_damage": 25,
+      "aggro": {
+        "mode": "Balanced",
+        "reevaluate_seconds": 5,
+        "switch_damage": 25
+      },
       "alert_allies_radius": 1500,
       "patrol_return_distance": 6000
     },

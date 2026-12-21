@@ -24,17 +24,11 @@
       "occlusion_attenuation": 0.5,
       "noise_lifetime": 6
     },
-    "stalemate": {
-      "give_up_seconds": 6,
-      "resume_seconds": 12,
-      "search_near_spawn": true
-    },
     "targeting": {
-      "target_priority": [
-        "closest_spotted",
-        "strongest_attacker"
-      ],
-      "switch_damage": 15,
+      "aggro": {
+        "mode": "Balanced",
+        "switch_damage": 15
+      },
       "alert_allies_radius": 900,
       "patrol_return_distance": 3000
     }

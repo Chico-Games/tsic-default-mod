@@ -6,269 +6,204 @@
     "beats": [
       {
         "id": "FirstMessage",
-        "objective": "Listen to the message on the answering machine",
-        "hint": "The light is blinking",
+        "objective": "Listen to your messages",
+        "hint": "The answering machine is blinking",
         "condition": "Interact",
         "target": "AnsweringMachine",
-        "markers": [
-          "AnsweringMachine"
-        ],
-        "storm": 0.15,
+        "markers": [ "AnsweringMachine" ],
+        "storm": 0.55,
         "blocked_behaviors": [
           "Input.Behavior.OpenInventory",
           "Input.Behavior.OpenMap",
           "Input.Behavior.Overview",
           "Input.Behavior.ToggleConstruction"
         ],
-        "locked_doors": [
-          "FrontDoor"
-        ],
-        "message_seconds": 14,
+        "locked_doors": [ "FrontDoor" ],
+        "message_seconds": 13,
         "message": [
-          {
-            "at": 0,
-            "text": "Hey, it's me. I'm just leaving you a message because you never pick up."
-          },
-          {
-            "at": 4.5,
-            "text": "I can't find the screws for the coffee table anywhere. I think they left them out of the box."
-          },
-          {
-            "at": 9.5,
-            "text": "I'm running back to Durham to get some before they close. Don't build it without me. Love you."
-          }
+          { "at": 0, "text": "Hey babe, the store's a bit crazy today so they've got me working late." },
+          { "at": 4, "text": "I swear this place would fall apart without me." },
+          { "at": 6.8, "text": "Can you make a start on the coffee table? The instructions are on the side." },
+          { "at": 10.4, "text": "I should be back in time for dinner. Byeeee." }
         ]
       },
       {
-        "id": "MoveBox",
-        "objective": "Move the box",
-        "hint": "Hold [key:Grab] on the box and walk it out of the way",
-        "condition": "EntityMoved",
-        "target": "Box",
-        "distance": 90,
-        "markers": [
-          "Box"
-        ],
-        "storm": 0.3,
+        "id": "ReadGuide",
+        "objective": "Read the assembly guide",
+        "hint": "It's on the boxes",
+        "condition": "Interact",
+        "target": "Guide",
+        "markers": [ "Guide" ],
+        "storm": 0.6,
         "blocked_behaviors": [
-          "Input.Behavior.OpenInventory",
           "Input.Behavior.OpenMap",
           "Input.Behavior.Overview",
           "Input.Behavior.ToggleConstruction"
         ],
-        "locked_doors": [
-          "FrontDoor"
-        ],
-        "markers_while_dragging": []
+        "locked_doors": [ "FrontDoor" ]
       },
       {
-        "id": "PickUpScrews",
-        "objective": "Pick up the screws",
-        "hint": "They were under the box the whole time",
+        "id": "OpenBoxes",
+        "objective": "Find the coffee table parts",
+        "hint": "They're packed in the boxes. Break one open",
         "condition": "HasItem",
-        "definition_id": "ID_MetalScrews_CM",
-        "markers": [
-          "Screws"
-        ],
-        "storm": 0.3,
-        "blocked_behaviors": [
-          "Input.Behavior.OpenInventory",
-          "Input.Behavior.OpenMap",
-          "Input.Behavior.Overview",
-          "Input.Behavior.ToggleConstruction"
-        ],
-        "locked_doors": [
-          "FrontDoor"
-        ]
-      },
-      {
-        "id": "PickUpScrewdriver",
-        "objective": "Pick up the screwdriver",
-        "condition": "HasItem",
-        "definition_id": "ID_Tier1Screwdriver_EQ",
-        "markers": [
-          "Screwdriver"
-        ],
-        "storm": 0.35,
-        "blocked_behaviors": [
-          "Input.Behavior.OpenInventory",
-          "Input.Behavior.OpenMap",
-          "Input.Behavior.Overview",
-          "Input.Behavior.ToggleConstruction"
-        ],
-        "locked_doors": [
-          "FrontDoor"
-        ]
-      },
-      {
-        "id": "TakeTableApart",
-        "objective": "Take the coffee table apart",
-        "hint": "Hold the screwdriver and use it on the table",
-        "condition": "EntityGone",
-        "target": "CoffeeTable",
-        "markers": [
-          "CoffeeTable"
-        ],
-        "storm": 0.4,
+        "definition_id": "ID_SawnPlank_CM",
+        "grant_furniture": [ "FD_CoffeeTable_DF" ],
+        "markers": [ "PartsBox" ],
+        "storm": 0.6,
         "blocked_behaviors": [
           "Input.Behavior.OpenMap",
           "Input.Behavior.Overview",
           "Input.Behavior.ToggleConstruction"
         ],
-        "locked_doors": [
-          "FrontDoor"
-        ]
+        "locked_doors": [ "FrontDoor" ]
       },
       {
         "id": "BuildTable",
-        "objective": "Build the coffee table again",
-        "hint": "Hold the screwdriver, enter build mode and place the table",
+        "objective": "Build the coffee table",
+        "hint": "Press [key:ToggleConstruction] to lay the blueprint in the dotted outline, then add the parts to it and build",
         "condition": "EntityExists",
         "target": "CoffeeTable",
         "definition_id": "FD_CoffeeTable_DF",
-        "storm": 0.5,
+        "build_spot": "TableSpot",
+        "markers": [],
+        "storm": 0.65,
         "blocked_behaviors": [
           "Input.Behavior.OpenMap",
           "Input.Behavior.Overview"
         ],
-        "locked_doors": [
-          "FrontDoor"
+        "locked_doors": [ "FrontDoor" ]
+      },
+      {
+        "id": "SecondMessage",
+        "objective": "Someone's leaving a message",
+        "condition": "Interact",
+        "target": "AnsweringMachine",
+        "auto_play": true,
+        "auto_play_delay": 5,
+        "markers": [ "AnsweringMachine" ],
+        "storm": 0.7,
+        "blocked_behaviors": [
+          "Input.Behavior.OpenMap",
+          "Input.Behavior.Overview",
+          "Input.Behavior.ToggleConstruction"
         ],
-        "markers": [
-          "CoffeeTable"
+        "locked_doors": [ "FrontDoor" ],
+        "message_seconds": 11,
+        "message": [
+          { "at": 0, "text": "Hey honey, I must have got turned around somewhere, because I'm back at the office somehow." },
+          { "at": 5, "text": "This place is such a maze." },
+          { "at": 6.8, "text": "When you're done with the table, see if it looks good in front of the telly." }
         ]
       },
       {
         "id": "MoveTable",
-        "objective": "Move the coffee table next to the sofa",
+        "objective": "Move the coffee table in front of the TV",
         "hint": "Hold [key:Grab] on the table and walk it over",
         "condition": "EntityNear",
         "target": "CoffeeTable",
-        "other": "BySofa",
-        "distance": 170,
-        "markers": [
-          "CoffeeTable"
-        ],
-        "storm": 0.6,
-        "blocked_behaviors": [
-          "Input.Behavior.OpenMap",
-          "Input.Behavior.Overview"
-        ],
-        "locked_doors": [
-          "FrontDoor"
-        ],
-        "markers_while_dragging": [
-          "BySofa"
-        ]
-      },
-      {
-        "id": "SecondMessage",
-        "objective": "Listen to the new message",
-        "hint": "The answering machine is blinking again",
-        "condition": "Interact",
-        "target": "AnsweringMachine",
-        "markers": [
-          "AnsweringMachine"
-        ],
+        "other": "InFrontOfTV",
+        "distance": 70,
+        "markers": [ "CoffeeTable" ],
+        "markers_while_dragging": [ "InFrontOfTV" ],
         "storm": 0.8,
         "blocked_behaviors": [
           "Input.Behavior.OpenMap",
-          "Input.Behavior.Overview"
+          "Input.Behavior.Overview",
+          "Input.Behavior.ToggleConstruction"
         ],
-        "locked_doors": [
-          "FrontDoor"
+        "locked_doors": [ "FrontDoor" ]
+      },
+      {
+        "id": "WorkMessage",
+        "objective": "Someone's leaving a message",
+        "condition": "Interact",
+        "target": "AnsweringMachine",
+        "auto_play": true,
+        "auto_play_delay": 6,
+        "markers": [ "AnsweringMachine" ],
+        "storm": 0.95,
+        "blocked_behaviors": [
+          "Input.Behavior.OpenMap",
+          "Input.Behavior.Overview",
+          "Input.Behavior.ToggleConstruction"
         ],
+        "locked_doors": [ "FrontDoor" ],
         "message_seconds": 13,
         "message": [
-          {
-            "at": 0,
-            "text": "Pick up. Please pick up."
-          },
-          {
-            "at": 2.5,
-            "text": "Something's wrong with the store. The lights went and the doors won't open."
-          },
-          {
-            "at": 6.5,
-            "text": "There are things in here. One of them grabbed me. I got away but I can hear them."
-          },
-          {
-            "at": 10.5,
-            "text": "They're coming. They're co-"
-          }
+          { "at": 0, "text": "(whispering) Pick up. Please, pick up." },
+          { "at": 2.6, "text": "Something's wrong at work. Everyone's gone. The tills, the shop floor... there's nobody here." },
+          { "at": 7.2, "text": "I can't find the way out. I keep ending up back in the same aisle." },
+          { "at": 10.4, "text": "Someone said the police are outside and I-" }
         ]
       },
       {
-        "id": "LeaveHouse",
-        "objective": "Head to Durham",
+        "id": "LeaveFlat",
+        "objective": "Go to the store",
         "hint": "The front door is unlocked",
         "condition": "InZone",
-        "target": "Doorstep",
-        "markers": [
-          "FrontDoor"
-        ],
-        "storm": 0.9,
-        "blocked_behaviors": [
-          "Input.Behavior.Overview"
-        ],
-        "guards": true
+        "target": "Landing",
+        "markers": [ "FrontDoor" ],
+        "storm": 1.0,
+        "blocked_behaviors": [ "Input.Behavior.Overview", "Input.Behavior.ToggleConstruction" ]
       },
       {
-        "id": "HeadToDurham",
-        "objective": "Head to Durham",
-        "hint": "Follow the street to the store",
+        "id": "GoDownstairs",
+        "objective": "Go to the store",
+        "hint": "Down the stairs and out the front",
         "condition": "InZone",
         "target": "Street",
-        "markers": [
-          "Street"
-        ],
+        "markers": [ "StreetDoor" ],
         "storm": 1.0,
-        "locked_doors": [
-          "FrontDoor"
-        ],
-        "blocked_behaviors": [
-          "Input.Behavior.Overview"
-        ],
+        "blocked_behaviors": [ "Input.Behavior.Overview", "Input.Behavior.ToggleConstruction" ],
         "guards": true
       },
       {
         "id": "Crouch",
         "objective": "Crouch to stay out of sight",
-        "hint": "Get down and stay down: the containment team is not letting anyone through",
+        "hint": "The front of the store is taped off and they're watching the street. Stay low and out of their torchlight",
         "condition": "HasTag",
         "tag": "Status.Stealth",
         "storm": 1.0,
-        "locked_doors": [
-          "FrontDoor"
-        ],
-        "blocked_behaviors": [
-          "Input.Behavior.Overview"
-        ],
+        "blocked_behaviors": [ "Input.Behavior.Overview", "Input.Behavior.ToggleConstruction" ],
+        "guards": true,
+        "catchable": true
+      },
+      {
+        "id": "SneakToBack",
+        "objective": "Sneak round to the back entrance",
+        "hint": "Keep out of their torchlight",
+        "condition": "InZone",
+        "target": "BackAlley",
+        "markers": [ "BackAlley" ],
+        "storm": 1.0,
+        "blocked_behaviors": [ "Input.Behavior.Overview", "Input.Behavior.ToggleConstruction" ],
         "guards": true,
         "catchable": true
       },
       {
         "id": "SneakIn",
-        "objective": "Sneak past them and get into the store",
-        "hint": "Stay crouched and keep out of their sight",
+        "objective": "Get in through the back door",
+        "hint": "Stay crouched",
         "condition": "InZone",
         "target": "StoreDoor",
-        "markers": [
-          "StoreDoor"
-        ],
+        "markers": [ "StoreDoor" ],
         "storm": 1.0,
-        "locked_doors": [
-          "FrontDoor"
-        ],
-        "blocked_behaviors": [
-          "Input.Behavior.Overview"
-        ],
+        "blocked_behaviors": [ "Input.Behavior.Overview", "Input.Behavior.ToggleConstruction" ],
         "guards": true,
         "catchable": true
       }
     ],
+    "guide_title": "COFFEE TABLE - ASSEMBLY",
+    "guide_lines": [
+      "1. Open the box and take out the planks and dowels.",
+      "2. Press [key:ToggleConstruction] and lay the blueprint in the dotted outline.",
+      "3. Press [key:ConAccept] to place it.",
+      "4. Add each part to the blueprint, then put it together."
+    ],
+    "guide_seconds": 9,
     "caught_title": "Caught.",
-    "caught_message": "The containment team had you before you reached the doors. Stay low and keep out of their sight.",
+    "caught_message": "They had you before you reached the back door. Stay low and keep out of their torchlight.",
     "caught_seconds": 1.4,
     "caught_montage": "/Game/Characters/Enemies/MaleStaff/Animations/UE5/AM_MaleStaff_Attack_01.AM_MaleStaff_Attack_01",
     "caught_restart_beat": "Crouch",

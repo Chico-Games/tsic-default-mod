@@ -51,6 +51,17 @@
     "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_ContainmentSledgeHammer_SI",
+    "melee_weapon": true,
+    "melee": {
+      "class": "Heavy",
+      "guard": "BlockOnly",
+      "stamina_light": 14,
+      "stamina_heavy": 26,
+      "posture_per_hit": 35,
+      "parry_posture": 0,
+      "guard_reduction": 0.8,
+      "finisher": "Heavy"
+    },
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
     "item_category_tag": "Entity.Inventory.Item.Category.Weapon",
     "entity_damage_multiplier": 4.0,

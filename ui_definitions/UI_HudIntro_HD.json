@@ -21,6 +21,15 @@
               "slot": { "align": "center" },
               "bind": { "text": "UI.Intro.State.Hint", "visible": "UI.Intro.State.Hint != ''" } }
           ] },
+        { "id": "intro-guide", "widget": "panel", "layout": "vertical", "style": "hud.intro.panel", "gap": 6,
+          "slot": { "anchor": "right-center", "offset": [-80, 0] },
+          "bind": { "visible": "UI.Intro.State.GuideTitle != ''" },
+          "children": [
+            { "id": "intro-guide-title", "widget": "text", "style": "hud.intro.objective",
+              "bind": { "text": "UI.Intro.State.GuideTitle" } },
+            { "id": "intro-guide-body", "widget": "text", "style": "hud.intro.hint",
+              "bind": { "text": "UI.Intro.State.GuideBody" } }
+          ] },
         { "id": "intro-subtitle", "widget": "panel", "layout": "horizontal", "style": "hud.intro.subtitle",
           "slot": { "anchor": "bottom-center", "offset": [0, -150] },
           "bind": { "visible": "UI.Intro.State.Subtitle != ''" },

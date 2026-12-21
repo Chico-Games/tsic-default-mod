@@ -26,10 +26,10 @@
             "z": 1.0
           }
         },
-        "mesh": "/Game/Items/Equipment/Tools/FishingRod/Meshes/SM_FishingRod.SM_FishingRod"
+        "skeletal_mesh": "/Game/Items/Equipment/Tools/FishingRod/Meshes/SKM_FishingRod_ChairLegs.SKM_FishingRod_ChairLegs"
       }
     ],
-    "equipped_layer_class": "/Game/Items/Equipment/Weapons/Hammer/Blueprints/ABP_Hammer.ABP_Hammer_C",
+    "equipped_layer_class": "/Game/Items/Equipment/Tools/FishingRod/Animations/ABP_FishingRod.ABP_FishingRod_C",
     "ability_sets_to_grant": [
       "/Game/Items/Equipment/Tools/FishingRod/Definitions/AS_FishingRod.AS_FishingRod"
     ],
@@ -86,7 +86,7 @@
     "max_ammo": 0,
     "tool_tier": 1,
     "display_name": "Makeshift Fishing Rod",
-    "description": "Two dowels taped end to end, a length of twisted fibre and a bent fork for a hook. Cast into a garden pond, wait for the float to go under, then strike. Made at the Crafting Table.",
+    "description": "Chair legs bent straight and taped end to end, an extension cord for a line and its plug for a lure. Click to cast. Cast into water, wait for the plug to bob, then click to strike. Bread, a whole rat or staff flesh in your pockets is used as bait and decides what bites; with no bait only junk does. Made at the Crafting Table.",
     "stackable": false,
     "weight": 0.8,
     "static_item_definition": "FD_FishingRod_SI",

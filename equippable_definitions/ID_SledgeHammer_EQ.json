@@ -90,6 +90,25 @@
     "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_SledgeHammer_SI",
+    "melee_weapon": true,
+    "melee": {
+      "guard_pose": {
+        "right_hand": { "x": 20, "y": 30, "z": -6 },
+        "left_hand": { "x": -16, "y": 32, "z": -2 },
+        "right_wrist": { "pitch": 0, "yaw": 0, "roll": -55 },
+        "left_wrist": { "pitch": 0, "yaw": 0, "roll": 55 },
+        "raise_hz": 5,
+        "block_recoil": { "x": 0, "y": -110, "z": -60 }
+      },
+      "class": "Heavy",
+      "guard": "BlockOnly",
+      "stamina_light": 14,
+      "stamina_heavy": 26,
+      "posture_per_hit": 35,
+      "parry_posture": 0,
+      "guard_reduction": 0.8,
+      "finisher": "Heavy"
+    },
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
     "item_category_tag": "Entity.Inventory.Item.Category.Weapon",
     "entity_damage_multiplier": 3.0,

@@ -30,7 +30,21 @@
       }
     ],
     "display_name": "Koi Pond",
-    "resident": "/Script/TSIC.FishShoal",
+    "fishable": {
+      "shape": "Round",
+      "radius": 77.5,
+      "height": 41,
+      "lowest_swim": 13,
+      "highest_swim": 34,
+      "residents": [
+        "FSH_Koi",
+        "FSH_Eel"
+      ],
+      "junk_table": "LD_PondJunk",
+      "junk_chance": 0.12,
+      "junk_chance_fished_out": 0.4,
+      "cast_inset": 16
+    },
     "static_mesh": "/Game/Furniture/Gardening/KoiPond/Meshes/SM_KoiPond.SM_KoiPond",
     "casts_shadow": true,
     "collision_profile_name": {

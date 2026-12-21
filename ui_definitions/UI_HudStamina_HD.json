@@ -1,0 +1,58 @@
+{
+  "id": "UI_HudStamina_HD",
+  "class": "UiScreenDefinition",
+  "properties": {
+    "layer": "hud",
+    "order": 2,
+    "uses": [
+      "UI.Hud.Visibility",
+      "UI.Player.Attribute",
+      "UI.Player.Tags"
+    ],
+    "tree": {
+      "id": "stamina-root",
+      "widget": "panel",
+      "layout": "overlay",
+      "bind": {
+        "visible": "UI.Hud.Visibility[all].bHidden ? false : (UI.Player.Attribute[Stamina].Max > 0 ? UI.Player.Attribute[Stamina].Current < UI.Player.Attribute[Stamina].Max - 0.5 : false)"
+      },
+      "children": [
+        {
+          "id": "stamina-stack",
+          "widget": "panel",
+          "layout": "overlay",
+          "width": 240,
+          "slot": {
+            "anchor": "bottom-center",
+            "offset": [
+              0,
+              -96
+            ]
+          },
+          "children": [
+            {
+              "id": "stamina-bar",
+              "widget": "progressbar",
+              "style": "hud.combat.stamina",
+              "width": 240,
+              "bind": {
+                "progress": "UI.Player.Attribute[Stamina].Current > 0 ? UI.Player.Attribute[Stamina].Current / UI.Player.Attribute[Stamina].Max : 0",
+                "style": "UI.Player.Tags.Tags[Status.Combat.Exhausted] ? 'hud.combat.stamina.exhausted' : 'hud.combat.stamina'"
+              }
+            },
+            {
+              "id": "stamina-overdraw",
+              "widget": "progressbar",
+              "style": "hud.combat.overdraw",
+              "width": 240,
+              "bind": {
+                "visible": "UI.Player.Attribute[Stamina].Current < 0",
+                "progress": "0 - UI.Player.Attribute[Stamina].Current / 40"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

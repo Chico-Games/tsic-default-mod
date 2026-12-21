@@ -1012,63 +1012,6 @@
         }
       }
     ],
-    "station": {
-      "recipe_tag": "None",
-      "input": "None",
-      "output": "None",
-      "lanes": [],
-      "lane_outputs": [],
-      "output_type": {
-        "name": "ITEM",
-        "value": 0
-      },
-      "output_event": "",
-      "trigger": {
-        "type": {
-          "name": "CLICK__BENCH",
-          "value": 2
-        },
-        "part": "None",
-        "bone": "None"
-      },
-      "work": {
-        "type": {
-          "name": "INSTANT",
-          "value": 0
-        },
-        "gate": "None",
-        "on_gate_open": {
-          "name": "PAUSE",
-          "value": 0
-        },
-        "b_offline": true
-      },
-      "burn": {
-        "after_seconds": 0
-      },
-      "feedback": {
-        "working_sound": "None",
-        "working_light": "None",
-        "vibrate": {
-          "amplitude": 0,
-          "hz": 0
-        },
-        "workpiece": {
-          "offset": {
-            "x": 0,
-            "y": 0,
-            "z": 0
-          },
-          "yaw": 0
-        },
-        "b_anim_follows_work": false,
-        "complete_sound": "None",
-        "craft_sound": "None",
-        "start_sound": "None",
-        "collect_sound": "None",
-        "action_label": ""
-      }
-    },
     "container_view": {
       "location": {
         "x": 87.8,

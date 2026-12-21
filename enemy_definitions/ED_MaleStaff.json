@@ -9,7 +9,11 @@
     "display_name": "Male Staff",
     "enemy_class": "/Game/Characters/Enemies/MaleStaff/Blueprints/CH_MaleStaff.CH_MaleStaff_C",
     "death_drop_table": [
-      { "world_item": "FD_StaffFlesh_SI", "count": 1, "weight": 1 }
+      {
+        "world_item": "FD_StaffFlesh_SI",
+        "count": 1,
+        "weight": 1
+      }
     ],
     "weighted_chance": 1000,
     "world_gen_priority": 1000,
@@ -22,8 +26,132 @@
     "perception": "PRC_MaleStaff",
     "attacks": [
       {
+        "id": "single",
         "ability": "AI.MaleStaff.Attack.Melee",
-        "weight": 1
+        "montage": "/Game/Characters/Enemies/Shared/Zombie/Montages/AM_Zombie_IPAttackSingle_01.AM_Zombie_IPAttackSingle_01",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 40,
+          "max": 60
+        },
+        "weight": 1.0,
+        "token_cost": 1,
+        "cooldown": 0,
+        "max_consecutive": 2,
+        "smashes_furniture": true,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "max_angle": 35
+      },
+      {
+        "id": "single_b",
+        "ability": "AI.MaleStaff.Attack.Melee",
+        "montage": "/Game/Characters/Enemies/Shared/Zombie/Montages/AM_Zombie_IPAttackSingle_02.AM_Zombie_IPAttackSingle_02",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 15,
+          "optimal_max": 70,
+          "max": 95
+        },
+        "weight": 0.6,
+        "token_cost": 1,
+        "cooldown": 0,
+        "max_consecutive": 1,
+        "chain_from": [
+          "single"
+        ],
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "max_angle": 35
+      },
+      {
+        "id": "double",
+        "ability": "AI.MaleStaff.Attack.Melee",
+        "montage": "/Game/Characters/Enemies/Shared/Zombie/Montages/AM_Zombie_MoveAttackDouble_01.AM_Zombie_MoveAttackDouble_01",
+        "approach": "Advancing",
+        "range": {
+          "min": 45,
+          "optimal_min": 65,
+          "optimal_max": 115,
+          "max": 145
+        },
+        "weight": 0.6,
+        "token_cost": 1,
+        "cooldown": 4,
+        "max_consecutive": 1,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "max_angle": 25
+      },
+      {
+        "id": "triple",
+        "ability": "AI.MaleStaff.Attack.Melee",
+        "montage": "/Game/Characters/Enemies/Shared/Zombie/Montages/AM_Zombie_MoveAttackTriple_01.AM_Zombie_MoveAttackTriple_01",
+        "approach": "Running",
+        "range": {
+          "min": 25,
+          "optimal_min": 45,
+          "optimal_max": 95,
+          "max": 125
+        },
+        "weight": 0.35,
+        "token_cost": 2,
+        "cooldown": 9,
+        "initial_cooldown": 3,
+        "max_consecutive": 1,
+        "chain_from": [
+          "single"
+        ],
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "max_angle": 25
       }
     ],
     "movement_profiles": [
@@ -56,47 +184,110 @@
         "braking_deceleration": 750
       }
     ],
-    "token_cost": 1,
     "crawler_chance": 0.02,
     "crawler_style": "Spider",
     "variants": [
       {
-        "key": { "name": "EASY", "value": 1 },
+        "key": {
+          "name": "EASY",
+          "value": 1
+        },
         "value": {
-          "variant_tint": { "r": 1.0, "g": 0.05, "b": 0.05, "a": 1.0 },
+          "variant_tint": {
+            "r": 1.0,
+            "g": 0.05,
+            "b": 0.05,
+            "a": 1.0
+          },
           "damage_multiplier": 1.0,
           "health_multiplier": 1.0,
           "death_drop_table": [
-            { "world_item": "FD_StaffFlesh_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_UpholsteryFabric_SI", "count": 1, "weight": 1 },
-            { "world_item": "FD_ScrapMetal_SI", "count": 1, "weight": 1 }
+            {
+              "world_item": "FD_StaffFlesh_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_UpholsteryFabric_SI",
+              "count": 1,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 1,
+              "weight": 1
+            }
           ]
         }
       },
       {
-        "key": { "name": "MEDIUM", "value": 2 },
+        "key": {
+          "name": "MEDIUM",
+          "value": 2
+        },
         "value": {
-          "variant_tint": { "r": 0.05, "g": 1.0, "b": 0.05, "a": 1.0 },
+          "variant_tint": {
+            "r": 0.05,
+            "g": 1.0,
+            "b": 0.05,
+            "a": 1.0
+          },
           "damage_multiplier": 2.0,
           "health_multiplier": 2.0,
           "death_drop_table": [
-            { "world_item": "FD_StaffFlesh_SI", "count": 3, "weight": 1 },
-            { "world_item": "FD_UpholsteryFabric_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_ScrapMetal_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_MetalScrews_SI", "count": 2, "weight": 1 }
+            {
+              "world_item": "FD_StaffFlesh_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_UpholsteryFabric_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_MetalScrews_SI",
+              "count": 2,
+              "weight": 1
+            }
           ]
         }
       },
       {
-        "key": { "name": "HARD", "value": 3 },
+        "key": {
+          "name": "HARD",
+          "value": 3
+        },
         "value": {
-          "variant_tint": { "r": 0.05, "g": 0.05, "b": 1.0, "a": 1.0 },
+          "variant_tint": {
+            "r": 0.05,
+            "g": 0.05,
+            "b": 1.0,
+            "a": 1.0
+          },
           "damage_multiplier": 3.0,
           "health_multiplier": 3.0,
           "death_drop_table": [
-            { "world_item": "FD_StaffFlesh_SI", "count": 3, "weight": 2 },
-            { "world_item": "FD_UpholsteryFabric_SI", "count": 3, "weight": 1 },
-            { "world_item": "FD_MetalScrews_SI", "count": 3, "weight": 1 }
+            {
+              "world_item": "FD_StaffFlesh_SI",
+              "count": 3,
+              "weight": 2
+            },
+            {
+              "world_item": "FD_UpholsteryFabric_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_MetalScrews_SI",
+              "count": 3,
+              "weight": 1
+            }
           ]
         }
       }
@@ -104,14 +295,49 @@
     "shirt_material_slot_index": 1,
     "carried_prop": {
       "chance": 0.25,
-      "drop_roots": ["Combat"],
+      "drop_roots": [
+        "Combat"
+      ],
       "props": [
-        { "furniture": "FD_Chair_DF", "weight": 3, "grip_height": 0.5 },
-        { "furniture": "FD_FloorLight_TO", "weight": 1, "grip_height": 0.55, "grip_half_width": 2, "grip_stagger": 20, "grip_offset": { "x": -18.6, "y": 6.5, "z": 0 } }
+        {
+          "furniture": "FD_Chair_DF",
+          "weight": 3,
+          "grip_height": 0.5
+        },
+        {
+          "furniture": "FD_FloorLight_TO",
+          "weight": 1,
+          "grip_height": 0.55,
+          "grip_half_width": 2,
+          "grip_stagger": 20,
+          "grip_offset": {
+            "x": -18.6,
+            "y": 6.5,
+            "z": 0
+          }
+        }
       ]
     },
     "attack_layer": {
       "enabled": true
+    },
+    "combat_ai": {
+      "reactions": [
+        {
+          "name": "dodge",
+          "chance": 0.3,
+          "min_interval": 1.5,
+          "cooldown": 4,
+          "max_angle": 70,
+          "min_time_to_impact": 0.15,
+          "max_distance": 320,
+          "direction": "Any",
+          "distance": 230,
+          "duration": 0.32,
+          "invulnerable_seconds": 0.25
+        }
+      ],
+      "recovery_seconds": 1.3
     }
   }
 }

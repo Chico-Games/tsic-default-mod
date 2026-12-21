@@ -1,0 +1,33 @@
+{
+  "id": "FD_IntroFlatFloor",
+  "asset_path": "/Game/Intro/Furniture/FD_IntroFlatFloor",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [
+      "Entity.Construction.Grounded"
+    ],
+    "is_pingable": false,
+    "static_mesh": "/Engine/BasicShapes/Cube.Cube",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [
+      {
+        "key": 0,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Floors/Materials/MI_Parquet_American_Chestnut_MAT_C_FloorWear.MI_Parquet_American_Chestnut_MAT_C_FloorWear"
+          ]
+        }
+      }
+    ],
+    "loot_positions": [],
+    "weighted_chance": 0,
+    "world_gen_priority": 10000,
+    "gameplay_tags": []
+  }
+}

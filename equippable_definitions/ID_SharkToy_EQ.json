@@ -96,6 +96,17 @@
     "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_SharkToy_SI",
+    "melee_weapon": true,
+    "melee": {
+      "class": "Medium",
+      "guard": "BlockAndParry",
+      "stamina_light": 9,
+      "stamina_heavy": 18,
+      "posture_per_hit": 20,
+      "parry_posture": 100,
+      "guard_reduction": 0.6,
+      "finisher": "Blunt"
+    },
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
     "item_category_tag": "Entity.Inventory.Item.Category.Weapon",
     "storage_class": "general",

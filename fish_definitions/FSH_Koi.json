@@ -3,14 +3,14 @@
   "class": "FishDefinition",
   "schema_version": 2,
   "properties": {
-    "mesh": "/Game/Characters/Critters/Koi/Meshes/SM_Koi.SM_Koi",
+    "mesh": "/Game/Characters/Critters/Koi/Meshes/SM_PondKoi.SM_PondKoi",
     "item": "ID_WholeKoi_CN",
     "weight": 3.0,
     "most_in_a_pond": 4,
-    "length": 35.6,
-    "mesh_middle": 6.0,
-    "size_min": 0.62,
-    "size_max": 1.0,
+    "length": 59.0,
+    "mesh_middle": 0.0,
+    "size_min": 0.68,
+    "size_max": 0.8,
     "bite_weight": 1.0,
     "bite_after_min": 3,
     "bite_after_max": 8,
@@ -136,6 +136,8 @@
           "a": 1.0
         }
       }
-    ]
+    ],
+    "cruise_min": 9.0,
+    "cruise_max": 14.0
   }
 }

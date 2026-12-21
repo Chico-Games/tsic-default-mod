@@ -1,0 +1,61 @@
+{
+ "id": "SKL_Fight",
+ "class": "SkillDefinition",
+ "properties": {
+  "inputs": {
+   "Target": "actor"
+  },
+  "states": [
+   {
+    "name": "Fight",
+    "initial": true,
+    "actions": [
+     {
+      "do": "fight",
+      "target": "$In.Target"
+     }
+    ],
+    "transitions": [
+     {
+      "on": "event",
+      "event": "AI.Event.PathBlocked",
+      "to": "ClearPath",
+      "conditions": [
+       {
+        "if": "can_break_furniture",
+        "entity": "$Path.BlockingEntity"
+       }
+      ]
+     },
+     {
+      "on": "action_failed",
+      "result": "failed"
+     }
+    ]
+   },
+   {
+    "name": "ClearPath",
+    "actions": [
+     {
+      "do": "run_skill",
+      "skill": "SKL_DestroyEntity",
+      "params": {
+       "Entity": "$Path.BlockingEntity",
+       "Ability": "$Combat.SmashAbility"
+      }
+     }
+    ],
+    "transitions": [
+     {
+      "on": "actions_succeeded",
+      "to": "Fight"
+     },
+     {
+      "on": "action_failed",
+      "to": "Fight"
+     }
+    ]
+   }
+  ]
+ }
+}

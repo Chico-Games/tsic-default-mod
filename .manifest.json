@@ -831,7 +831,6 @@
       "RD_GardenWalkway_CN": "/Game/Furniture/Gardening/Construction/RD_GardenWalkway_CN",
       "RD_GlassContainment_CN": "/Game/Furniture/ScientificDevices/Construction/RD_GlassContainment_CN",
       "RD_GlassRailing_CN": "/Game/Furniture/Checkout/Construction/RD_GlassRailing_CN",
-      "RD_HydroponicsRack_CN": "/Game/Furniture/Gardening/Construction/RD_HydroponicsRack_CN",
       "RD_KidsPicnic_CN": "/Game/Furniture/Kids/Construction/RD_KidsPicnic_CN",
       "RD_KidsPlasticChair_CN": "/Game/Furniture/Kids/Construction/RD_KidsPlasticChair_CN",
       "RD_KidsPlasticToy_CN": "/Game/Furniture/Kids/Construction/RD_KidsPlasticToy_CN",
@@ -845,7 +844,6 @@
       "RD_ParkingBarrier_CN": "/Game/Furniture/CarPark/Construction/RD_ParkingBarrier_CN",
       "RD_ParkingHeightBarrier_CN": "/Game/Furniture/CarPark/Construction/RD_ParkingHeightBarrier_CN",
       "RD_PicnicTable_CN": "/Game/Furniture/Gardening/Construction/RD_PicnicTable_CN",
-      "RD_PlantPot_CN": "/Game/Furniture/Gardening/Construction/RD_PlantPot_CN",
       "RD_PlasticChairs_CN": "/Game/Furniture/Chairs/Construction/RD_PlasticChairs_CN",
       "RD_PlasticSign_CN": "/Game/Furniture/Bathroom/Construction/RD_PlasticSign_CN",
       "RD_PlasticTable_CN": "/Game/Furniture/Kids/Construction/RD_PlasticTable_CN",
@@ -866,8 +864,6 @@
       "RD_WarehouseWoodenBox_CN": "/Game/Furniture/WareHouse/Construction/RD_WarehouseWoodenBox_CN",
       "RD_WashBasin_CN": "/Game/Furniture/Bathroom/Construction/RD_WashBasin_CN",
       "RD_WaterFountain_CN": "/Game/Furniture/Gardening/Construction/RD_WaterFountain_CN",
-      "RD_WheelbarrowPlanter_CN": "/Game/Furniture/Gardening/Construction/RD_WheelbarrowPlanter_CN",
-      "RD_WheelbarrowPlanter_FromWheelbarrow_CN": "/Game/Furniture/Gardening/Construction/RD_WheelbarrowPlanter_FromWheelbarrow_CN",
       "RD_Windowframe_CN": "/Game/Furniture/Windowframe/Construction/RD_Windowframe_CN",
       "RD_WoodenPallet_CN": "/Game/Furniture/WareHouse/Construction/RD_WoodenPallet_CN",
       "RD_WoodenShelves_CN": "/Game/Furniture/Shelves/Construction/RD_WoodenShelves_CN",
@@ -941,7 +937,6 @@
       "LYD_Gardening_Display_5": "/Game/WorldGeneration/Layouts/Gardening/Shared/Displays/LYD_Gardening_Display_5",
       "LYD_Gardening_Display_6": "/Game/WorldGeneration/Layouts/Gardening/Shared/Displays/LYD_Gardening_Display_6",
       "LYD_Gardening_Display_7": "/Game/WorldGeneration/Layouts/Gardening/Shared/Displays/LYD_Gardening_Display_7",
-      "LYD_Gardening_Display_8": "/Game/WorldGeneration/Layouts/Gardening/Shared/Displays/LYD_Gardening_Display_8",
       "LYD_Gardening_Display_9": "/Game/WorldGeneration/Layouts/Gardening/Shared/Displays/LYD_Gardening_Display_9",
       "LYD_Gardening_Nook_Medium": "/Game/WorldGeneration/Layouts/Gardening/Shared/Nooks/LYD_Gardening_Nook_Medium",
       "LYD_Gardening_Nook_Small": "/Game/WorldGeneration/Layouts/Gardening/Shared/Nooks/LYD_Gardening_Nook_Small",
@@ -1245,9 +1240,8 @@
       "RD_WheatSeeds_PL": "/Game/Items/Seeds/WheatSeeds/Recipes/RD_WheatSeeds_PL"
     },
     "plantable_definitions": {
-      "FD_HydroponicsRack_PL": "/Game/Furniture/Farming/Furniture/FD_HydroponicsRack_PL",
-      "FD_PlantPot_PL": "/Game/Furniture/Farming/Furniture/FD_PlantPot_PL",
-      "FD_WheelbarrowPlanter_PL": "/Game/Furniture/Farming/Furniture/FD_WheelbarrowPlanter_PL"
+      "FD_GardenPlanter_PL": "/Game/Furniture/Farming/Furniture/FD_GardenPlanter_PL",
+      "FD_PlantPot_PL": "/Game/Furniture/Farming/Furniture/FD_PlantPot_PL"
     },
     "production_station_definitions": {
       "FD_CoffeeMachine_PS": "/Game/Furniture/Cooking/CoffeeMachine/Furniture/FD_CoffeeMachine_PS",

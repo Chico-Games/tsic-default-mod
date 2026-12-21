@@ -52,14 +52,10 @@
       {
         "id": "tray",
         "layout": "Grid",
-        "width": 3,
-        "height": 1,
+        "width": 5,
+        "height": 2,
         "accepts": [
-          "cold",
-          "fasteners",
-          "general",
-          "seed",
-          "wood"
+          "seed"
         ],
         "take_only": true,
         "visible_when_empty": false,

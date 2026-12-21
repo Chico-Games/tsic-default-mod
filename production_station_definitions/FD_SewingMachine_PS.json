@@ -140,13 +140,13 @@
     "compartments": [
       {
         "id": "bed",
-        "layout": "Grid",
-        "width": 2,
-        "height": 2,
+        "layout": "Pile",
+        "capacity": 6,
         "accepts": [
           "fabric"
         ],
-        "presentation": "flat",
+        "strategy": "Drape",
+        "presentation": "drape",
         "presentation_overrides": [
           {
             "key": "*",
@@ -166,19 +166,18 @@
           "width": 32.0,
           "depth": 32.0,
           "camera_distance": 200.0,
-          "camera_pitch": -50.0,
-          "cell_size": 16.0
+          "camera_pitch": -50.0
         }
       },
       {
         "id": "outfeed",
-        "layout": "Grid",
-        "width": 2,
-        "height": 2,
+        "layout": "Pile",
+        "capacity": 6,
         "accepts": [
           "fabric"
         ],
-        "presentation": "flat",
+        "strategy": "Drape",
+        "presentation": "drape",
         "take_only": true,
         "visible_when_empty": false,
         "presentation_overrides": [
@@ -198,8 +197,7 @@
           },
           "yaw": 180.0,
           "width": 32.0,
-          "depth": 32.0,
-          "cell_size": 16.0
+          "depth": 32.0
         }
       }
     ],

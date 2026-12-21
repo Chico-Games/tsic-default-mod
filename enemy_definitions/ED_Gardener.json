@@ -9,8 +9,16 @@
     "display_name": "Gardener",
     "enemy_class": "/Game/Characters/Enemies/Gardener/Blueprints/CH_Gardener.CH_Gardener_C",
     "death_drop_table": [
-      { "world_item": "FD_PlantFibre_SI", "count": 1, "weight": 1 },
-      { "world_item": "FD_FertilizerBag_SI", "count": 1, "weight": 1 }
+      {
+        "world_item": "FD_PlantFibre_SI",
+        "count": 1,
+        "weight": 1
+      },
+      {
+        "world_item": "FD_FertilizerBag_SI",
+        "count": 1,
+        "weight": 1
+      }
     ],
     "weighted_chance": 1000,
     "world_gen_priority": 1000,
@@ -23,8 +31,96 @@
     "perception": "PRC_Gardener",
     "attacks": [
       {
+        "id": "single",
         "ability": "AI.Gardener.Attack.Melee",
-        "weight": 1
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 40,
+          "max": 60
+        },
+        "token_cost": 1,
+        "smashes_furniture": true,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "weight": 1,
+        "montage": "/Game/Characters/Enemies/Shared/Zombie/Montages/AM_Zombie_IPAttackSingle_01.AM_Zombie_IPAttackSingle_01",
+        "max_angle": 35,
+        "max_consecutive": 2
+      },
+      {
+        "id": "single_b",
+        "ability": "AI.Gardener.Attack.Melee",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 15,
+          "optimal_max": 70,
+          "max": 95
+        },
+        "token_cost": 1,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "weight": 0.6,
+        "montage": "/Game/Characters/Enemies/Shared/Zombie/Montages/AM_Zombie_IPAttackSingle_02.AM_Zombie_IPAttackSingle_02",
+        "max_angle": 35,
+        "max_consecutive": 1,
+        "chain_from": [
+          "single"
+        ]
+      },
+      {
+        "id": "double_swipe",
+        "ability": "AI.Gardener.Attack.Melee",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 10,
+          "optimal_max": 65,
+          "max": 90
+        },
+        "token_cost": 1,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "weight": 0.5,
+        "montage": "/Game/Characters/Enemies/Shared/Zombie/Montages/AM_Zombie_IPAttackDouble_01.AM_Zombie_IPAttackDouble_01",
+        "max_angle": 35,
+        "max_consecutive": 1,
+        "cooldown": 3
       }
     ],
     "attack_layer": {
@@ -60,47 +156,125 @@
         "braking_deceleration": 750
       }
     ],
-    "token_cost": 1,
     "variants": [
       {
-        "key": { "name": "EASY", "value": 1 },
+        "key": {
+          "name": "EASY",
+          "value": 1
+        },
         "value": {
-          "variant_tint": { "r": 1.0, "g": 0.05, "b": 0.05, "a": 1.0 },
+          "variant_tint": {
+            "r": 1.0,
+            "g": 0.05,
+            "b": 0.05,
+            "a": 1.0
+          },
           "damage_multiplier": 1.0,
           "health_multiplier": 1.0,
           "death_drop_table": [
-            { "world_item": "FD_FertilizerBag_SI", "count": 1, "weight": 1 },
-            { "world_item": "FD_PlantFibre_SI", "count": 3, "weight": 1 }
+            {
+              "world_item": "FD_FertilizerBag_SI",
+              "count": 1,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_PlantFibre_SI",
+              "count": 3,
+              "weight": 1
+            }
           ]
         }
       },
       {
-        "key": { "name": "MEDIUM", "value": 2 },
+        "key": {
+          "name": "MEDIUM",
+          "value": 2
+        },
         "value": {
-          "variant_tint": { "r": 0.05, "g": 1.0, "b": 0.05, "a": 1.0 },
+          "variant_tint": {
+            "r": 0.05,
+            "g": 1.0,
+            "b": 0.05,
+            "a": 1.0
+          },
           "damage_multiplier": 2.0,
           "health_multiplier": 2.0,
           "death_drop_table": [
-            { "world_item": "FD_FertilizerBag_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_Compost_SI", "count": 1, "weight": 1 },
-            { "world_item": "FD_PlantFibre_SI", "count": 5, "weight": 1 }
+            {
+              "world_item": "FD_FertilizerBag_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_Compost_SI",
+              "count": 1,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_PlantFibre_SI",
+              "count": 5,
+              "weight": 1
+            }
           ]
         }
       },
       {
-        "key": { "name": "HARD", "value": 3 },
+        "key": {
+          "name": "HARD",
+          "value": 3
+        },
         "value": {
-          "variant_tint": { "r": 0.05, "g": 0.05, "b": 1.0, "a": 1.0 },
+          "variant_tint": {
+            "r": 0.05,
+            "g": 0.05,
+            "b": 1.0,
+            "a": 1.0
+          },
           "damage_multiplier": 3.0,
           "health_multiplier": 3.0,
           "death_drop_table": [
-            { "world_item": "FD_FertilizerBag_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_Compost_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_PlantFibre_SI", "count": 5, "weight": 1 }
+            {
+              "world_item": "FD_FertilizerBag_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_Compost_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_PlantFibre_SI",
+              "count": 5,
+              "weight": 1
+            }
           ]
         }
       }
     ],
-    "shirt_material_slot_index": 0
+    "shirt_material_slot_index": 0,
+    "combat_ai": {
+      "reactions": [
+        {
+          "name": "dodge",
+          "chance": 0.25,
+          "min_interval": 1.5,
+          "cooldown": 4,
+          "max_angle": 70,
+          "min_time_to_impact": 0.15,
+          "max_distance": 320,
+          "direction": "Any",
+          "distance": 230,
+          "duration": 0.32,
+          "invulnerable_seconds": 0.25
+        }
+      ],
+      "territory": {
+        "enabled": true,
+        "radius": 650,
+        "warn_radius": 1000,
+        "defend_radius": 400
+      }
+    }
   }
 }

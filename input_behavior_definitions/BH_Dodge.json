@@ -1,0 +1,13 @@
+{
+  "id": "BH_Dodge",
+  "class": "InputBehaviorDefinition",
+  "properties": {
+    "behavior_tag_name": "Input.Behavior.Dodge",
+    "display_name": "Dodge",
+    "description": "Tap to dodge in the direction you are moving. Hold to sprint.",
+    "hotkey": "HK_Sprint",
+    "trigger_type": 5,
+    "hold_threshold_sec": 0.2,
+    "behavior_bar_priority": 199
+  }
+}

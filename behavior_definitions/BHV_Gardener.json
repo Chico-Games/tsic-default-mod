@@ -11,8 +11,7 @@
             "if": "has_target"
           },
           {
-            "if": "target_within",
-            "distance": 420
+            "if": "provoked"
           }
         ],
         "hold_seconds": 1.5,
@@ -20,11 +19,49 @@
         "actions": [
           {
             "do": "run_skill",
-            "skill": "SKL_Engage",
+            "skill": "SKL_Fight",
             "params": {
-              "Target": "$Perception.Target",
-              "Attack": "$Attack.Tag"
+              "Target": "$Perception.Target"
             }
+          }
+        ]
+      },
+      {
+        "name": "Combat",
+        "when": [
+          {
+            "if": "has_target"
+          },
+          {
+            "if": "territorial",
+            "invert": true
+          },
+          {
+            "if": "target_within",
+            "distance": 420
+          }
+        ]
+      },
+      {
+        "name": "Warn",
+        "when": [
+          {
+            "if": "has_target"
+          },
+          {
+            "if": "territorial"
+          },
+          {
+            "if": "in_territory",
+            "who": "target",
+            "zone": "warn"
+          }
+        ],
+        "hold_seconds": 1.0,
+        "actions": [
+          {
+            "do": "warn_off",
+            "target": "$Perception.Target"
           }
         ]
       },
@@ -33,6 +70,10 @@
         "when": [
           {
             "if": "has_target"
+          },
+          {
+            "if": "territorial",
+            "invert": true
           },
           {
             "if": "time_since_seen",
@@ -99,6 +140,39 @@
                 "to": "Pursue"
               }
             ]
+          }
+        ]
+      },
+      {
+        "name": "ReturnHome",
+        "when": [
+          {
+            "if": "returning_home"
+          }
+        ],
+        "actions": [
+          {
+            "do": "return_home"
+          }
+        ]
+      },
+      {
+        "name": "Guard",
+        "when": [
+          {
+            "if": "has_target"
+          },
+          {
+            "if": "territorial"
+          },
+          {
+            "if": "provoked",
+            "invert": true
+          }
+        ],
+        "actions": [
+          {
+            "do": "patrol_territory"
           }
         ]
       },
@@ -175,19 +249,9 @@
       },
       {
         "name": "Patrol",
-        "states": [
+        "actions": [
           {
-            "name": "Wander",
-            "initial": true,
-            "actions": [
-              {
-                "do": "wander",
-                "ring_min": 800,
-                "ring_max": 2500,
-                "speed_profile": "walk",
-                "origin": "$Perception.PatrolAnchor"
-              }
-            ]
+            "do": "patrol_territory"
           }
         ]
       }

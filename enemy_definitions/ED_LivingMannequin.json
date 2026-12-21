@@ -50,18 +50,107 @@
       "turn_accel_idle": 30.0,
       "turn_delay": 0.35
     },
+    "combat": {
+      "posture": {
+        "class": "Elite",
+        "max": 140,
+        "decay_delay": 3.0,
+        "decay_per_second": 15.0,
+        "finisher_damage_percent": 0.35,
+        "broken_seconds": 3.0,
+        "broken_immunity_seconds": 6.0,
+        "can_break": true
+      },
+      "fov_boost": 0
+    },
     "attacks": [
       {
+        "id": "grab",
         "ability": "AI.LivingMannequin.Attack.Grab",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 80,
+          "max": 120
+        },
+        "token_cost": 1,
+        "cooldown": 6,
+        "max_consecutive": 1,
+        "combat": {
+          "guard": "Unblockable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
         "weight": 2
       },
       {
+        "id": "single",
         "ability": "AI.LivingMannequin.Attack.Regular",
-        "weight": 1
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 30,
+          "max": 45
+        },
+        "token_cost": 1,
+        "smashes_furniture": true,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "weight": 1,
+        "max_angle": 35
       },
       {
+        "id": "power_swing",
         "ability": "AI.LivingMannequin.Attack.PowerSwing.Forward",
-        "weight": 0.4
+        "approach": "Advancing",
+        "range": {
+          "min": 40,
+          "optimal_min": 60,
+          "optimal_max": 170,
+          "max": 220
+        },
+        "token_cost": 2,
+        "cooldown": 7,
+        "max_consecutive": 1,
+        "chain_from": [
+          "single"
+        ],
+        "combat": {
+          "guard": "Blockable",
+          "guard_cost": 35,
+          "posture_damage": 30,
+          "parry_window": 0.2,
+          "heavy": true,
+          "hyper_armor": true,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "weight": 0.4,
+        "max_angle": 25
       }
     ],
     "attack_layer": {
@@ -195,6 +284,22 @@
         }
       }
     ],
-    "token_cost": 1
+    "combat_ai": {
+      "reactions": [
+        {
+          "name": "dodge",
+          "chance": 0.2,
+          "min_interval": 1.5,
+          "cooldown": 4,
+          "max_angle": 70,
+          "min_time_to_impact": 0.15,
+          "max_distance": 320,
+          "direction": "Any",
+          "distance": 230,
+          "duration": 0.32,
+          "invulnerable_seconds": 0.25
+        }
+      ]
+    }
   }
 }

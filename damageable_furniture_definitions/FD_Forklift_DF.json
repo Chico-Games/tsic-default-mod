@@ -1,7 +1,7 @@
 {
   "id": "FD_Forklift_DF",
   "asset_path": "/Game/Furniture/Vehicles/Furniture/FD_Forklift_DF",
-  "class": "UDamageableFurnitureDefinition",
+  "class": "UInteractableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
     "starting_health": 146,
@@ -169,6 +169,86 @@
       "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
       "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
       "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    },
+    "vehicle": {
+      "skeletal_mesh": "/Game/Furniture/Vehicles/Meshes/SK_ForkLift03_Drivable.SK_ForkLift03_Drivable",
+      "mesh_yaw": 180.0,
+      "chassis_center": {
+        "x": -19.0,
+        "y": 0.0,
+        "z": 115.0
+      },
+      "chassis_extent": {
+        "x": 119.0,
+        "y": 58.0,
+        "z": 100.0
+      },
+      "center_of_mass": {
+        "x": -50.0,
+        "y": 0.0,
+        "z": 40.0
+      },
+      "mass": 2500.0,
+      "engine_torque": 450.0,
+      "max_rpm": 3000.0,
+      "max_speed": 420.0,
+      "max_reverse_speed": 300.0,
+      "wheels": [
+        {
+          "bone": "wheel_fl",
+          "radius": 26.0,
+          "width": 22.0,
+          "max_steer_angle": 0.0,
+          "driven": true,
+          "handbrake": true
+        },
+        {
+          "bone": "wheel_fr",
+          "radius": 26.0,
+          "width": 22.0,
+          "max_steer_angle": 0.0,
+          "driven": true,
+          "handbrake": true
+        },
+        {
+          "bone": "wheel_rl",
+          "radius": 19.0,
+          "width": 25.0,
+          "max_steer_angle": 60.0,
+          "driven": false,
+          "handbrake": false
+        },
+        {
+          "bone": "wheel_rr",
+          "radius": 19.0,
+          "width": 25.0,
+          "max_steer_angle": 60.0,
+          "driven": false,
+          "handbrake": false
+        }
+      ],
+      "seat_offset": {
+        "x": -50.0,
+        "y": 0.0,
+        "z": 100.0
+      },
+      "fork": {
+        "bone": "forks",
+        "mast_bone": "mast_inner",
+        "max_height": 150.0,
+        "speed": 35.0,
+        "collision_center": {
+          "x": 150.0,
+          "y": 0.0,
+          "z": 18.0
+        },
+        "collision_extent": {
+          "x": 40.0,
+          "y": 28.0,
+          "z": 4.0
+        }
+      },
+      "hold_time": 0.6
     }
   }
 }
