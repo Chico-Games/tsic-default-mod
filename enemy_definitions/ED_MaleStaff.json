@@ -45,39 +45,9 @@
     },
     "attacks": [
       {
-        "id": "single",
-        "ability": "AI.MaleStaff.Attack.Melee",
-        "montage": "/Game/Characters/Enemies/Shared/Zombie/Montages/AM_Zombie_IPAttackSingle_01.AM_Zombie_IPAttackSingle_01",
-        "approach": "Standing",
-        "range": {
-          "min": 0,
-          "optimal_min": 0,
-          "optimal_max": 40,
-          "max": 60
-        },
-        "weight": 0.0,
-        "token_cost": 1,
-        "cooldown": 0,
-        "max_consecutive": 2,
-        "smashes_furniture": true,
-        "combat": {
-          "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
-          "parry_window": 0.2,
-          "heavy": false,
-          "hyper_armor": false,
-          "timing": {
-            "windup_rate": 1.0,
-            "swing_rate": 1.0,
-            "recovery_rate": 1.0
-          }
-        },
-        "max_angle": 35
-      },
-      {
         "id": "combo1",
         "ability": "AI.Brawl.Combo1",
+        "smashes_furniture": true,
         "approach": "Standing",
         "range": {
           "min": 0,
