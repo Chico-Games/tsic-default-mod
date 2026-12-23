@@ -5,16 +5,17 @@
   "schema_version": 2,
   "properties": {
     "is_damageable": false,
-    "destructible_collection": "/Game/Furniture/Signs/GeometryCollections/GCS_MapStand.GCS_MapStand",
-    "display_name": "Map",
+    "is_draggable": false,
+    "display_name": "Store Map",
     "gameplay_event_tag": "UI.GameScreen.Map",
     "layer_name": "UI.Layer.GameMenu",
     "reveal_sight_multiplier": 3.0,
+    "live_map_slot": "MI_InfoMap",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Signs/Meshes/SM_MapStand.SM_MapStand",
+    "static_mesh": "/Game/Furniture/InformationStation/Meshes/SM_StoreMapPanel.SM_StoreMapPanel",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
