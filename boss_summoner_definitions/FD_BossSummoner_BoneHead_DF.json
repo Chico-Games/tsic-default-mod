@@ -5,7 +5,7 @@
   "schema_version": 2,
   "properties": {
     "thumbnail": "mod:icons/fd_bosssummoner_bonehead_df",
-    "display_name": "Information Station",
+    "display_name": "Summon a Manager",
     "is_damageable": false,
     "is_draggable": false,
     "interaction_hold_time": 0.0,
@@ -14,7 +14,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/InformationStation/Meshes/SM_InformationStation.SM_InformationStation",
+    "static_mesh": "/Game/Furniture/InformationStation/Meshes/SM_SummonManager.SM_SummonManager",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -36,8 +36,8 @@
         ],
         "surface": {
           "offset": {
-            "x": 42.0,
-            "y": 51.8,
+            "x": 1.5,
+            "y": 17.0,
             "z": 98.6
           },
           "yaw": 0.0,
@@ -64,9 +64,9 @@
     "gameplay_event_tag": "UI.GameScreen.Inventory",
     "container_view": {
       "location": {
-        "x": 349.8,
-        "y": 112.2,
-        "z": 373.2
+        "x": 191.5,
+        "y": 54.0,
+        "z": 274.0
       },
       "rotation": {
         "pitch": -40.0,
