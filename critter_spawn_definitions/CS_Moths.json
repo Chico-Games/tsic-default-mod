@@ -1,0 +1,19 @@
+{
+  "id": "CS_Moths",
+  "class": "CritterSpawnDefinition",
+  "schema_version": 2,
+  "properties": {
+    "creature": "/Script/TSIC.MothSwarm",
+    "interval": 60.0,
+    "chance": 0.6,
+    "ahead_min": 1000.0,
+    "ahead_max": 2400.0,
+    "max_alive": 3,
+    "hidden_share": 0.0,
+    "despawn_distance": 4500.0,
+    "from_hour": 19.0,
+    "to_hour": 6.0,
+    "drop_chance": 0.0,
+    "death_drop_table": []
+  }
+}
