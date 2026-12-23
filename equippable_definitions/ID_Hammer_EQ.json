@@ -11,15 +11,15 @@
         "attach_socket": "weapon_r",
         "attach_transform": {
           "rotation": {
-            "x": 0.02281808,
-            "y": -0.05214446,
-            "z": 0.54120678,
-            "w": 0.83896095
+            "x": -0.058072,
+            "y": -0.296058,
+            "z": 0.642451,
+            "w": 0.704439
           },
           "translation": {
-            "x": -12.915831,
-            "y": 2.338933,
-            "z": 17.343105
+            "x": -19.366,
+            "y": -2.112,
+            "z": 12.689
           },
           "scale3_d": {
             "x": 1.0,
@@ -90,6 +90,17 @@
     "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_Hammer_SI",
+    "melee_weapon": true,
+    "melee": {
+      "class": "Light",
+      "guard": "ParryOnly",
+      "stamina_light": 7,
+      "stamina_heavy": 14,
+      "posture_per_hit": 15,
+      "parry_posture": 110,
+      "guard_reduction": 0.0,
+      "finisher": "Blunt"
+    },
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
     "item_category_tag": "Entity.Inventory.Item.Category.Weapon",
     "storage_class": "general",
@@ -175,6 +186,129 @@
           ]
         }
       }
-    ]
+    ],
+    "moveset": {
+      "enabled": true,
+      "style": "MS_Club",
+      "montage": "/Game/Items/Equipment/Weapons/Hammer/Animations/Montages/AM_Hammer_Souls.AM_Hammer_Souls",
+      "attacks": [
+        {
+          "section": "Light1",
+          "style": "Light",
+          "contact": 0.376,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.65
+            },
+            {
+              "time": 0.32,
+              "scale": 0.35
+            },
+            {
+              "time": 0.46,
+              "scale": 0.28
+            },
+            {
+              "time": 0.814,
+              "scale": 0.7
+            },
+            {
+              "time": 1.05,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Light2",
+          "style": "LightAlt",
+          "contact": 0.376,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.65
+            },
+            {
+              "time": 0.32,
+              "scale": 0.35
+            },
+            {
+              "time": 0.46,
+              "scale": 0.28
+            },
+            {
+              "time": 0.814,
+              "scale": 0.7
+            },
+            {
+              "time": 1.05,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Heavy1",
+          "style": "Heavy",
+          "contact": 0.844,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.5
+            },
+            {
+              "time": 0.468,
+              "scale": 0.25
+            },
+            {
+              "time": 0.78,
+              "scale": 0.15
+            },
+            {
+              "time": 0.94,
+              "scale": 0.15
+            },
+            {
+              "time": 1.19,
+              "scale": 0.3
+            },
+            {
+              "time": 1.75,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Heavy2",
+          "style": "Heavy",
+          "contact": 0.844,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.5
+            },
+            {
+              "time": 0.468,
+              "scale": 0.25
+            },
+            {
+              "time": 0.78,
+              "scale": 0.15
+            },
+            {
+              "time": 0.94,
+              "scale": 0.15
+            },
+            {
+              "time": 1.19,
+              "scale": 0.3
+            },
+            {
+              "time": 1.75,
+              "scale": 1.0
+            }
+          ]
+        }
+      ]
+    }
   }
 }

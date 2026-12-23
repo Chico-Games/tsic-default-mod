@@ -1,0 +1,61 @@
+{
+  "id": "UI_HudEnemyPosture_HD",
+  "class": "UiScreenDefinition",
+  "properties": {
+    "layer": "hud",
+    "order": 2,
+    "uses": [
+      "UI.Hud.Visibility",
+      "UI.Combat.EnemyPosture"
+    ],
+    "tree": {
+      "id": "posture-root",
+      "widget": "panel",
+      "layout": "overlay",
+      "bind": {
+        "visible": "UI.Hud.Visibility[all].bHidden ? false : UI.Combat.EnemyPosture.bVisible"
+      },
+      "children": [
+        {
+          "id": "posture-column",
+          "widget": "panel",
+          "layout": "vertical",
+          "gap": 4,
+          "width": 320,
+          "slot": {
+            "anchor": "top-center",
+            "offset": [
+              0,
+              64
+            ]
+          },
+          "children": [
+            {
+              "id": "posture-name",
+              "widget": "text",
+              "style": "hud.combat.posture.name",
+              "justify": "Center",
+              "slot": {
+                "align": "center"
+              },
+              "bind": {
+                "text": "UI.Combat.EnemyPosture.Name",
+                "style": "UI.Combat.EnemyPosture.bElite ? 'hud.combat.posture.elite' : 'hud.combat.posture.name'"
+              }
+            },
+            {
+              "id": "posture-bar",
+              "widget": "progressbar",
+              "style": "hud.combat.posture",
+              "width": 320,
+              "bind": {
+                "progress": "UI.Combat.EnemyPosture.Fraction",
+                "style": "UI.Combat.EnemyPosture.bBroken ? 'hud.combat.posture.broken' : 'hud.combat.posture'"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

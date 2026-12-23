@@ -16,7 +16,7 @@
     "has_toggled_on_vfx": false,
     "has_toggled_off_vfx": false,
     "starting_health": 400.0,
-    "destructible_collection": "/Game/Furniture/CraftingBenches/GeometryCollections/GCS_CraftingTableTierOne.GCS_CraftingTableTierOne",
+    "destructible_collection": "/Game/Furniture/CraftingBenches/ArmorCrafting/GeometryCollections/GCS_ArmorBench.GCS_ArmorBench",
     "loot_dropped_on_death": [
       "LD_CraftingBenchTierOneLoot"
     ],
@@ -101,7 +101,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/CraftingBenches/Meshes/SM_CraftingTableTierOne.SM_CraftingTableTierOne",
+    "static_mesh": "/Game/Furniture/CraftingBenches/ArmorCrafting/Meshes/SM_ArmorBench.SM_ArmorBench",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -128,7 +128,7 @@
         "id": "input",
         "layout": "Grid",
         "width": 8,
-        "height": 5,
+        "height": 7,
         "accepts": [
           "cardboard",
           "fabric",
@@ -151,7 +151,7 @@
         "id": "output",
         "layout": "Grid",
         "width": 4,
-        "height": 5,
+        "height": 6,
         "accepts": [
           "general"
         ],

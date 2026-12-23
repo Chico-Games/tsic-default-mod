@@ -393,12 +393,90 @@
                 "Tile.Offset.Biome.Warehouse.Right"
               ],
               "b_not": true
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Rotation.270",
+                "Tile.Rotation.90"
+              ],
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
         "furniture_definition": "FD_BrokenFloorEdge_Corner_C_Wood",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Offset.Biome.Bathroom.Right",
+                "Tile.Offset.Biome.BathroomExit.Right",
+                "Tile.Offset.Biome.CarPark.Right",
+                "Tile.Offset.Biome.CarParkExit.Right",
+                "Tile.Offset.Biome.Gardening.Right",
+                "Tile.Offset.Biome.Kids.Right",
+                "Tile.Offset.Biome.Restaurant.Right",
+                "Tile.Offset.Biome.SCPBase.Right",
+                "Tile.Offset.Biome.SCPBaseEntrance.Right",
+                "Tile.Offset.Biome.SCPBaseExit.Right",
+                "Tile.Offset.Biome.SCPBasePower.Right",
+                "Tile.Offset.Biome.StaffRoom.Right",
+                "Tile.Offset.Biome.Warehouse.Right"
+              ],
+              "b_not": true
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Rotation.0",
+                "Tile.Rotation.180"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_BrokenFloorEdge_Corner_C_WoodAcross",
         "transform": {
           "rotation": {
             "x": 0.0,

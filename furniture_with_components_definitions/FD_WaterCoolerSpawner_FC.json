@@ -1,0 +1,74 @@
+{
+  "id": "FD_WaterCoolerSpawner_FC",
+  "asset_path": "/Game/Furniture/Electronics/Furniture/FD_WaterCoolerSpawner_FC",
+  "class": "UEnemySpawnerDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 450.0,
+    "destructible_collection": "/Game/Furniture/Electronics/GeometryCollections/GCS_SM_WaterCooler.GCS_SM_WaterCooler",
+    "loot_dropped_on_death": [
+      "LD_ElectronicsLoot"
+    ],
+    "deconstruction_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "is_draggable": false,
+    "display_name": "Humming Water Cooler",
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": true,
+    "static_mesh": "/Game/Furniture/Electronics/Meshes/SM_SM_WaterCooler.SM_SM_WaterCooler",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 4000,
+    "destruction_impulse_strength": 0.0,
+    "drag_angular_damping": 1.25,
+    "drag_linear_damping": 5.0,
+    "drag_mass": 1.0,
+    "drag_max_angular_velocity": 90.0,
+    "drag_tier": 0,
+    "friction": 0.699999988079071,
+    "furniture_armour": 2,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureCategory.Office",
+      "Entity.RandomGeneration.Materials.Electronic",
+      "Entity.RandomGeneration.Materials.Metal",
+      "Tile.Biome.WaterCooler"
+    ],
+    "release_angular_damping": 0.05000000074505806,
+    "release_linear_damping": 0.009999999776482582,
+    "restitution": 0.30000001192092896,
+    "spawner_config": {
+      "spawn_parameters": "WaterCoolerSpawnParameters",
+      "max_defenders": 4,
+      "spawn_interval": 2.5,
+      "spawn_radius": 600.0,
+      "defender_lifetime": 0.0,
+      "health_threshold": 1.0,
+      "agitated_seconds": 6.0,
+      "despawn_defenders_on_break": false
+    }
+  }
+}

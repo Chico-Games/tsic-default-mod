@@ -1,0 +1,27 @@
+{
+  "id": "SIT_Vehicle",
+  "class": "SituationDefinition",
+  "properties": {
+    "situation_tag_name": "Input.Situation.Vehicle",
+    "keyboard_behaviors": [
+      "BH_Move",
+      "BH_Look",
+      "BH_Jump",
+      "BH_Interact",
+      "BH_ForkRaise",
+      "BH_ForkLower",
+      "BH_Ping",
+      "BH_PingWheel",
+      "BH_OpenMap",
+      "BH_OpenChat",
+      "BH_HUDToggle",
+      "BH_Pause",
+      "BH_PushToTalk",
+      "BH_Flashlight",
+      "BH_BugReport",
+      "BH_ReportSuggestion",
+      "BH_CheatMenu",
+      "BH_RepeatCheat"
+    ]
+  }
+}

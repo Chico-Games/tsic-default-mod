@@ -1,0 +1,46 @@
+{
+  "id": "FD_Aquarium_Moderne",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "display_name": "Aquarium",
+    "fishable": {
+      "shape": "Box",
+      "extent": {
+        "x": 30.0,
+        "y": 19.0
+      },
+      "height": 97.0,
+      "lowest_swim": 60.0,
+      "highest_swim": 95.0,
+      "fish_min": 0,
+      "fish_max": 0,
+      "catch_table": "LD_AquariumCatch",
+      "junk_table": "LD_AquariumJunk",
+      "junk_chance": 0.3,
+      "junk_chance_fished_out": 0.3,
+      "cast_inset": 4.0
+    },
+    "static_mesh": "/Game/Furniture/Aquariums/Meshes/SM_Aquarium_Moderne_Assembled.SM_Aquarium_Moderne_Assembled",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 2000,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.CanBeRandom",
+      "Entity.RandomGeneration.FurnitureType.Aquarium",
+      "Entity.RandomGeneration.Size.Medium",
+      "Entity.RandomGeneration.Materials.Glass",
+      "Entity.RandomGeneration.Materials.Wood",
+      "Tile.Biome.ShowFloor"
+    ]
+  }
+}

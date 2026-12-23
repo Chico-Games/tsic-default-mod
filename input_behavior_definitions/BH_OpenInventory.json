@@ -7,6 +7,9 @@
     "display_name": "Inventory",
     "hotkey": "HK_OpenInventory",
     "trigger_type": 0,
-    "behavior_bar_priority": 50
+    "behavior_bar_priority": 50,
+    "use_gamepad_trigger": true,
+    "gamepad_trigger_type": 5,
+    "hold_threshold_sec": 0.3
   }
 }

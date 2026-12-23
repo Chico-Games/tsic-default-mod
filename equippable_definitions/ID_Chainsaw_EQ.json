@@ -90,6 +90,17 @@
     "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_Chainsaw_SI",
+    "melee_weapon": true,
+    "melee": {
+      "class": "Special",
+      "guard": "None",
+      "stamina_light": 4,
+      "stamina_heavy": 10,
+      "posture_per_hit": 10,
+      "parry_posture": 0,
+      "guard_reduction": 0.0,
+      "finisher": "Blade"
+    },
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
     "item_category_tag": "Entity.Inventory.Item.Category.Weapon",
     "storage_class": "general",

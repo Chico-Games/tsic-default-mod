@@ -9,7 +9,11 @@
     "display_name": "Male Staff",
     "enemy_class": "/Game/Characters/Enemies/MaleStaff/Blueprints/CH_MaleStaff.CH_MaleStaff_C",
     "death_drop_table": [
-      { "world_item": "FD_StaffFlesh_SI", "count": 1, "weight": 1 }
+      {
+        "world_item": "FD_StaffFlesh_SI",
+        "count": 1,
+        "weight": 1
+      }
     ],
     "weighted_chance": 1000,
     "world_gen_priority": 1000,
@@ -20,12 +24,454 @@
       "below": 0.5
     },
     "perception": "PRC_MaleStaff",
+    "combat": {
+      "stumble": {
+        "start_seconds": 0.5,
+        "play_rate": 1.15,
+        "max_seconds": 3.0,
+        "medium": {
+          "front": "/Game/Characters/Enemies/MaleStaff/Animations/Stumble/AM_Stumble_Medium_Front_MaleStaff.AM_Stumble_Medium_Front_MaleStaff",
+          "back": "/Game/Characters/Enemies/MaleStaff/Animations/Stumble/AM_Stumble_Medium_Back_MaleStaff.AM_Stumble_Medium_Back_MaleStaff",
+          "left": "/Game/Characters/Enemies/MaleStaff/Animations/Stumble/AM_Stumble_Medium_Left_MaleStaff.AM_Stumble_Medium_Left_MaleStaff",
+          "right": "/Game/Characters/Enemies/MaleStaff/Animations/Stumble/AM_Stumble_Medium_Right_MaleStaff.AM_Stumble_Medium_Right_MaleStaff"
+        },
+        "heavy": {
+          "front": "/Game/Characters/Enemies/MaleStaff/Animations/Stumble/AM_Stumble_Heavy_Front_MaleStaff.AM_Stumble_Heavy_Front_MaleStaff",
+          "back": "/Game/Characters/Enemies/MaleStaff/Animations/Stumble/AM_Stumble_Heavy_Back_MaleStaff.AM_Stumble_Heavy_Back_MaleStaff",
+          "left": "/Game/Characters/Enemies/MaleStaff/Animations/Stumble/AM_Stumble_Heavy_Left_MaleStaff.AM_Stumble_Heavy_Left_MaleStaff",
+          "right": "/Game/Characters/Enemies/MaleStaff/Animations/Stumble/AM_Stumble_Heavy_Right_MaleStaff.AM_Stumble_Heavy_Right_MaleStaff"
+        }
+      }
+    },
     "attacks": [
       {
+        "id": "single",
         "ability": "AI.MaleStaff.Attack.Melee",
-        "weight": 1
+        "montage": "/Game/Characters/Enemies/Shared/Zombie/Montages/AM_Zombie_IPAttackSingle_01.AM_Zombie_IPAttackSingle_01",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 40,
+          "max": 60
+        },
+        "weight": 0.0,
+        "token_cost": 1,
+        "cooldown": 0,
+        "max_consecutive": 2,
+        "smashes_furniture": true,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "max_angle": 35
+      },
+      {
+        "id": "combo1",
+        "ability": "AI.Brawl.Combo1",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 20,
+          "optimal_max": 95,
+          "max": 120
+        },
+        "max_angle": 35,
+        "weight": 1.0,
+        "token_cost": 1,
+        "cooldown": 1.5,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "combo2",
+        "ability": "AI.Brawl.Combo2",
+        "approach": "Advancing",
+        "range": {
+          "min": 30,
+          "optimal_min": 90,
+          "optimal_max": 118,
+          "max": 145
+        },
+        "max_angle": 35,
+        "weight": 0.6,
+        "token_cost": 1,
+        "cooldown": 3,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "combo3",
+        "ability": "AI.Brawl.Combo3",
+        "approach": "Advancing",
+        "range": {
+          "min": 40,
+          "optimal_min": 90,
+          "optimal_max": 118,
+          "max": 145
+        },
+        "max_angle": 35,
+        "weight": 0.45,
+        "token_cost": 2,
+        "cooldown": 5,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 30,
+          "posture_damage": 25,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
       }
     ],
+    "brawl": {
+      "enabled": true,
+      "damage_scale": 0.55,
+      "knock_scale": 0.5,
+      "close": 0.5,
+      "torso_half_width": 0.17,
+      "torso_half_depth": 0.13,
+      "torso_bands": [],
+      "off_pose": {
+        "elev": 44,
+        "azim": 34,
+        "roll": -35,
+        "flex": 78,
+        "twist": 0,
+        "lean": 0,
+        "crouch": 0,
+        "grip": 0.4,
+        "wrist": 6
+      },
+      "off_weight": 0.85,
+      "combos": [
+        {
+          "swings": [
+            {
+              "arm": "Main",
+              "wind": {
+                "elev": 132,
+                "azim": 96,
+                "roll": 10,
+                "flex": 74,
+                "twist": 0.8,
+                "lean": -0.14,
+                "crouch": 0.07,
+                "grip": 0.5,
+                "wrist": 14
+              },
+              "hit": {
+                "elev": 90,
+                "azim": 14,
+                "roll": -15,
+                "flex": 14,
+                "twist": -0.4,
+                "lean": 0.26,
+                "crouch": 0.05,
+                "grip": 0.65,
+                "wrist": 0
+              },
+              "follow": {
+                "elev": 44,
+                "azim": -26,
+                "roll": -30,
+                "flex": 34,
+                "twist": -0.8,
+                "lean": 0.4,
+                "crouch": 0.1,
+                "grip": 0.45,
+                "wrist": -8
+              },
+              "wind_time": 0.55,
+              "hold_time": 0.3,
+              "swing_time": 0.15,
+              "follow_time": 0.42,
+              "step": 0.75,
+              "creep": 1.0,
+              "knock": 1.2,
+              "damage": 25
+            }
+          ],
+          "settle_time": 0.7,
+          "range": 1.75
+        },
+        {
+          "swings": [
+            {
+              "arm": "Main",
+              "wind": {
+                "elev": 86,
+                "azim": 104,
+                "roll": 42,
+                "flex": 88,
+                "twist": 0.75,
+                "lean": -0.02,
+                "crouch": 0.06,
+                "grip": 1,
+                "wrist": 6
+              },
+              "hit": {
+                "elev": 92,
+                "azim": 6,
+                "roll": -62,
+                "flex": 24,
+                "twist": -0.55,
+                "lean": 0.24,
+                "crouch": 0.05,
+                "grip": 1,
+                "wrist": 0
+              },
+              "follow": {
+                "elev": 80,
+                "azim": -18,
+                "roll": -72,
+                "flex": 58,
+                "twist": -0.72,
+                "lean": 0.26,
+                "crouch": 0.06,
+                "grip": 0.85,
+                "wrist": -3
+              },
+              "wind_time": 0.55,
+              "hold_time": 0.16,
+              "swing_time": 0.17,
+              "follow_time": 0.22,
+              "step": 1.15,
+              "creep": 1.6,
+              "knock": 0.3,
+              "damage": 12
+            },
+            {
+              "arm": "Off",
+              "wind": {
+                "elev": 132,
+                "azim": 96,
+                "roll": 10,
+                "flex": 74,
+                "twist": 0.8,
+                "lean": -0.14,
+                "crouch": 0.07,
+                "grip": 0.5,
+                "wrist": 14
+              },
+              "hit": {
+                "elev": 90,
+                "azim": 14,
+                "roll": -15,
+                "flex": 14,
+                "twist": -0.4,
+                "lean": 0.26,
+                "crouch": 0.05,
+                "grip": 0.65,
+                "wrist": 0
+              },
+              "follow": {
+                "elev": 44,
+                "azim": -26,
+                "roll": -30,
+                "flex": 34,
+                "twist": -0.8,
+                "lean": 0.4,
+                "crouch": 0.1,
+                "grip": 0.45,
+                "wrist": -8
+              },
+              "wind_time": 0.36,
+              "hold_time": 0.1,
+              "swing_time": 0.18,
+              "follow_time": 0.4,
+              "step": 0.55,
+              "creep": 0.5,
+              "knock": 1.3,
+              "damage": 25
+            }
+          ],
+          "settle_time": 0.8,
+          "range": 2.2
+        },
+        {
+          "swings": [
+            {
+              "arm": "Main",
+              "wind": {
+                "elev": 86,
+                "azim": 104,
+                "roll": 42,
+                "flex": 88,
+                "twist": 0.75,
+                "lean": -0.02,
+                "crouch": 0.06,
+                "grip": 1,
+                "wrist": 6
+              },
+              "hit": {
+                "elev": 92,
+                "azim": 6,
+                "roll": -62,
+                "flex": 24,
+                "twist": -0.55,
+                "lean": 0.24,
+                "crouch": 0.05,
+                "grip": 1,
+                "wrist": 0
+              },
+              "follow": {
+                "elev": 80,
+                "azim": -18,
+                "roll": -72,
+                "flex": 58,
+                "twist": -0.72,
+                "lean": 0.26,
+                "crouch": 0.06,
+                "grip": 0.85,
+                "wrist": -3
+              },
+              "wind_time": 0.5,
+              "hold_time": 0.14,
+              "swing_time": 0.17,
+              "follow_time": 0.2,
+              "step": 1.15,
+              "creep": 1.6,
+              "knock": 0.3,
+              "damage": 12
+            },
+            {
+              "arm": "Off",
+              "wind": {
+                "elev": 86,
+                "azim": 104,
+                "roll": 42,
+                "flex": 88,
+                "twist": 0.75,
+                "lean": -0.02,
+                "crouch": 0.06,
+                "grip": 1,
+                "wrist": 6
+              },
+              "hit": {
+                "elev": 92,
+                "azim": 6,
+                "roll": -62,
+                "flex": 24,
+                "twist": -0.55,
+                "lean": 0.24,
+                "crouch": 0.05,
+                "grip": 1,
+                "wrist": 0
+              },
+              "follow": {
+                "elev": 80,
+                "azim": -18,
+                "roll": -72,
+                "flex": 58,
+                "twist": -0.72,
+                "lean": 0.26,
+                "crouch": 0.06,
+                "grip": 0.85,
+                "wrist": -3
+              },
+              "wind_time": 0.32,
+              "hold_time": 0.06,
+              "swing_time": 0.17,
+              "follow_time": 0.2,
+              "step": 0.6,
+              "creep": 0.5,
+              "knock": 0.3,
+              "damage": 12
+            },
+            {
+              "arm": "Both",
+              "wind": {
+                "elev": 158,
+                "azim": 24,
+                "roll": -15,
+                "flex": 78,
+                "twist": 0,
+                "lean": -0.26,
+                "crouch": 0.03,
+                "grip": 1,
+                "wrist": 12
+              },
+              "hit": {
+                "elev": 80,
+                "azim": -13,
+                "roll": -10,
+                "flex": 12,
+                "twist": 0,
+                "lean": 0.46,
+                "crouch": 0.11,
+                "grip": 1,
+                "wrist": -6
+              },
+              "follow": {
+                "elev": 40,
+                "azim": -13,
+                "roll": -10,
+                "flex": 20,
+                "twist": 0,
+                "lean": 0.58,
+                "crouch": 0.14,
+                "grip": 0.85,
+                "wrist": -3
+              },
+              "wind_time": 0.5,
+              "hold_time": 0.32,
+              "swing_time": 0.17,
+              "follow_time": 0.55,
+              "step": 0.65,
+              "creep": 0.5,
+              "knock": 2,
+              "damage": 35
+            }
+          ],
+          "settle_time": 0.95,
+          "range": 2.1
+        }
+      ]
+    },
+    "stride": {
+      "step_h_walk": 0.055,
+      "bob_walk": 0.016,
+      "lean_walk": 0.05,
+      "arm_walk": 0.26,
+      "head_lead": 0.2
+    },
     "movement_profiles": [
       {
         "name": "walk",
@@ -56,47 +502,110 @@
         "braking_deceleration": 750
       }
     ],
-    "token_cost": 1,
     "crawler_chance": 0.02,
     "crawler_style": "Spider",
     "variants": [
       {
-        "key": { "name": "EASY", "value": 1 },
+        "key": {
+          "name": "EASY",
+          "value": 1
+        },
         "value": {
-          "variant_tint": { "r": 1.0, "g": 0.05, "b": 0.05, "a": 1.0 },
+          "variant_tint": {
+            "r": 0.38,
+            "g": 0.22,
+            "b": 0.035,
+            "a": 1.0
+          },
           "damage_multiplier": 1.0,
           "health_multiplier": 1.0,
           "death_drop_table": [
-            { "world_item": "FD_StaffFlesh_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_UpholsteryFabric_SI", "count": 1, "weight": 1 },
-            { "world_item": "FD_ScrapMetal_SI", "count": 1, "weight": 1 }
+            {
+              "world_item": "FD_StaffFlesh_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_UpholsteryFabric_SI",
+              "count": 1,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 1,
+              "weight": 1
+            }
           ]
         }
       },
       {
-        "key": { "name": "MEDIUM", "value": 2 },
+        "key": {
+          "name": "MEDIUM",
+          "value": 2
+        },
         "value": {
-          "variant_tint": { "r": 0.05, "g": 1.0, "b": 0.05, "a": 1.0 },
+          "variant_tint": {
+            "r": 0.034,
+            "g": 0.093,
+            "b": 0.045,
+            "a": 1.0
+          },
           "damage_multiplier": 2.0,
           "health_multiplier": 2.0,
           "death_drop_table": [
-            { "world_item": "FD_StaffFlesh_SI", "count": 3, "weight": 1 },
-            { "world_item": "FD_UpholsteryFabric_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_ScrapMetal_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_MetalScrews_SI", "count": 2, "weight": 1 }
+            {
+              "world_item": "FD_StaffFlesh_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_UpholsteryFabric_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_MetalScrews_SI",
+              "count": 2,
+              "weight": 1
+            }
           ]
         }
       },
       {
-        "key": { "name": "HARD", "value": 3 },
+        "key": {
+          "name": "HARD",
+          "value": 3
+        },
         "value": {
-          "variant_tint": { "r": 0.05, "g": 0.05, "b": 1.0, "a": 1.0 },
+          "variant_tint": {
+            "r": 0.133,
+            "g": 0.012,
+            "b": 0.018,
+            "a": 1.0
+          },
           "damage_multiplier": 3.0,
           "health_multiplier": 3.0,
           "death_drop_table": [
-            { "world_item": "FD_StaffFlesh_SI", "count": 3, "weight": 2 },
-            { "world_item": "FD_UpholsteryFabric_SI", "count": 3, "weight": 1 },
-            { "world_item": "FD_MetalScrews_SI", "count": 3, "weight": 1 }
+            {
+              "world_item": "FD_StaffFlesh_SI",
+              "count": 3,
+              "weight": 2
+            },
+            {
+              "world_item": "FD_UpholsteryFabric_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_MetalScrews_SI",
+              "count": 3,
+              "weight": 1
+            }
           ]
         }
       }
@@ -104,14 +613,49 @@
     "shirt_material_slot_index": 1,
     "carried_prop": {
       "chance": 0.25,
-      "drop_roots": ["Combat"],
+      "drop_roots": [
+        "Combat"
+      ],
       "props": [
-        { "furniture": "FD_Chair_DF", "weight": 3, "grip_height": 0.5 },
-        { "furniture": "FD_FloorLight_TO", "weight": 1, "grip_height": 0.55, "grip_half_width": 2, "grip_stagger": 20, "grip_offset": { "x": -18.6, "y": 6.5, "z": 0 } }
+        {
+          "furniture": "FD_Chair_DF",
+          "weight": 3,
+          "grip_height": 0.5
+        },
+        {
+          "furniture": "FD_FloorLight_TO",
+          "weight": 1,
+          "grip_height": 0.55,
+          "grip_half_width": 2,
+          "grip_stagger": 20,
+          "grip_offset": {
+            "x": -18.6,
+            "y": 6.5,
+            "z": 0
+          }
+        }
       ]
     },
     "attack_layer": {
       "enabled": true
+    },
+    "combat_ai": {
+      "reactions": [
+        {
+          "name": "dodge",
+          "chance": 0.3,
+          "min_interval": 1.5,
+          "cooldown": 4,
+          "max_angle": 70,
+          "min_time_to_impact": 0.15,
+          "max_distance": 320,
+          "direction": "Any",
+          "distance": 230,
+          "duration": 0.32,
+          "invulnerable_seconds": 0.25
+        }
+      ],
+      "recovery_seconds": 1.3
     }
   }
 }

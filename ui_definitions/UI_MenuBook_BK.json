@@ -1,0 +1,1114 @@
+{
+  "id": "UI_MenuBook_BK",
+  "class": "MenuBookDefinition",
+  "properties": {
+    "books": [
+      {
+        "book": "MainMenu",
+        "cover_kicker": "The Store is",
+        "cover_title": "Closed.",
+        "cover_foot": "Staff handbook · Vol. 1",
+        "back": "menu",
+        "sections": [
+          "menu",
+          "saves",
+          "newgame",
+          "audio",
+          "video",
+          "gameplay",
+          "accessibility",
+          "kbm",
+          "pad",
+          "credits"
+        ]
+      },
+      {
+        "book": "Pause",
+        "cover_kicker": "The Store is",
+        "cover_title": "Closed.",
+        "cover_foot": "Shift notes",
+        "back": "pause",
+        "sections": [
+          "pause",
+          "players",
+          "audio",
+          "video",
+          "gameplay",
+          "accessibility",
+          "kbm",
+          "pad"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "menu",
+        "title": "Contents",
+        "note_label": "Menu",
+        "kicker": "Staff handbook",
+        "contents": true,
+        "note_colour": "#FFE45C",
+        "rows": [
+          {
+            "kind": "action",
+            "label": "New Game",
+            "goto": "newgame",
+            "disabled_when": "shaders"
+          },
+          {
+            "kind": "action",
+            "label": "Saves",
+            "goto": "saves"
+          },
+          {
+            "kind": "action",
+            "label": "Join Friends",
+            "cmd": "UI.Cmd.Menu.JoinFriends"
+          },
+          {
+            "kind": "action",
+            "label": "Mods",
+            "cmd": "UI.Cmd.Menu.Navigate",
+            "args": {
+              "Screen": "Mods"
+            }
+          },
+          {
+            "kind": "action",
+            "label": "Customise Character",
+            "cmd": "UI.Cmd.Menu.Navigate",
+            "args": {
+              "Screen": "Character"
+            }
+          },
+          {
+            "kind": "action",
+            "label": "Settings",
+            "goto": "audio"
+          },
+          {
+            "kind": "action",
+            "label": "Credits",
+            "goto": "credits"
+          },
+          {
+            "kind": "action",
+            "label": "Leave the Store",
+            "cmd": "UI.Cmd.Menu.Exit",
+            "confirm": true
+          },
+          {
+            "kind": "heading",
+            "label": "Menu music"
+          },
+          {
+            "kind": "slider",
+            "label": "Menu music volume",
+            "key": "audio.menu_music",
+            "min": 0,
+            "max": 1,
+            "step": 0.01,
+            "format": "percent"
+          },
+          {
+            "kind": "toggle",
+            "label": "Mute menu music",
+            "key": "audio.menu_music_muted"
+          }
+        ]
+      },
+      {
+        "id": "saves",
+        "title": "Saves",
+        "note_label": "Saves",
+        "kicker": "Your stores",
+        "note_colour": "#F2EEE2",
+        "lined": true,
+        "rows": [
+          {
+            "kind": "polaroids",
+            "goto": "newgame"
+          }
+        ]
+      },
+      {
+        "id": "newgame",
+        "title": "New Game",
+        "note_label": "New game",
+        "kicker": "Open a new store",
+        "note_colour": "#FF9F5C",
+        "rows": [
+          {
+            "kind": "choice",
+            "label": "Map",
+            "key": "field:layout",
+            "source": "layouts"
+          },
+          {
+            "kind": "choice",
+            "label": "Mode",
+            "key": "field:mode",
+            "source": "modes"
+          },
+          {
+            "kind": "text",
+            "source": "mode_hint"
+          },
+          {
+            "kind": "entry",
+            "label": "Seed",
+            "key": "field:seed",
+            "placeholder": "blank for a random store"
+          },
+          {
+            "kind": "text",
+            "label": "The same seed always builds the same store. Share it to play someone else’s."
+          },
+          {
+            "kind": "heading",
+            "label": "Active mods"
+          },
+          {
+            "kind": "text",
+            "source": "mods"
+          },
+          {
+            "kind": "action",
+            "label": "Manage mods",
+            "cmd": "UI.Cmd.Menu.Navigate",
+            "args": {
+              "Screen": "Mods"
+            }
+          },
+          {
+            "kind": "heading",
+            "label": ""
+          },
+          {
+            "kind": "text",
+            "label": "Every save slot is taken. Throw one away on the Saves page first.",
+            "when": "slots_full"
+          },
+          {
+            "kind": "action",
+            "label": "Open the store",
+            "cmd": "UI.Cmd.Menu.StartGame",
+            "disabled_when": "shaders|slots_full|!field:layout|!field:mode"
+          }
+        ]
+      },
+      {
+        "id": "pause",
+        "title": "Contents",
+        "note_label": "Paused",
+        "kicker": "Shift notes",
+        "contents": true,
+        "note_colour": "#FFE45C",
+        "rows": [
+          {
+            "kind": "action",
+            "label": "Resume",
+            "cmd": "UI.Cmd.Pause.Resume"
+          },
+          {
+            "kind": "action",
+            "label": "Settings",
+            "goto": "audio"
+          },
+          {
+            "kind": "action",
+            "label": "Players & invites",
+            "goto": "players"
+          },
+          {
+            "kind": "action",
+            "label": "Report a Bug",
+            "cmd": "UI.Cmd.Pause.BugReport",
+            "args": {
+              "Category": ""
+            }
+          },
+          {
+            "kind": "action",
+            "label": "I’m stuck (teleport to spawn)",
+            "cmd": "UI.Cmd.Pause.TeleportToSpawn",
+            "confirm": true
+          },
+          {
+            "kind": "action",
+            "label": "Save and return to main menu",
+            "cmd": "UI.Cmd.Pause.QuitToMenu",
+            "confirm": true
+          },
+          {
+            "kind": "action",
+            "label": "Save and quit",
+            "cmd": "UI.Cmd.Menu.Exit",
+            "confirm": true
+          },
+          {
+            "kind": "action",
+            "label": "Cheat menu",
+            "cmd": "UI.Cmd.Pause.CheatMenu",
+            "when": "dev"
+          }
+        ]
+      },
+      {
+        "id": "players",
+        "title": "Players",
+        "note_label": "Players",
+        "kicker": "Who is in the store",
+        "note_colour": "#8FE3C0",
+        "rows": [
+          {
+            "kind": "players"
+          },
+          {
+            "kind": "heading",
+            "label": "Session"
+          },
+          {
+            "kind": "toggle",
+            "label": "Allow friends to join",
+            "key": "mp.allow",
+            "disabled_when": "!host"
+          },
+          {
+            "kind": "toggle",
+            "label": "Require a password",
+            "key": "mp.password_required",
+            "disabled_when": "!host"
+          },
+          {
+            "kind": "entry",
+            "label": "Password",
+            "key": "mp.password",
+            "placeholder": "password",
+            "when": "setting:mp.password_required",
+            "disabled_when": "!host"
+          },
+          {
+            "kind": "action",
+            "label": "Invite friends",
+            "cmd": "UI.Cmd.Multiplayer.Invite",
+            "disabled_when": "!invite"
+          }
+        ]
+      },
+      {
+        "id": "credits",
+        "title": "Credits",
+        "note_label": "Credits",
+        "kicker": "Treat our staff with mutual respect",
+        "note_colour": "#C8C8C8",
+        "rows": [
+          {
+            "kind": "heading",
+            "label": "Design & Programming"
+          },
+          {
+            "kind": "text",
+            "label": "Chico Games"
+          },
+          {
+            "kind": "heading",
+            "label": "Built With"
+          },
+          {
+            "kind": "text",
+            "label": "Unreal Engine 5.8"
+          },
+          {
+            "kind": "text",
+            "label": "mod.io"
+          }
+        ]
+      },
+      {
+        "id": "audio",
+        "title": "Audio",
+        "note_label": "Audio",
+        "kicker": "Sound & voice",
+        "note_colour": "#FF9FB8",
+        "rows": [
+          {
+            "kind": "heading",
+            "label": "Levels"
+          },
+          {
+            "kind": "slider",
+            "label": "Master volume",
+            "key": "audio.master",
+            "min": 0,
+            "max": 1,
+            "step": 0.01,
+            "format": "percent"
+          },
+          {
+            "kind": "slider",
+            "label": "Music volume",
+            "key": "audio.music",
+            "min": 0,
+            "max": 1,
+            "step": 0.01,
+            "format": "percent"
+          },
+          {
+            "kind": "slider",
+            "label": "SFX volume",
+            "key": "audio.sfx",
+            "min": 0,
+            "max": 1,
+            "step": 0.01,
+            "format": "percent"
+          },
+          {
+            "kind": "slider",
+            "label": "Menu music volume",
+            "key": "audio.menu_music",
+            "min": 0,
+            "max": 1,
+            "step": 0.01,
+            "format": "percent"
+          },
+          {
+            "kind": "heading",
+            "label": "Voice chat"
+          },
+          {
+            "kind": "toggle",
+            "label": "Voice chat",
+            "key": "voice.enabled"
+          },
+          {
+            "kind": "choice",
+            "label": "Microphone mode",
+            "key": "voice.mode",
+            "options": [
+              {
+                "value": "ptt",
+                "label": "Push to talk"
+              },
+              {
+                "value": "toggle",
+                "label": "Toggle mute"
+              }
+            ]
+          },
+          {
+            "kind": "slider",
+            "label": "Voice volume",
+            "key": "voice.output_volume",
+            "min": 0,
+            "max": 2,
+            "step": 0.05,
+            "format": "percent"
+          },
+          {
+            "kind": "choice",
+            "label": "Microphone",
+            "key": "voice.input_device",
+            "source": "voice_devices"
+          },
+          {
+            "kind": "action",
+            "label": "Reset to defaults",
+            "cmd": "UI.Cmd.Settings.ResetDefaults",
+            "args": {
+              "PageId": "AudioCollection"
+            },
+            "confirm": true
+          }
+        ]
+      },
+      {
+        "id": "video",
+        "title": "Video",
+        "note_label": "Video",
+        "kicker": "Picture & performance",
+        "note_colour": "#8FD6FF",
+        "rows": [
+          {
+            "kind": "heading",
+            "label": "Display"
+          },
+          {
+            "kind": "choice",
+            "label": "Window mode",
+            "key": "video.window_mode",
+            "options": [
+              {
+                "value": "fullscreen",
+                "label": "Fullscreen"
+              },
+              {
+                "value": "borderless",
+                "label": "Borderless window"
+              },
+              {
+                "value": "windowed",
+                "label": "Windowed"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "label": "Resolution",
+            "key": "video.resolution",
+            "source": "setting:video.resolution_options",
+            "disabled_when": "setting:video.resolution_locked"
+          },
+          {
+            "kind": "toggle",
+            "label": "VSync",
+            "key": "graphics.vsync"
+          },
+          {
+            "kind": "choice",
+            "label": "Frame rate limit",
+            "key": "graphics.fps_limit",
+            "options": [
+              {
+                "value": "30",
+                "label": "30 FPS"
+              },
+              {
+                "value": "60",
+                "label": "60 FPS"
+              },
+              {
+                "value": "90",
+                "label": "90 FPS"
+              },
+              {
+                "value": "120",
+                "label": "120 FPS"
+              },
+              {
+                "value": "144",
+                "label": "144 FPS"
+              },
+              {
+                "value": "165",
+                "label": "165 FPS"
+              },
+              {
+                "value": "200",
+                "label": "200 FPS"
+              },
+              {
+                "value": "240",
+                "label": "240 FPS"
+              },
+              {
+                "value": "0",
+                "label": "Unlimited"
+              }
+            ]
+          },
+          {
+            "kind": "slider",
+            "label": "Brightness (gamma)",
+            "key": "graphics.brightness",
+            "min": 1.4,
+            "max": 3,
+            "step": 0.05,
+            "format": "number"
+          },
+          {
+            "kind": "toggle",
+            "label": "HDR output",
+            "key": "video.hdr",
+            "when": "setting:video.hdr_supported"
+          },
+          {
+            "kind": "heading",
+            "label": "Graphics"
+          },
+          {
+            "kind": "action",
+            "label": "Detect optimal settings",
+            "cmd": "UI.Cmd.Settings.Action",
+            "args": {
+              "Key": "graphics.autodetect"
+            }
+          },
+          {
+            "kind": "choice",
+            "label": "Overall quality",
+            "key": "graphics.quality",
+            "options": [
+              {
+                "value": "low",
+                "label": "Low"
+              },
+              {
+                "value": "medium",
+                "label": "Medium"
+              },
+              {
+                "value": "high",
+                "label": "High"
+              },
+              {
+                "value": "epic",
+                "label": "Epic"
+              },
+              {
+                "value": "custom",
+                "label": "Custom"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "label": "Lumen quality",
+            "key": "graphics.lumen",
+            "options": [
+              {
+                "value": "low",
+                "label": "Low (Lumen Lite)"
+              },
+              {
+                "value": "medium",
+                "label": "Medium (Software)"
+              },
+              {
+                "value": "high",
+                "label": "High (Hardware Ray Tracing)"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "label": "Upscaling",
+            "key": "graphics.upscaler",
+            "source": "setting:graphics.upscaler_options"
+          },
+          {
+            "kind": "slider",
+            "label": "Render resolution (TSR)",
+            "key": "graphics.resolution_scale",
+            "min": 50,
+            "max": 100,
+            "step": 1,
+            "format": "raw_percent"
+          },
+          {
+            "kind": "choice",
+            "label": "Frame generation (DLSS)",
+            "key": "graphics.frame_gen",
+            "options": [
+              {
+                "value": "off",
+                "label": "Off"
+              },
+              {
+                "value": "auto",
+                "label": "Auto"
+              },
+              {
+                "value": "2x",
+                "label": "2x"
+              },
+              {
+                "value": "3x",
+                "label": "3x"
+              },
+              {
+                "value": "4x",
+                "label": "4x"
+              }
+            ]
+          },
+          {
+            "kind": "toggle",
+            "label": "Frame generation (FSR)",
+            "key": "graphics.fsr_frame_gen"
+          },
+          {
+            "kind": "choice",
+            "label": "NVIDIA Reflex (low latency)",
+            "key": "graphics.reflex",
+            "options": [
+              {
+                "value": "off",
+                "label": "Off"
+              },
+              {
+                "value": "on",
+                "label": "On"
+              },
+              {
+                "value": "boost",
+                "label": "On + Boost"
+              }
+            ]
+          },
+          {
+            "kind": "toggle",
+            "label": "Motion blur",
+            "key": "graphics.motion_blur"
+          },
+          {
+            "kind": "heading",
+            "label": "Advanced quality"
+          },
+          {
+            "kind": "choice",
+            "label": "View distance",
+            "key": "graphics.view_distance",
+            "options": [
+              {
+                "value": "low",
+                "label": "Low"
+              },
+              {
+                "value": "medium",
+                "label": "Medium"
+              },
+              {
+                "value": "high",
+                "label": "High"
+              },
+              {
+                "value": "epic",
+                "label": "Epic"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "label": "Shadows",
+            "key": "graphics.shadows",
+            "options": [
+              {
+                "value": "low",
+                "label": "Low"
+              },
+              {
+                "value": "medium",
+                "label": "Medium"
+              },
+              {
+                "value": "high",
+                "label": "High"
+              },
+              {
+                "value": "epic",
+                "label": "Epic"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "label": "Textures",
+            "key": "graphics.textures",
+            "options": [
+              {
+                "value": "low",
+                "label": "Low"
+              },
+              {
+                "value": "medium",
+                "label": "Medium"
+              },
+              {
+                "value": "high",
+                "label": "High"
+              },
+              {
+                "value": "epic",
+                "label": "Epic"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "label": "Effects",
+            "key": "graphics.effects",
+            "options": [
+              {
+                "value": "low",
+                "label": "Low"
+              },
+              {
+                "value": "medium",
+                "label": "Medium"
+              },
+              {
+                "value": "high",
+                "label": "High"
+              },
+              {
+                "value": "epic",
+                "label": "Epic"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "label": "Post-processing",
+            "key": "graphics.post_processing",
+            "options": [
+              {
+                "value": "low",
+                "label": "Low"
+              },
+              {
+                "value": "medium",
+                "label": "Medium"
+              },
+              {
+                "value": "high",
+                "label": "High"
+              },
+              {
+                "value": "epic",
+                "label": "Epic"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "label": "Foliage",
+            "key": "graphics.foliage",
+            "options": [
+              {
+                "value": "low",
+                "label": "Low"
+              },
+              {
+                "value": "medium",
+                "label": "Medium"
+              },
+              {
+                "value": "high",
+                "label": "High"
+              },
+              {
+                "value": "epic",
+                "label": "Epic"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "label": "Shading",
+            "key": "graphics.shading",
+            "options": [
+              {
+                "value": "low",
+                "label": "Low"
+              },
+              {
+                "value": "medium",
+                "label": "Medium"
+              },
+              {
+                "value": "high",
+                "label": "High"
+              },
+              {
+                "value": "epic",
+                "label": "Epic"
+              }
+            ]
+          },
+          {
+            "kind": "choice",
+            "label": "Reflections",
+            "key": "graphics.reflections",
+            "options": [
+              {
+                "value": "low",
+                "label": "Low"
+              },
+              {
+                "value": "medium",
+                "label": "Medium"
+              },
+              {
+                "value": "high",
+                "label": "High"
+              },
+              {
+                "value": "epic",
+                "label": "Epic"
+              }
+            ]
+          },
+          {
+            "kind": "action",
+            "label": "Reset to defaults",
+            "cmd": "UI.Cmd.Settings.ResetDefaults",
+            "args": {
+              "PageId": "VideoCollection"
+            },
+            "confirm": true
+          }
+        ]
+      },
+      {
+        "id": "gameplay",
+        "title": "Gameplay",
+        "note_label": "Gameplay",
+        "kicker": "Interface & social",
+        "note_colour": "#A6EC8A",
+        "rows": [
+          {
+            "kind": "heading",
+            "label": "Interface"
+          },
+          {
+            "kind": "toggle",
+            "label": "Show tutorial objectives",
+            "key": "gameplay.show_tutorial"
+          },
+          {
+            "kind": "toggle",
+            "label": "Show player nametags",
+            "key": "gameplay.player_nametags"
+          },
+          {
+            "kind": "toggle",
+            "label": "Rotate minimap with player",
+            "key": "gameplay.minimap_rotate"
+          },
+          {
+            "kind": "heading",
+            "label": "Social"
+          },
+          {
+            "kind": "toggle",
+            "label": "Show game activity to friends (Discord, Steam)",
+            "key": "social.rich_presence"
+          },
+          {
+            "kind": "action",
+            "label": "Reset to defaults",
+            "cmd": "UI.Cmd.Settings.ResetDefaults",
+            "args": {
+              "PageId": "GameplayCollection"
+            },
+            "confirm": true
+          }
+        ]
+      },
+      {
+        "id": "accessibility",
+        "title": "Accessibility",
+        "note_label": "Access",
+        "kicker": "Comfort & camera",
+        "note_colour": "#FFB871",
+        "rows": [
+          {
+            "kind": "heading",
+            "label": "Motion & comfort"
+          },
+          {
+            "kind": "slider",
+            "label": "Screen shake intensity",
+            "key": "accessibility.shake_intensity",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "format": "raw_percent"
+          },
+          {
+            "kind": "toggle",
+            "label": "Head bob",
+            "key": "accessibility.head_bob"
+          },
+          {
+            "kind": "toggle",
+            "label": "Sprint field-of-view effect",
+            "key": "accessibility.sprint_fov"
+          },
+          {
+            "kind": "toggle",
+            "label": "Charge camera movement",
+            "key": "accessibility.charge_camera"
+          },
+          {
+            "kind": "toggle",
+            "label": "Charge field-of-view effect",
+            "key": "accessibility.charge_fov"
+          },
+          {
+            "kind": "toggle",
+            "label": "Charge rumble",
+            "key": "accessibility.charge_rumble"
+          },
+          {
+            "kind": "toggle",
+            "label": "Motion blur",
+            "key": "accessibility.motion_blur"
+          },
+          {
+            "kind": "toggle",
+            "label": "Pulsing screen effects",
+            "key": "accessibility.screen_pulse"
+          },
+          {
+            "kind": "toggle",
+            "label": "Reduce interface motion",
+            "key": "accessibility.reduce_motion"
+          },
+          {
+            "kind": "toggle",
+            "label": "Sprint comfort vignette",
+            "key": "accessibility.sprint_vignette"
+          },
+          {
+            "kind": "action",
+            "label": "Comfort preset",
+            "cmd": "UI.Cmd.Settings.Action",
+            "args": {
+              "Key": "accessibility.reduce_motion_preset"
+            }
+          },
+          {
+            "kind": "heading",
+            "label": "Camera"
+          },
+          {
+            "kind": "slider",
+            "label": "Field of view",
+            "key": "gameplay.fov",
+            "min": 60,
+            "max": 120,
+            "step": 1,
+            "format": "degrees"
+          },
+          {
+            "kind": "action",
+            "label": "Reset to defaults",
+            "cmd": "UI.Cmd.Settings.ResetDefaults",
+            "args": {
+              "PageId": "AccessibilityCollection"
+            },
+            "confirm": true
+          }
+        ]
+      },
+      {
+        "id": "kbm",
+        "title": "Keyboard",
+        "note_label": "Keyboard",
+        "kicker": "Keyboard & mouse",
+        "note_colour": "#D79AD0",
+        "rows": [
+          {
+            "kind": "heading",
+            "label": "Mouse"
+          },
+          {
+            "kind": "slider",
+            "label": "Mouse sensitivity",
+            "key": "mouse_sensitivity",
+            "min": 0.1,
+            "max": 3,
+            "step": 0.05,
+            "format": "times"
+          },
+          {
+            "kind": "toggle",
+            "label": "Invert mouse Y",
+            "key": "invert_mouse_y"
+          },
+          {
+            "kind": "heading",
+            "label": "Bindings"
+          },
+          {
+            "kind": "bindings",
+            "gamepad": false
+          },
+          {
+            "kind": "action",
+            "label": "Reset keyboard bindings",
+            "cmd": "UI.Cmd.Settings.ResetControls",
+            "args": {
+              "bGamepad": false
+            },
+            "confirm": true
+          }
+        ]
+      },
+      {
+        "id": "pad",
+        "title": "Controller",
+        "note_label": "Controller",
+        "kicker": "Gamepad",
+        "note_colour": "#E9B84A",
+        "rows": [
+          {
+            "kind": "heading",
+            "label": "Gamepad"
+          },
+          {
+            "kind": "slider",
+            "label": "Gamepad sensitivity",
+            "key": "gamepad_sensitivity",
+            "min": 0.25,
+            "max": 2.5,
+            "step": 0.05,
+            "format": "times"
+          },
+          {
+            "kind": "slider",
+            "label": "Gamepad stick deadzone",
+            "key": "gamepad_deadzone",
+            "min": 0,
+            "max": 0.9,
+            "step": 0.01,
+            "format": "percent"
+          },
+          {
+            "kind": "toggle",
+            "label": "Invert gamepad Y",
+            "key": "invert_gamepad_y"
+          },
+          {
+            "kind": "slider",
+            "label": "Pointer speed",
+            "key": "gamepad_pointer_speed",
+            "min": 0.5,
+            "max": 2,
+            "step": 0.05,
+            "format": "times"
+          },
+          {
+            "kind": "toggle",
+            "label": "Vibration",
+            "key": "gamepad_vibration"
+          },
+          {
+            "kind": "toggle",
+            "label": "Aim assist",
+            "key": "gamepad_aim_assist"
+          },
+          {
+            "kind": "heading",
+            "label": "Bindings"
+          },
+          {
+            "kind": "bindings",
+            "gamepad": true
+          },
+          {
+            "kind": "action",
+            "label": "Reset controller bindings",
+            "cmd": "UI.Cmd.Settings.ResetControls",
+            "args": {
+              "bGamepad": true
+            },
+            "confirm": true
+          }
+        ]
+      }
+    ]
+  }
+}

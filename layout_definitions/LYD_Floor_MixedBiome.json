@@ -34,6 +34,7 @@
                 "Tile.Biome.SCPBaseExit",
                 "Tile.Biome.SCPBasePower",
                 "Tile.Biome.StaffRoom",
+                "Tile.Biome.WaterCooler",
                 "Tile.Biome.Warehouse"
               ],
               "b_not": true
@@ -391,7 +392,8 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.StaffRoom"
+                "Tile.Biome.StaffRoom",
+                "Tile.Biome.WaterCooler"
               ],
               "b_not": false
             }
@@ -399,7 +401,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_FloorKitchenTile",
+        "furniture_definition": "FD_FloorStaffCarpet",
         "transform": {
           "rotation": {
             "x": 0.0,

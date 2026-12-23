@@ -1,0 +1,120 @@
+{
+  "id": "UI_HudCombatFeedback_HD",
+  "class": "UiScreenDefinition",
+  "properties": {
+    "layer": "hud",
+    "order": -1,
+    "uses": [
+      "UI.Hud.Visibility",
+      "UI.Settings.Value"
+    ],
+    "tree": {
+      "id": "combat-feedback",
+      "widget": "panel",
+      "layout": "overlay",
+      "bind": {
+        "visible": "!UI.Hud.Visibility[all].bHidden"
+      },
+      "children": [
+        {
+          "id": "combat-parry",
+          "widget": "fade",
+          "style": "hud.combat.parry",
+          "mode": "Flash",
+          "shape": "Vignette",
+          "peak": 0.85,
+          "auto_play": false,
+          "listen_channel": "UI.Combat.Feedback",
+          "listen_kind": "parry",
+          "vignette_depth": 0.6,
+          "bind": {
+            "visible": "(has:UI.Settings.Value[accessibility.screen_pulse] ? UI.Settings.Value[accessibility.screen_pulse].Value.Bool : true)"
+          }
+        },
+        {
+          "id": "combat-block",
+          "widget": "fade",
+          "style": "hud.combat.block",
+          "mode": "Flash",
+          "shape": "Vignette",
+          "peak": 0.6,
+          "auto_play": false,
+          "listen_channel": "UI.Combat.Feedback",
+          "listen_kind": "block",
+          "vignette_depth": 0.4,
+          "bind": {
+            "visible": "(has:UI.Settings.Value[accessibility.screen_pulse] ? UI.Settings.Value[accessibility.screen_pulse].Value.Bool : true)"
+          }
+        },
+        {
+          "id": "combat-guardbreak",
+          "widget": "fade",
+          "style": "hud.combat.guardbreak",
+          "mode": "Flash",
+          "shape": "Vignette",
+          "peak": 0.9,
+          "auto_play": false,
+          "listen_channel": "UI.Combat.Feedback",
+          "listen_kind": "guardbreak",
+          "vignette_depth": 0.5,
+          "bind": {
+            "visible": "(has:UI.Settings.Value[accessibility.screen_pulse] ? UI.Settings.Value[accessibility.screen_pulse].Value.Bool : true)"
+          }
+        },
+        {
+          "id": "combat-perfectdodge",
+          "widget": "fade",
+          "style": "hud.combat.perfectdodge",
+          "mode": "Flash",
+          "shape": "Vignette",
+          "peak": 0.8,
+          "auto_play": false,
+          "listen_channel": "UI.Combat.Feedback",
+          "listen_kind": "perfectdodge",
+          "vignette_depth": 0.55,
+          "bind": {
+            "visible": "(has:UI.Settings.Value[accessibility.screen_pulse] ? UI.Settings.Value[accessibility.screen_pulse].Value.Bool : true)"
+          }
+        },
+        {
+          "id": "combat-posturebreak",
+          "widget": "fade",
+          "style": "hud.combat.posturebreak",
+          "mode": "Flash",
+          "shape": "Flat",
+          "peak": 0.35,
+          "auto_play": false,
+          "listen_channel": "UI.Combat.Feedback",
+          "listen_kind": "posturebreak",
+          "bind": {
+            "visible": "(has:UI.Settings.Value[accessibility.screen_pulse] ? UI.Settings.Value[accessibility.screen_pulse].Value.Bool : true)"
+          }
+        },
+        {
+          "id": "combat-unblockable",
+          "widget": "fade",
+          "style": "hud.combat.unblockable",
+          "mode": "Flash",
+          "shape": "Vignette",
+          "peak": 1.0,
+          "auto_play": false,
+          "listen_channel": "UI.Combat.Feedback",
+          "listen_kind": "unblockable",
+          "vignette_depth": 0.3
+        },
+        {
+          "id": "combat-threat",
+          "widget": "fade",
+          "style": "hud.combat.threat",
+          "mode": "Flash",
+          "shape": "Vignette",
+          "peak": 0.85,
+          "auto_play": false,
+          "listen_channel": "UI.Combat.Feedback",
+          "listen_kind": "threat",
+          "vignette_depth": 0.25
+        }
+      ]
+    }
+  }
+}

@@ -36,6 +36,49 @@
         "yaw": -90.0,
         "roll": 0
       }
-    }
+    },
+    "compartments": [
+      {
+        "id": "coins",
+        "layout": "Slot",
+        "accepts": [
+          "general"
+        ],
+        "include_items": [
+          "ID_Coins_CM"
+        ],
+        "surface": {
+          "offset": {
+            "x": 28.0,
+            "y": 47.1,
+            "z": 105.0
+          },
+          "yaw": 90.0,
+          "width": 16.0,
+          "depth": 12.0
+        }
+      },
+      {
+        "id": "tray",
+        "layout": "Grid",
+        "width": 3,
+        "height": 1,
+        "accepts": [
+          "fabric"
+        ],
+        "take_only": true,
+        "visible_when_empty": false,
+        "surface": {
+          "offset": {
+            "x": 0.0,
+            "y": 52.1,
+            "z": 32.0
+          },
+          "yaw": 90.0,
+          "width": 40.0,
+          "depth": 16.0
+        }
+      }
+    ]
   }
 }

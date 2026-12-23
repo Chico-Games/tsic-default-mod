@@ -20,13 +20,29 @@
         "actions": [
           {
             "do": "run_skill",
-            "skill": "SKL_Engage",
+            "skill": "SKL_Fight",
             "params": {
-              "Target": "$Perception.Target",
-              "Attack": "$Attack.Tag"
+              "Target": "$Perception.Target"
             }
           }
         ]
+      },
+      {
+        "name": "Combat",
+        "when": [
+          {
+            "if": "has_target"
+          },
+          {
+            "if": "target_visible"
+          },
+          {
+            "if": "target_within",
+            "distance": 2000
+          }
+        ],
+        "hold_seconds": 1.5,
+        "nav_policy": "breach"
       },
       {
         "name": "Chase",

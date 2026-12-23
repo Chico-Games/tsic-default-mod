@@ -11,15 +11,15 @@
         "attach_socket": "weapon_r",
         "attach_transform": {
           "rotation": {
-            "x": 0.04361939,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 0.99904823
+            "x": -0.058072,
+            "y": -0.296058,
+            "z": 0.642451,
+            "w": 0.704439
           },
           "translation": {
-            "x": -51.428585,
-            "y": 12.80249,
-            "z": 56.828617
+            "x": -45.74,
+            "y": -48.724,
+            "z": 27.498
           },
           "scale3_d": {
             "x": 1.0,
@@ -90,6 +90,17 @@
     "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_PotMace_SI",
+    "melee_weapon": true,
+    "melee": {
+      "class": "Medium",
+      "guard": "BlockAndParry",
+      "stamina_light": 9,
+      "stamina_heavy": 18,
+      "posture_per_hit": 20,
+      "parry_posture": 100,
+      "guard_reduction": 0.9,
+      "finisher": "Blunt"
+    },
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
     "item_category_tag": "Entity.Inventory.Item.Category.Weapon",
     "storage_class": "general",
@@ -155,6 +166,129 @@
           }
         }
       }
-    ]
+    ],
+    "moveset": {
+      "enabled": true,
+      "style": "MS_Club",
+      "montage": "/Game/Items/Equipment/Weapons/PotMace/Animations/Montages/AM_PotMace_Souls.AM_PotMace_Souls",
+      "attacks": [
+        {
+          "section": "Light1",
+          "style": "Light",
+          "contact": 0.376,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.65
+            },
+            {
+              "time": 0.32,
+              "scale": 0.35
+            },
+            {
+              "time": 0.46,
+              "scale": 0.28
+            },
+            {
+              "time": 0.814,
+              "scale": 0.7
+            },
+            {
+              "time": 1.05,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Light2",
+          "style": "LightAlt",
+          "contact": 0.376,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.65
+            },
+            {
+              "time": 0.32,
+              "scale": 0.35
+            },
+            {
+              "time": 0.46,
+              "scale": 0.28
+            },
+            {
+              "time": 0.814,
+              "scale": 0.7
+            },
+            {
+              "time": 1.05,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Heavy1",
+          "style": "Heavy",
+          "contact": 0.844,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.5
+            },
+            {
+              "time": 0.468,
+              "scale": 0.25
+            },
+            {
+              "time": 0.78,
+              "scale": 0.15
+            },
+            {
+              "time": 0.94,
+              "scale": 0.15
+            },
+            {
+              "time": 1.19,
+              "scale": 0.3
+            },
+            {
+              "time": 1.75,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Heavy2",
+          "style": "Heavy",
+          "contact": 0.844,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.5
+            },
+            {
+              "time": 0.468,
+              "scale": 0.25
+            },
+            {
+              "time": 0.78,
+              "scale": 0.15
+            },
+            {
+              "time": 0.94,
+              "scale": 0.15
+            },
+            {
+              "time": 1.19,
+              "scale": 0.3
+            },
+            {
+              "time": 1.75,
+              "scale": 1.0
+            }
+          ]
+        }
+      ]
+    }
   }
 }

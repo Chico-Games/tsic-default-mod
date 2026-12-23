@@ -17,11 +17,10 @@
       "noise_lifetime": 8
     },
     "targeting": {
-      "target_priority": [
-        "strongest_attacker",
-        "closest_spotted"
-      ],
-      "switch_damage": 25,
+      "aggro": {
+        "mode": "Balanced",
+        "switch_damage": 25
+      },
       "alert_allies_radius": 2200,
       "patrol_return_distance": 6000
     }

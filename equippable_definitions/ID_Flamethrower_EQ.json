@@ -193,6 +193,215 @@
           ]
         }
       }
-    ]
+    ],
+    "moveset": {
+      "enabled": true,
+      "two_handed": true,
+      "carry": {
+        "left_hand": {
+          "x": -4,
+          "y": 44,
+          "z": -32
+        },
+        "right_hand": {
+          "x": 10,
+          "y": 24,
+          "z": -38
+        },
+        "tip": {
+          "x": 0,
+          "y": 1,
+          "z": 0.06
+        },
+        "edge": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "sprint_left_hand": {
+          "x": -14,
+          "y": 28,
+          "z": -46
+        },
+        "sprint_right_hand": {
+          "x": 14,
+          "y": 14,
+          "z": -50
+        },
+        "sprint_tip": {
+          "x": 0.35,
+          "y": 0.75,
+          "z": -0.35
+        },
+        "bob_vertical": 1.4,
+        "bob_lateral": 1.0,
+        "sway": 1.2,
+        "aim_pitch": 1.0
+      },
+      "attacks": [
+        {
+          "section": "Fire",
+          "active_tag": "GameplayCue.Weapon.Flamethrower.Attack",
+          "keys": [
+            {
+              "time": 0.0,
+              "left_hand": {
+                "x": -4,
+                "y": 47,
+                "z": -30
+              },
+              "right_hand": {
+                "x": 10,
+                "y": 27,
+                "z": -36
+              },
+              "tip": {
+                "x": 0.0,
+                "y": 1,
+                "z": 0.06
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 2,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 0.05,
+              "left_hand": {
+                "x": -3.5,
+                "y": 47.4,
+                "z": -29.4
+              },
+              "right_hand": {
+                "x": 10.5,
+                "y": 27.4,
+                "z": -35.4
+              },
+              "tip": {
+                "x": 0.002,
+                "y": 1,
+                "z": 0.0636
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 2,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 0.1,
+              "left_hand": {
+                "x": -4.4,
+                "y": 46.7,
+                "z": -29.799999999999997
+              },
+              "right_hand": {
+                "x": 9.6,
+                "y": 26.7,
+                "z": -35.8
+              },
+              "tip": {
+                "x": -0.0016,
+                "y": 1,
+                "z": 0.0612
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 2,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 0.15,
+              "left_hand": {
+                "x": -3.7,
+                "y": 47.2,
+                "z": -30.5
+              },
+              "right_hand": {
+                "x": 10.3,
+                "y": 27.2,
+                "z": -36.5
+              },
+              "tip": {
+                "x": 0.0012,
+                "y": 1,
+                "z": 0.056999999999999995
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 2,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 0.2,
+              "left_hand": {
+                "x": -4,
+                "y": 47,
+                "z": -30
+              },
+              "right_hand": {
+                "x": 10,
+                "y": 27,
+                "z": -36
+              },
+              "tip": {
+                "x": 0.0,
+                "y": 1,
+                "z": 0.06
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 2,
+                "yaw": 0,
+                "roll": 0
+              }
+            }
+          ],
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.55
+            }
+          ]
+        }
+      ],
+      "weapon_forward": {
+        "x": 1,
+        "y": 0,
+        "z": 0
+      },
+      "weapon_up": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      }
+    }
   }
 }

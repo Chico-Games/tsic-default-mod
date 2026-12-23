@@ -17,6 +17,32 @@
         "ramp_seconds": 135
       }
     ],
+    "combat_director": {
+      "pools": [
+        {
+          "name": "melee",
+          "budget": 2,
+          "story_budget": 1,
+          "hard_budget": 3
+        },
+        {
+          "name": "ranged",
+          "budget": 1,
+          "story_budget": 1,
+          "hard_budget": 2
+        }
+      ],
+      "reissue_delay": 0.6,
+      "attacker_limit": 2,
+      "flanker_limit": 2,
+      "role_interval": 1.0,
+      "min_role_seconds": 4.0,
+      "role_hysteresis": 0.3,
+      "spent_after_attacks": 3,
+      "spent_penalty": 0.5,
+      "wait_bonus_per_second": 0.05,
+      "wait_bonus_cap": 1.0
+    },
     "day_light_config": {
       "intensity": 1,
       "color": {
@@ -63,14 +89,6 @@
     },
     "transition_flash_duration": 0.15,
     "light_wave": {
-      "sweep_direction": {
-        "x": -1,
-        "y": 0,
-        "z": 0
-      },
-      "band_depth": 1400,
-      "band_interval": 0.28,
-      "max_bands": 14,
       "band_sound": "World.LightWave",
       "band_sound_volume": 1,
       "band_sound_pitch_variance": 0.06,

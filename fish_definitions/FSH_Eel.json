@@ -1,0 +1,63 @@
+{
+  "id": "FSH_Eel",
+  "class": "FishDefinition",
+  "schema_version": 2,
+  "properties": {
+    "mesh": "/Game/Characters/Critters/Koi/Meshes/SM_PondEel.SM_PondEel",
+    "item": "ID_WholeEel_CN",
+    "weight": 0.0,
+    "most_in_a_pond": 1,
+    "length": 42.0,
+    "mesh_middle": 0.0,
+    "size_min": 1.45,
+    "size_max": 1.7,
+    "bite_weight": 0.7,
+    "bite_after_min": 5,
+    "bite_after_max": 12,
+    "hook_window": 1.0,
+    "colourings": [
+      {
+        "skin": {
+          "r": 0.36,
+          "g": 0.31,
+          "b": 0.14,
+          "a": 1.0
+        },
+        "first": {
+          "r": 0.36,
+          "g": 0.31,
+          "b": 0.14,
+          "a": 1.0
+        },
+        "second": {
+          "r": 0.36,
+          "g": 0.31,
+          "b": 0.14,
+          "a": 1.0
+        }
+      },
+      {
+        "skin": {
+          "r": 0.27,
+          "g": 0.26,
+          "b": 0.12,
+          "a": 1.0
+        },
+        "first": {
+          "r": 0.27,
+          "g": 0.26,
+          "b": 0.12,
+          "a": 1.0
+        },
+        "second": {
+          "r": 0.27,
+          "g": 0.26,
+          "b": 0.12,
+          "a": 1.0
+        }
+      }
+    ],
+    "cruise_min": 6.0,
+    "cruise_max": 10.0
+  }
+}

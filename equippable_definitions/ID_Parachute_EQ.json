@@ -5,7 +5,12 @@
   "schema_version": 2,
   "properties": {
     "thumbnail": "mod:icons/id_parachute_eq",
-    "equipment_actors_and_meshes": [],
+    "equipment_actors_and_meshes": [
+      {
+        "actor": "/Script/TSIC.ParachuteRig",
+        "attach_socket": "None"
+      }
+    ],
     "ability_sets_to_grant": [
       "/Game/Items/Equipment/Backpacks/Parachute/Abilities/AS_FeatherFall.AS_FeatherFall"
     ],
@@ -13,7 +18,7 @@
     "has_ammo": false,
     "max_ammo": 0,
     "display_name": "Parachute",
-    "description": "Hold jump while falling to drift down slowly and land safely.\nA folded emergency canopy in a nylon pack. The ripcord is a shoelace.",
+    "description": "Press jump while falling to throw the canopy open, then drift down slowly. A and D pull the plug toggles to turn, W dives, S flares.\nSofa covers, rug offcuts and chair seats, sewn and duct-taped into a canopy. The lines are extension leads.",
     "stackable": false,
     "weight": 0.5,
     "static_item_definition": "FD_Parachute_SI",

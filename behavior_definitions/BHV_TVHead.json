@@ -20,10 +20,9 @@
         "actions": [
           {
             "do": "run_skill",
-            "skill": "SKL_Engage",
+            "skill": "SKL_Fight",
             "params": {
-              "Target": "$Perception.Target",
-              "Attack": "$Attack.Tag"
+              "Target": "$Perception.Target"
             }
           }
         ]

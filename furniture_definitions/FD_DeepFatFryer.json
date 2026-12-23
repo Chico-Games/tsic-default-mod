@@ -1,0 +1,47 @@
+{
+  "id": "FD_DeepFatFryer",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "display_name": "Deep Fat Fryer",
+    "fishable": {
+      "shape": "Box",
+      "centre": {
+        "x": 0.0,
+        "y": 4.75
+      },
+      "extent": {
+        "x": 26.0,
+        "y": 21.0
+      },
+      "height": 88.8,
+      "lowest_swim": 80.0,
+      "highest_swim": 88.0,
+      "fish_min": 0,
+      "fish_max": 0,
+      "catch_table": "LD_FryerCatch",
+      "junk_table": "LD_FryerJunk",
+      "junk_chance": 0.3,
+      "junk_chance_fished_out": 0.3,
+      "cast_inset": 3.0
+    },
+    "static_mesh": "/Game/Furniture/Cooking/DeepFatFryer/Meshes/SM_DeepFatFryer.SM_DeepFatFryer",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 2000,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureCategory.Kitchen",
+      "Entity.RandomGeneration.FurnitureType.Counter",
+      "Tile.Biome.Restaurant"
+    ]
+  }
+}

@@ -11,25 +11,25 @@
         "attach_socket": "weapon_r",
         "attach_transform": {
           "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
+            "x": -0.373181,
+            "y": 0.160774,
+            "z": -0.911316,
+            "w": 0.066269
           },
           "translation": {
-            "x": -0.0,
-            "y": -0.0,
-            "z": -0.0
+            "x": -26.827,
+            "y": -2.31,
+            "z": 15.256
           },
           "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
+            "x": 3.5,
+            "y": 3.5,
+            "z": 3.5
           }
         }
       }
     ],
-    "equipped_layer_class": "/Game/Items/Equipment/Weapons/Hammer/Blueprints/ABP_Hammer.ABP_Hammer_C",
+    "equipped_layer_class": "/Game/Items/Equipment/Weapons/SledgeHammer/Blueprints/ABP_SledgeHammer.ABP_SledgeHammer_C",
     "ability_sets_to_grant": [
       "/Game/Items/Equipment/Weapons/SpoonSpear/Abilities/AS_SpoonSpear.AS_SpoonSpear"
     ],
@@ -90,6 +90,17 @@
     "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_SpoonSpear_SI",
+    "melee_weapon": true,
+    "melee": {
+      "class": "Light",
+      "guard": "BlockAndParry",
+      "stamina_light": 7,
+      "stamina_heavy": 14,
+      "posture_per_hit": 15,
+      "parry_posture": 100,
+      "guard_reduction": 0.9,
+      "finisher": "Blade"
+    },
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
     "item_category_tag": "Entity.Inventory.Item.Category.Weapon",
     "storage_class": "general",
@@ -173,6 +184,129 @@
           ]
         }
       }
-    ]
+    ],
+    "moveset": {
+      "enabled": true,
+      "style": "MS_Spear",
+      "montage": "/Game/Items/Equipment/Weapons/SpoonSpear/Animations/Montages/AM_SpoonSpear_Souls.AM_SpoonSpear_Souls",
+      "attacks": [
+        {
+          "section": "Light1",
+          "style": "Light",
+          "contact": 0.336,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.7
+            },
+            {
+              "time": 0.28,
+              "scale": 0.4
+            },
+            {
+              "time": 0.42,
+              "scale": 0.32
+            },
+            {
+              "time": 0.738,
+              "scale": 0.7
+            },
+            {
+              "time": 0.95,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Light2",
+          "style": "Light",
+          "contact": 0.336,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.7
+            },
+            {
+              "time": 0.28,
+              "scale": 0.4
+            },
+            {
+              "time": 0.42,
+              "scale": 0.32
+            },
+            {
+              "time": 0.738,
+              "scale": 0.7
+            },
+            {
+              "time": 0.95,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Heavy1",
+          "style": "Heavy",
+          "contact": 0.772,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.5
+            },
+            {
+              "time": 0.42,
+              "scale": 0.25
+            },
+            {
+              "time": 0.7,
+              "scale": 0.2
+            },
+            {
+              "time": 0.88,
+              "scale": 0.2
+            },
+            {
+              "time": 1.13,
+              "scale": 0.35
+            },
+            {
+              "time": 1.7,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Heavy2",
+          "style": "Heavy",
+          "contact": 0.772,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.5
+            },
+            {
+              "time": 0.42,
+              "scale": 0.25
+            },
+            {
+              "time": 0.7,
+              "scale": 1.15
+            },
+            {
+              "time": 0.88,
+              "scale": 0.2
+            },
+            {
+              "time": 1.13,
+              "scale": 0.35
+            },
+            {
+              "time": 1.7,
+              "scale": 1.0
+            }
+          ]
+        }
+      ]
+    }
   }
 }

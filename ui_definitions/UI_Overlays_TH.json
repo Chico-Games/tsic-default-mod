@@ -29,25 +29,15 @@
       "overlay.weight.track": "rgba(20, 17, 12, 0.12)",
       "overlay.dial.track": "rgba(241, 229, 207, 0.18)",
       "overlay.sew.track": "rgba(20, 17, 12, 0.65)",
-      "cheat.root.bg": "rgba(30, 26, 20, 0.50)",
-      "cheat.title": "#c2410c",
-      "cheat.ready": "#86efac",
-      "cheat.pending": "#fca5a5",
-      "cheat.header.text": "rgba(255, 253, 247, 0.75)",
-      "cheat.keys.bg": "rgba(20, 17, 12, 0.55)",
-      "cheat.keys.text": "rgba(255, 253, 247, 0.6)",
-      "cheat.tab.bg": "rgba(255, 253, 247, 0.62)",
-      "cheat.tab.active": "#f5c518",
-      "cheat.section.bg": "rgba(252, 249, 241, 0.72)",
-      "cheat.section.ink": "rgba(59, 47, 28, 0.7)",
-      "cheat.meta.ink": "rgba(59, 47, 28, 0.6)",
-      "cheat.exec.bg": "#7c2d12",
-      "cheat.exec.border": "#c2410c",
-      "cheat.exec.text": "#fdf6e3",
-      "cheat.log.bg": "rgba(28, 25, 20, 0.82)",
-      "cheat.log.cmd": "#fb923c",
-      "cheat.log.out": "#cfd8c5",
-      "cheat.log.text": "#e7e2d4"
+      "cheat.bg": "rgba(16, 15, 20, 0.93)",
+      "cheat.row": "rgba(255, 253, 243, 0.06)",
+      "cheat.field": "rgba(255, 253, 243, 0.10)",
+      "cheat.field.hover": "rgba(255, 253, 243, 0.22)",
+      "cheat.line": "rgba(255, 253, 243, 0.22)",
+      "cheat.text": "#fffdf3",
+      "cheat.dim": "#b9b4a6",
+      "cheat.go": "#2f7d3b",
+      "cheat.go.hover": "#3fa34d"
     },
     "styles": {
       "overlay.clear": {
@@ -409,174 +399,62 @@
         "colour": "$colours.overlay.dark.text.dim"
       },
       "cheat.root": {
-        "background": "$colours.cheat.root.bg",
+        "background": "$colours.cheat.bg",
         "padding": [
-          12,
           16,
+          18,
           14,
-          16
+          18
         ],
         "border": {
           "colour": "$colours.ink.night",
-          "width": 3
-        },
-        "shadow": {
-          "offset": [
-            -8,
-            0
-          ],
-          "colour": "$colours.overlay.card.shadow"
+          "width": 2
         }
       },
       "cheat.title": {
         "font": "$fonts.display",
-        "size": 26,
+        "size": 28,
         "tracking": 0.04,
         "case": "upper",
-        "colour": "$colours.cheat.title"
+        "colour": "$colours.accent.warm"
       },
-      "cheat.status": {
-        "font": "$fonts.body.bold",
-        "size": 12,
-        "tracking": 0.17,
-        "case": "upper",
-        "colour": "$colours.cheat.ready",
-        "padding": [
-          4,
-          8
-        ],
-        "border": {
-          "colour": "$colours.cheat.ready",
-          "width": 1
-        }
+      "cheat.text": {
+        "font": "$fonts.body",
+        "size": 14,
+        "colour": "$colours.cheat.text"
       },
-      "cheat.status.pending": {
-        "extends": "cheat.status",
-        "colour": "$colours.cheat.pending",
-        "border": {
-          "colour": "$colours.cheat.pending",
-          "width": 1
-        }
-      },
-      "cheat.keyhint": { "extends": "cheat.label", "size": 10, "colour": "$colours.cheat.ready" },
       "cheat.label": {
         "font": "$fonts.body",
-        "size": 11,
-        "tracking": 0.09,
-        "case": "upper",
-        "colour": "$colours.cheat.header.text"
-      },
-      "cheat.keys": {
-        "background": "$colours.cheat.keys.bg",
-        "padding": [
-          4,
-          8
-        ],
-        "border": {
-          "colour": "$colours.ink.night",
-          "width": 1
-        }
-      },
-      "cheat.keys.text": {
-        "font": "$fonts.body",
-        "size": 11,
-        "colour": "$colours.cheat.keys.text"
-      },
-      "cheat.tabs": {
-        "extends": "tabbar",
-        "size": 12,
-        "padding": [
-          6,
-          8
-        ],
-        "pressed": {
-          "background": "$colours.cheat.tab.active",
-          "colour": "$colours.ink.night"
-        }
-      },
-      "cheat.section": {
-        "background": "$colours.cheat.section.bg",
-        "padding": [
-          9,
-          11
-        ],
-        "border": {
-          "colour": "$colours.ink.night",
-          "width": 1
-        }
-      },
-      "cheat.section.title": {
-        "font": "$fonts.body.bold",
-        "size": 12,
-        "tracking": 0.25,
-        "case": "upper",
-        "colour": "$colours.cheat.section.ink"
-      },
-      "cheat.button": {
-        "extends": "button.primary",
         "size": 13,
-        "padding": [
-          4,
-          10
-        ],
-        "min.height": 0,
-        "shadow": {
-          "offset": [
-            3,
-            3
-          ],
-          "colour": "$colours.ink.night"
-        }
+        "colour": "$colours.cheat.dim"
       },
-      "cheat.button.danger": {
-        "extends": "button.danger",
-        "size": 13,
-        "padding": [
-          4,
-          10
-        ],
-        "min.height": 0,
-        "shadow": {
-          "offset": [
-            3,
-            3
-          ],
-          "colour": "$colours.ink.night"
-        }
-      },
-      "cheat.exec": {
-        "variant": "plate",
+      "cheat.hint": {
         "font": "$fonts.body",
         "size": 12,
-        "colour": "$colours.cheat.exec.text",
-        "background": "$colours.cheat.exec.bg",
+        "colour": "$colours.cheat.dim"
+      },
+      "cheat.search": {
+        "extends": "input",
+        "font": "$fonts.body",
+        "size": 17,
+        "tracking": 0,
         "padding": [
-          3,
-          10
+          8,
+          12
         ],
-        "min.height": 0,
         "border": {
-          "colour": "$colours.cheat.exec.border",
-          "width": 1
-        },
-        "hover": {
-          "background": "$colours.cheat.exec.border"
-        },
-        "focus": {
-          "background": "$colours.cheat.exec.border"
-        },
-        "pressed": {
-          "background": "$colours.cheat.exec.border"
+          "colour": "$colours.accent.warm",
+          "width": 2
         }
       },
       "cheat.input": {
         "extends": "input",
         "font": "$fonts.body",
-        "size": 12,
+        "size": 14,
         "tracking": 0,
         "padding": [
-          2,
-          6
+          4,
+          8
         ],
         "border": {
           "colour": "$colours.ink.night",
@@ -586,70 +464,11 @@
       "cheat.dropdown": {
         "extends": "dropdown",
         "font": "$fonts.body",
-        "size": 12,
+        "size": 14,
         "tracking": 0,
         "case": "none",
         "padding": [
-          2,
-          4
-        ],
-        "border": {
-          "colour": "$colours.ink.night",
-          "width": 1
-        }
-      },
-      "cheat.row.label": {
-        "font": "$fonts.body",
-        "size": 11,
-        "colour": "$colours.cheat.section.ink"
-      },
-      "cheat.readout": {
-        "font": "$fonts.body",
-        "size": 11,
-        "colour": "$colours.cheat.section.ink"
-      },
-      "cheat.meta": {
-        "font": "$fonts.body",
-        "size": 11,
-        "colour": "$colours.cheat.meta.ink"
-      },
-      "cheat.toggle.label": {
-        "font": "$fonts.body",
-        "size": 12,
-        "colour": "$colours.ink.night"
-      },
-      "cheat.toggle.label.light": {
-        "font": "$fonts.body",
-        "size": 12,
-        "colour": "$colours.overlay.dark.text"
-      },
-      "cheat.pill": {
-        "font": "$fonts.body.bold",
-        "size": 9,
-        "tracking": 0.1,
-        "colour": "$colours.cheat.section.ink",
-        "padding": [
-          0,
-          4
-        ],
-        "border": {
-          "colour": "$colours.cheat.section.ink",
-          "width": 1
-        }
-      },
-      "cheat.pill.on": {
-        "extends": "cheat.pill",
-        "colour": "$colours.ink.night",
-        "background": "$colours.accent.warm",
-        "border": {
-          "colour": "$colours.ink.night",
-          "width": 1
-        }
-      },
-      "cheat.log": {
-        "background": "$colours.cheat.log.bg",
-        "padding": [
-          6,
+          4,
           8
         ],
         "border": {
@@ -657,20 +476,397 @@
           "width": 1
         }
       },
-      "cheat.log.cmd": {
-        "font": "$fonts.terminal",
-        "size": 13,
-        "colour": "$colours.cheat.log.cmd"
+      "cheat.list": {
+        "scrollbar": "$colours.cheat.dim"
       },
-      "cheat.log.out": {
-        "font": "$fonts.terminal",
-        "size": 13,
-        "colour": "$colours.cheat.log.out"
+      "cheat.list.row": {
+        "background": "$colours.bg.clear",
+        "padding": [
+          0,
+          0
+        ]
       },
-      "cheat.log.empty": {
-        "font": "$fonts.terminal",
+      "cheat.nav": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 15,
+        "colour": "$colours.cheat.text",
+        "background": "$colours.bg.clear",
+        "padding": [
+          7,
+          10
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "focus": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "pressed": {
+          "background": "$colours.cheat.field.hover"
+        }
+      },
+      "cheat.nav.on": {
+        "variant": "plate",
+        "font": "$fonts.body.bold",
+        "size": 15,
+        "colour": "$colours.ink.night",
+        "background": "$colours.accent.warm",
+        "padding": [
+          7,
+          10
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.accent.warm"
+        },
+        "focus": {
+          "background": "$colours.accent.warm"
+        },
+        "pressed": {
+          "background": "$colours.accent.warm"
+        }
+      },
+      "cheat.chip": {
+        "variant": "plate",
+        "font": "$fonts.body",
         "size": 13,
-        "colour": "$colours.cheat.log.text"
+        "colour": "$colours.cheat.text",
+        "background": "$colours.cheat.field",
+        "padding": [
+          4,
+          10
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "focus": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "pressed": {
+          "background": "$colours.cheat.field.hover"
+        }
+      },
+      "cheat.chip.on": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 13,
+        "colour": "$colours.ink.night",
+        "background": "$colours.accent.warm",
+        "padding": [
+          4,
+          10
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.accent.warm"
+        },
+        "focus": {
+          "background": "$colours.accent.warm"
+        },
+        "pressed": {
+          "background": "$colours.accent.warm"
+        }
+      },
+      "cheat.tag": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 12,
+        "colour": "$colours.cheat.dim",
+        "background": "$colours.bg.clear",
+        "padding": [
+          2,
+          8
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 1
+        },
+        "hover": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "focus": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "pressed": {
+          "background": "$colours.cheat.field.hover"
+        }
+      },
+      "cheat.tag.on": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 12,
+        "colour": "$colours.ink.night",
+        "background": "$colours.cheat.text",
+        "padding": [
+          2,
+          8
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.text",
+          "width": 1
+        },
+        "hover": {
+          "background": "$colours.cheat.text"
+        },
+        "focus": {
+          "background": "$colours.cheat.text"
+        },
+        "pressed": {
+          "background": "$colours.cheat.text"
+        }
+      },
+      "cheat.quick": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 14,
+        "colour": "$colours.cheat.text",
+        "background": "$colours.cheat.field",
+        "padding": [
+          6,
+          11
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "focus": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "pressed": {
+          "background": "$colours.cheat.field.hover"
+        }
+      },
+      "cheat.quick.on": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 14,
+        "colour": "$colours.ink.night",
+        "background": "$colours.accent.warm",
+        "padding": [
+          6,
+          11
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.accent.warm"
+        },
+        "focus": {
+          "background": "$colours.accent.warm"
+        },
+        "pressed": {
+          "background": "$colours.accent.warm"
+        }
+      },
+      "cheat.quick.danger": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 14,
+        "colour": "$colours.cheat.text",
+        "background": "$colours.accent.deep",
+        "padding": [
+          6,
+          11
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.accent"
+        },
+        "focus": {
+          "background": "$colours.accent"
+        },
+        "pressed": {
+          "background": "$colours.accent"
+        }
+      },
+      "cheat.act": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 14,
+        "colour": "$colours.cheat.text",
+        "background": "$colours.cheat.go",
+        "padding": [
+          5,
+          12
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.cheat.go.hover"
+        },
+        "focus": {
+          "background": "$colours.cheat.go.hover"
+        },
+        "pressed": {
+          "background": "$colours.cheat.go.hover"
+        }
+      },
+      "cheat.act.alt": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 14,
+        "colour": "$colours.cheat.text",
+        "background": "$colours.cheat.field",
+        "padding": [
+          5,
+          12
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "focus": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "pressed": {
+          "background": "$colours.cheat.field.hover"
+        }
+      },
+      "cheat.pin": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 12,
+        "colour": "$colours.cheat.dim",
+        "background": "$colours.bg.clear",
+        "padding": [
+          5,
+          6
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "focus": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "pressed": {
+          "background": "$colours.cheat.field.hover"
+        }
+      },
+      "cheat.pin.on": {
+        "variant": "plate",
+        "font": "$fonts.body",
+        "size": 12,
+        "colour": "$colours.accent.warm",
+        "background": "$colours.bg.clear",
+        "padding": [
+          5,
+          6
+        ],
+        "min.height": 0,
+        "border": {
+          "colour": "$colours.cheat.line",
+          "width": 0
+        },
+        "hover": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "focus": {
+          "background": "$colours.cheat.field.hover"
+        },
+        "pressed": {
+          "background": "$colours.cheat.field.hover"
+        }
+      },
+      "cheat.row": {
+        "background": "$colours.cheat.row",
+        "padding": [
+          5,
+          8
+        ]
+      },
+      "cheat.row.name": {
+        "font": "$fonts.body.bold",
+        "size": 15,
+        "colour": "$colours.cheat.text"
+      },
+      "cheat.row.detail": {
+        "font": "$fonts.body",
+        "size": 11,
+        "colour": "$colours.cheat.dim"
+      },
+      "cheat.state": {
+        "font": "$fonts.body.bold",
+        "size": 12,
+        "colour": "$colours.cheat.dim",
+        "padding": [
+          2,
+          6
+        ]
+      },
+      "cheat.state.on": {
+        "font": "$fonts.body.bold",
+        "size": 12,
+        "colour": "$colours.accent.warm",
+        "padding": [
+          2,
+          6
+        ]
+      },
+      "cheat.statusbar": {
+        "background": "$colours.cheat.field",
+        "padding": [
+          6,
+          10
+        ]
+      },
+      "cheat.status": {
+        "font": "$fonts.body.bold",
+        "size": 13,
+        "colour": "$colours.cheat.text"
+      },
+      "cheat.status.event": {
+        "font": "$fonts.body.bold",
+        "size": 13,
+        "colour": "$colours.accent.warm"
+      },
+      "cheat.last": {
+        "font": "$fonts.body",
+        "size": 13,
+        "colour": "$colours.cheat.dim"
       }
     }
   }

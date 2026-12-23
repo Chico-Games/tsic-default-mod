@@ -8,18 +8,18 @@
     "equipment_actors_and_meshes": [
       {
         "skeletal_mesh": "/Game/Items/Equipment/Weapons/PizzaCutterLamp/Meshes/SKM_PizzaCutterLamp.SKM_PizzaCutterLamp",
-        "attach_socket": "weapon_l",
+        "attach_socket": "weapon_r",
         "attach_transform": {
           "rotation": {
-            "x": -0.09537988,
-            "y": 0.67682028,
-            "z": 0.08910588,
-            "w": 0.72448403
+            "x": 0.066269,
+            "y": -0.911316,
+            "z": -0.160774,
+            "w": 0.373181
           },
           "translation": {
-            "x": 5.200138,
-            "y": -1.095032,
-            "z": -22.017231
+            "x": -12.702,
+            "y": 4.244,
+            "z": 21.546
           },
           "scale3_d": {
             "x": 1.0,
@@ -90,6 +90,17 @@
     "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_PizzaCutterLamp_SI",
+    "melee_weapon": true,
+    "melee": {
+      "class": "Light",
+      "guard": "BlockAndParry",
+      "stamina_light": 7,
+      "stamina_heavy": 14,
+      "posture_per_hit": 15,
+      "parry_posture": 100,
+      "guard_reduction": 0.9,
+      "finisher": "Blade"
+    },
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
     "item_category_tag": "Entity.Inventory.Item.Category.Weapon",
     "storage_class": "general",
@@ -177,6 +188,129 @@
           ]
         }
       }
-    ]
+    ],
+    "moveset": {
+      "enabled": true,
+      "style": "MS_Spear",
+      "montage": "/Game/Items/Equipment/Weapons/PizzaCutterLamp/Animations/Montages/AM_PizzaCutterLamp_Souls.AM_PizzaCutterLamp_Souls",
+      "attacks": [
+        {
+          "section": "Light1",
+          "style": "Light",
+          "contact": 0.336,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.7
+            },
+            {
+              "time": 0.28,
+              "scale": 0.4
+            },
+            {
+              "time": 0.42,
+              "scale": 0.32
+            },
+            {
+              "time": 0.738,
+              "scale": 0.7
+            },
+            {
+              "time": 0.95,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Light2",
+          "style": "Light",
+          "contact": 0.336,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.7
+            },
+            {
+              "time": 0.28,
+              "scale": 0.4
+            },
+            {
+              "time": 0.42,
+              "scale": 0.32
+            },
+            {
+              "time": 0.738,
+              "scale": 0.7
+            },
+            {
+              "time": 0.95,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Heavy1",
+          "style": "Heavy",
+          "contact": 0.772,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.5
+            },
+            {
+              "time": 0.42,
+              "scale": 0.25
+            },
+            {
+              "time": 0.7,
+              "scale": 0.2
+            },
+            {
+              "time": 0.88,
+              "scale": 0.2
+            },
+            {
+              "time": 1.13,
+              "scale": 0.35
+            },
+            {
+              "time": 1.7,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Heavy2",
+          "style": "Heavy",
+          "contact": 0.772,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.5
+            },
+            {
+              "time": 0.42,
+              "scale": 0.25
+            },
+            {
+              "time": 0.7,
+              "scale": 1.15
+            },
+            {
+              "time": 0.88,
+              "scale": 0.2
+            },
+            {
+              "time": 1.13,
+              "scale": 0.35
+            },
+            {
+              "time": 1.7,
+              "scale": 1.0
+            }
+          ]
+        }
+      ]
+    }
   }
 }

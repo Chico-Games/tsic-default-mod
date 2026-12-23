@@ -5,14 +5,16 @@
   "schema_version": 2,
   "properties": {
     "thumbnail": "mod:icons/fd_bosssummoner_bonehead_df",
-    "display_name": "Payphone",
+    "display_name": "Information Station",
+    "is_damageable": false,
+    "is_draggable": false,
     "interaction_hold_time": 0.0,
     "interaction_prompt_text": "Summon",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Suburban_Household/VOL20_Vending/Meshes/LP/SM_Payphone_01a.SM_Payphone_01a",
+    "static_mesh": "/Game/Furniture/InformationStation/Meshes/SM_InformationStation.SM_InformationStation",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -26,21 +28,21 @@
       {
         "id": "altar",
         "layout": "Grid",
-        "width": 4,
-        "height": 2,
+        "width": 8,
+        "height": 4,
         "accepts": [
           "cold",
           "general"
         ],
         "surface": {
           "offset": {
-            "x": 0.0,
-            "y": 17,
-            "z": 71.5
+            "x": 42.0,
+            "y": 51.8,
+            "z": 98.6
           },
-          "yaw": 90.0,
-          "width": 28.0,
-          "depth": 14.0
+          "yaw": 0.0,
+          "width": 42.0,
+          "depth": 21.0
         }
       }
     ],
@@ -62,13 +64,13 @@
     "gameplay_event_tag": "UI.GameScreen.Inventory",
     "container_view": {
       "location": {
-        "x": -60.4,
-        "y": 324.8,
-        "z": 346.1
+        "x": 349.8,
+        "y": 112.2,
+        "z": 373.2
       },
       "rotation": {
         "pitch": -40.0,
-        "yaw": -90.0,
+        "yaw": 180.0,
         "roll": 0
       }
     }

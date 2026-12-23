@@ -1,0 +1,69 @@
+{
+  "id": "UI_HudBoss_HD",
+  "class": "UiScreenDefinition",
+  "properties": {
+    "layer": "hud",
+    "order": 2,
+    "uses": [
+      "UI.Hud.Visibility",
+      "UI.Combat.Boss"
+    ],
+    "tree": {
+      "id": "boss-root",
+      "widget": "panel",
+      "layout": "overlay",
+      "bind": {
+        "visible": "UI.Hud.Visibility[all].bHidden ? false : UI.Combat.Boss.bVisible"
+      },
+      "children": [
+        {
+          "id": "boss-column",
+          "widget": "panel",
+          "layout": "vertical",
+          "gap": 5,
+          "width": 720,
+          "slot": {
+            "anchor": "bottom-center",
+            "offset": [
+              0,
+              -132
+            ]
+          },
+          "children": [
+            {
+              "id": "boss-name",
+              "widget": "text",
+              "style": "hud.combat.boss.name",
+              "slot": {
+                "align": "left"
+              },
+              "bind": {
+                "text": "UI.Combat.Boss.Name",
+                "style": "UI.Combat.Boss.bEnraged ? 'hud.combat.boss.name.enraged' : 'hud.combat.boss.name'"
+              }
+            },
+            {
+              "id": "boss-health",
+              "widget": "progressbar",
+              "style": "hud.combat.boss.health",
+              "width": 720,
+              "bind": {
+                "progress": "UI.Combat.Boss.Health"
+              }
+            },
+            {
+              "id": "boss-posture",
+              "widget": "progressbar",
+              "style": "hud.combat.posture",
+              "width": 720,
+              "bind": {
+                "progress": "UI.Combat.Boss.Posture",
+                "style": "UI.Combat.Boss.bBroken ? 'hud.combat.posture.broken' : 'hud.combat.posture'"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

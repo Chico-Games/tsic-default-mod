@@ -13,20 +13,7 @@
         "b_visual_helper": false,
         "definition_filter": {
           "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.Size.Medium",
-                "Layout.Type.Nook",
-                "Tile.Biome.ShowFloor"
-              ],
-              "b_not": false
-            }
-          ],
+          "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
@@ -48,7 +35,8 @@
             "y": 1.0,
             "z": 1.0
           }
-        }
+        },
+        "layout_definition": "LYD_StaffRoom_Nook_Kitchen"
       },
       {
         "layout_actor_type": {
@@ -67,7 +55,7 @@
               "tags": [
                 "Entity.RandomGeneration.Size.Medium",
                 "Layout.Type.Nook",
-                "Tile.Biome.ShowFloor"
+                "Tile.Biome.StaffRoom"
               ],
               "b_not": false
             }
@@ -112,7 +100,7 @@
               "tags": [
                 "Entity.RandomGeneration.Size.Medium",
                 "Layout.Type.Nook",
-                "Tile.Biome.ShowFloor"
+                "Tile.Biome.StaffRoom"
               ],
               "b_not": false
             }
@@ -157,7 +145,7 @@
               "tags": [
                 "Entity.RandomGeneration.Size.Medium",
                 "Layout.Type.Nook",
-                "Tile.Biome.ShowFloor"
+                "Tile.Biome.StaffRoom"
               ],
               "b_not": false
             }
@@ -202,7 +190,7 @@
               "tags": [
                 "Entity.RandomGeneration.Size.Medium",
                 "Layout.Type.Nook",
-                "Tile.Biome.ShowFloor"
+                "Tile.Biome.StaffRoom"
               ],
               "b_not": false
             }
@@ -247,7 +235,7 @@
               "tags": [
                 "Entity.RandomGeneration.Size.Medium",
                 "Layout.Type.Nook",
-                "Tile.Biome.ShowFloor"
+                "Tile.Biome.StaffRoom"
               ],
               "b_not": false
             }
@@ -266,50 +254,6 @@
           "translation": {
             "x": -450.0,
             "y": 575.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureCategory.LivingRoom",
-                "Entity.RandomGeneration.FurnitureType.Mat"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.7071067811865476,
-            "w": 0.7071067811865476
-          },
-          "translation": {
-            "x": -430.0,
-            "y": 150.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -1217,74 +1161,6 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.Shelf.Wall"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Offset.Biome.Empty.Right",
-                "Tile.Offset.Biome.None.Right",
-                "Tile.Offset.Biome.SkyCeiling.Right",
-                "Tile.Offset.Biome.SkyEmpty.Right",
-                "Tile.Offset.HeightDrop.Right"
-              ],
-              "b_not": true
-            },
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.MazeOpening.Right"
-              ],
-              "b_not": true
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.5
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": -1.0,
-            "w": 0.0
-          },
-          "translation": {
-            "x": 574.6,
-            "y": 755.0,
-            "z": 165.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
           "seed_offset": 1,
           "search_queries": [
             {
@@ -1588,24 +1464,44 @@
       },
       {
         "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
+          "name": "PROXY_ACTOR",
+          "value": 0
         },
         "b_visual_helper": false,
         "definition_filter": {
           "seed_offset": -1,
-          "search_queries": [],
+          "search_queries": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_INCL_PARENTS",
+                "value": 1
+              },
+              "tags": [
+                "Entity.RandomGeneration.FurnitureType.Plant"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Entity.RandomGeneration.Size.Large"
+              ],
+              "b_not": true
+            }
+          ],
           "tile_requirements": [],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
+          "spawn_chance_under": 0.7
         },
-        "layout_definition": "LYD_Mannequin_FloorSpot",
         "transform": {
           "rotation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.999048,
-            "w": -0.043619
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
             "x": -35.0,
@@ -1621,28 +1517,101 @@
       },
       {
         "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
+          "name": "PROXY_ACTOR",
+          "value": 0
         },
         "b_visual_helper": false,
         "definition_filter": {
           "seed_offset": -1,
-          "search_queries": [],
+          "search_queries": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_INCL_PARENTS",
+                "value": 1
+              },
+              "tags": [
+                "Entity.RandomGeneration.FurnitureType.Plant"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Entity.RandomGeneration.Size.Large"
+              ],
+              "b_not": true
+            }
+          ],
           "tile_requirements": [],
           "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
+          "spawn_chance_under": 0.7
         },
-        "layout_definition": "LYD_Mannequin_FloorSpot",
         "transform": {
           "rotation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.5373,
-            "w": 0.843391
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
             "x": 575.0,
             "y": -265.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_INCL_PARENTS",
+                "value": 1
+              },
+              "tags": [
+                "Entity.RandomGeneration.FurnitureType.Plant"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Entity.RandomGeneration.Size.Large"
+              ],
+              "b_not": true
+            }
+          ],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.7
+        },
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -635.0,
+            "y": 575.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -1665,17 +1634,83 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "layout_definition": "LYD_Mannequin_FloorSpot",
+        "layout_definition": "LYD_StaffRoom_Walls",
         "transform": {
           "rotation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.991445,
-            "w": -0.130526
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
-            "x": -635.0,
-            "y": 575.0,
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_StaffRoom_BreakTable",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.17364818,
+            "w": 0.98480775
+          },
+          "translation": {
+            "x": -230.0,
+            "y": -230.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "layout_definition": "LYD_StaffRoom_BreakTable",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.17364818,
+            "w": 0.98480775
+          },
+          "translation": {
+            "x": -230.0,
+            "y": 230.0,
             "z": 0.0
           },
           "scale3_d": {

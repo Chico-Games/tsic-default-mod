@@ -90,6 +90,17 @@
     "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_Taser_SI",
+    "melee_weapon": true,
+    "melee": {
+      "class": "Special",
+      "guard": "None",
+      "stamina_light": 6,
+      "stamina_heavy": 12,
+      "posture_per_hit": 40,
+      "parry_posture": 0,
+      "guard_reduction": 0.0,
+      "finisher": "Fists"
+    },
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
     "item_category_tag": "Entity.Inventory.Item.Category.Weapon",
     "ammo_definition": "ID_TaserBattery_AM",

@@ -1,0 +1,78 @@
+{
+  "id": "FD_AnsweringMachine_DF",
+  "asset_path": "/Game/Furniture/Electronics/Furniture/FD_AnsweringMachine_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 80,
+    "furniture_armour": 2,
+    "loot_dropped_on_death": [
+      "LD_ElectronicsLoot"
+    ],
+    "constructable_item_to_grant": null,
+    "deconstruction_tier": 2,
+    "catalogue_type": "Electronics",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_CircuitBoard_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_PlasticScrap_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_ExtensionCord_CM",
+        "value": 1
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": { "x": 0, "y": 0, "z": 3.15 },
+        "rotation": { "pitch": 0, "yaw": 0, "roll": 0 },
+        "box_size": { "x": 11, "y": 8, "z": 3.15 }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": { "x": 0, "y": 0, "z": 3.15 },
+        "rotation": { "pitch": 0, "yaw": 0, "roll": 0 },
+        "box_size": { "x": 11, "y": 8, "z": 3.15 }
+      }
+    ],
+    "effect_hitboxes": [],
+    "upgrade_recipe": "RD_Electronics_CN",
+    "is_draggable": true,
+    "drag_tier": 0,
+    "drag_mass": 1,
+    "friction": 0.7,
+    "restitution": 0.3,
+    "drag_linear_damping": 5,
+    "drag_angular_damping": 1.25,
+    "drag_max_angular_velocity": 90,
+    "release_linear_damping": 0.01,
+    "release_angular_damping": 0.05,
+    "display_name": "Answering Machine",
+    "description": "A cassette answering machine. The red light still blinks.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.CanBeRandom",
+      "Entity.RandomGeneration.FurnitureCategory.Office",
+      "Entity.RandomGeneration.Materials.Electronic",
+      "Entity.RandomGeneration.Materials.Metal"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Intro/AnsweringMachine/SM_IntroAnsweringMachine.SM_IntroAnsweringMachine",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 600,
+    "world_gen_priority": 2000
+  }
+}

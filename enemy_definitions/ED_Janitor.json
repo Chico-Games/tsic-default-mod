@@ -36,18 +36,183 @@
       "arm_walk": 0.24,
       "head_lead": 0.25
     },
+    "combat": {
+      "posture": {
+        "class": "Elite",
+        "max": 150,
+        "decay_delay": 3.0,
+        "decay_per_second": 15.0,
+        "finisher_damage_percent": 0.35,
+        "broken_seconds": 3.0,
+        "broken_immunity_seconds": 6.0,
+        "can_break": true
+      },
+      "fov_boost": 0,
+      "stumble": {
+        "start_seconds": 0.5,
+        "play_rate": 1.15,
+        "max_seconds": 3.0,
+        "medium": {
+          "front": "/Game/Characters/Enemies/Janitor/Animations/Stumble/AM_Stumble_Medium_Front_Janitor.AM_Stumble_Medium_Front_Janitor",
+          "back": "/Game/Characters/Enemies/Janitor/Animations/Stumble/AM_Stumble_Medium_Back_Janitor.AM_Stumble_Medium_Back_Janitor",
+          "left": "/Game/Characters/Enemies/Janitor/Animations/Stumble/AM_Stumble_Medium_Left_Janitor.AM_Stumble_Medium_Left_Janitor",
+          "right": "/Game/Characters/Enemies/Janitor/Animations/Stumble/AM_Stumble_Medium_Right_Janitor.AM_Stumble_Medium_Right_Janitor"
+        },
+        "heavy": {
+          "front": "/Game/Characters/Enemies/Janitor/Animations/Stumble/AM_Stumble_Heavy_Front_Janitor.AM_Stumble_Heavy_Front_Janitor",
+          "back": "/Game/Characters/Enemies/Janitor/Animations/Stumble/AM_Stumble_Heavy_Back_Janitor.AM_Stumble_Heavy_Back_Janitor",
+          "left": "/Game/Characters/Enemies/Janitor/Animations/Stumble/AM_Stumble_Heavy_Left_Janitor.AM_Stumble_Heavy_Left_Janitor",
+          "right": "/Game/Characters/Enemies/Janitor/Animations/Stumble/AM_Stumble_Heavy_Right_Janitor.AM_Stumble_Heavy_Right_Janitor"
+        }
+      }
+    },
     "attacks": [
       {
+        "id": "single",
         "ability": "AI.Janitor.Attack.Melee",
-        "weight": 1
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 65,
+          "max": 85
+        },
+        "token_cost": 1,
+        "smashes_furniture": true,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "weight": 0,
+        "max_angle": 35
       },
       {
-        "ability": "AI.Janitor.Attack.Acid.Melee",
-        "weight": 0.4
-      },
-      {
+        "id": "acid_spit",
         "ability": "AI.Janitor.Attack.Acid.Ranged",
+        "approach": "Standing",
+        "range": {
+          "min": 250,
+          "optimal_min": 400,
+          "optimal_max": 900,
+          "max": 1300
+        },
+        "max_angle": 30,
+        "pool": "ranged",
+        "token_cost": 1,
+        "cooldown": 6,
+        "roles": [
+          "Attacker",
+          "Flanker",
+          "Waiter"
+        ],
+        "combat": {
+          "guard": "Blockable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
         "weight": 0.3
+      },
+      {
+        "id": "mop_slash",
+        "ability": "AI.Janitor.Attack.MopSlash",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 100,
+          "max": 130
+        },
+        "max_angle": 35,
+        "weight": 1.0,
+        "token_cost": 1,
+        "cooldown": 2.5,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "mop_jab",
+        "ability": "AI.Janitor.Attack.MopJab",
+        "approach": "Standing",
+        "range": {
+          "min": 40,
+          "optimal_min": 80,
+          "optimal_max": 200,
+          "max": 225
+        },
+        "max_angle": 25,
+        "weight": 0.8,
+        "token_cost": 1,
+        "cooldown": 3,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "mop_charge",
+        "ability": "AI.Janitor.Attack.MopCharge",
+        "approach": "Running",
+        "range": {
+          "min": 380,
+          "optimal_min": 450,
+          "optimal_max": 900,
+          "max": 1030
+        },
+        "max_angle": 20,
+        "weight": 0.6,
+        "token_cost": 2,
+        "cooldown": 7,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.2,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "initial_cooldown": 2
       }
     ],
     "attack_layer": {
@@ -56,6 +221,9 @@
         "AI.Janitor.Attack.Acid.Melee",
         "AI.Janitor.Attack.Acid.Ranged"
       ]
+    },
+    "charge": {
+      "enabled": true
     },
     "movement_profiles": [
       {
@@ -87,7 +255,6 @@
         "braking_deceleration": 750
       }
     ],
-    "token_cost": 1,
     "variants": [
       {
         "key": {
@@ -185,6 +352,23 @@
       }
     ],
     "shirt_material_slot_index": 2,
-    "ambient_effect": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Wildlife/NS_Wildlife_Flies_SK.NS_Wildlife_Flies_SK"
+    "ambient_effect": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Wildlife/NS_Wildlife_Flies_SK.NS_Wildlife_Flies_SK",
+    "combat_ai": {
+      "reactions": [
+        {
+          "name": "dodge",
+          "chance": 0.25,
+          "min_interval": 1.5,
+          "cooldown": 4,
+          "max_angle": 70,
+          "min_time_to_impact": 0.15,
+          "max_distance": 320,
+          "direction": "Any",
+          "distance": 230,
+          "duration": 0.32,
+          "invulnerable_seconds": 0.25
+        }
+      ]
+    }
   }
 }

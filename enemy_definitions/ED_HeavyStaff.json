@@ -9,8 +9,16 @@
     "display_name": "Heavy Staff",
     "enemy_class": "/Game/Characters/Enemies/HeavyStaff/Blueprints/CH_HeavyStaff.CH_HeavyStaff_C",
     "death_drop_table": [
-      { "world_item": "FD_StaffFlesh_SI", "count": 1, "weight": 1 },
-      { "world_item": "FD_ScrapMetal_SI", "count": 1, "weight": 1 }
+      {
+        "world_item": "FD_StaffFlesh_SI",
+        "count": 1,
+        "weight": 1
+      },
+      {
+        "world_item": "FD_ScrapMetal_SI",
+        "count": 1,
+        "weight": 1
+      }
     ],
     "weighted_chance": 1000,
     "world_gen_priority": 1000,
@@ -28,45 +36,176 @@
       "shove": 0.6
     },
     "stride": {
-      "walk_f0": 0.7,
-      "walk_f1": 0.45,
-      "step_h_walk": 0.035,
-      "width_walk": 0.13,
+      "walk_f0": 0.45,
+      "walk_f1": 0.3,
+      "step_h_walk": 0.075,
+      "width_walk": 0.26,
       "width_run": 0.08,
-      "heel_strike_walk": 0.15,
+      "heel_strike_walk": 0.05,
       "toe_off_walk": 0.6,
       "heel_off_walk": 0.55,
-      "bob_walk": 0.012,
+      "bob_walk": 0.018,
       "bob_run": 0.02,
       "crouch_stand": 0.01,
-      "crouch_walk": 0.02,
-      "sway_walk": 0.065,
+      "crouch_walk": 0.04,
+      "sway_walk": 0.1,
       "sway_run": 0.03,
-      "twist_walk": 0.05,
+      "twist_walk": 0.08,
       "counter": 0.8,
-      "drop_walk": 0.04,
-      "lean_walk": -0.03,
-      "arm_walk": 0.18,
+      "drop_walk": 0.06,
+      "lean_walk": -0.05,
+      "arm_walk": 0.22,
       "elbow_walk": 0.45,
-      "arm_abd": 0.38,
+      "arm_abd": 0.42,
       "shrug": 0.08,
       "arm_hz": 1.8,
       "idle_step_time": 0.5,
-      "weight_shift": 0.8,
+      "weight_shift": 1.0,
       "head_hz": 2.5,
       "thorax_hz": 1.6,
-      "knee_out": 0.18,
+      "knee_out": 0.3,
       "turn_idle": 1.6,
-      "turn_accel_idle": 5.0
+      "turn_accel_idle": 5.0,
+      "stomp": 0.035,
+      "stomp_time": 0.07,
+      "stomp_drop": 1.3
+    },
+    "combat": {
+      "posture": {
+        "class": "Elite",
+        "max": 150,
+        "decay_delay": 3.0,
+        "decay_per_second": 15.0,
+        "finisher_damage_percent": 0.35,
+        "broken_seconds": 3.0,
+        "broken_immunity_seconds": 6.0,
+        "can_break": true
+      },
+      "fov_boost": 8,
+      "stumble": {
+        "start_seconds": 0.5,
+        "play_rate": 1.0,
+        "max_seconds": 2.6,
+        "medium": {
+          "front": "/Game/Characters/Enemies/HeavyStaff/Animations/Stumble/AM_Stumble_Medium_Front_HeavyStaff.AM_Stumble_Medium_Front_HeavyStaff",
+          "back": "/Game/Characters/Enemies/HeavyStaff/Animations/Stumble/AM_Stumble_Medium_Back_HeavyStaff.AM_Stumble_Medium_Back_HeavyStaff",
+          "left": "/Game/Characters/Enemies/HeavyStaff/Animations/Stumble/AM_Stumble_Medium_Left_HeavyStaff.AM_Stumble_Medium_Left_HeavyStaff",
+          "right": "/Game/Characters/Enemies/HeavyStaff/Animations/Stumble/AM_Stumble_Medium_Right_HeavyStaff.AM_Stumble_Medium_Right_HeavyStaff"
+        },
+        "heavy": {
+          "front": "/Game/Characters/Enemies/HeavyStaff/Animations/Stumble/AM_Stumble_Heavy_Front_HeavyStaff.AM_Stumble_Heavy_Front_HeavyStaff",
+          "back": "/Game/Characters/Enemies/HeavyStaff/Animations/Stumble/AM_Stumble_Heavy_Back_HeavyStaff.AM_Stumble_Heavy_Back_HeavyStaff",
+          "left": "/Game/Characters/Enemies/HeavyStaff/Animations/Stumble/AM_Stumble_Heavy_Left_HeavyStaff.AM_Stumble_Heavy_Left_HeavyStaff",
+          "right": "/Game/Characters/Enemies/HeavyStaff/Animations/Stumble/AM_Stumble_Heavy_Right_HeavyStaff.AM_Stumble_Heavy_Right_HeavyStaff"
+        }
+      }
     },
     "attacks": [
       {
+        "id": "single",
         "ability": "AI.HeavyStaff.Attack.Melee",
-        "weight": 1
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 55,
+          "max": 75
+        },
+        "token_cost": 2,
+        "smashes_furniture": true,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 35,
+          "posture_damage": 30,
+          "parry_window": 0.2,
+          "heavy": true,
+          "hyper_armor": true,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "weight": 0,
+        "max_angle": 35
       },
       {
+        "id": "ground_pound",
         "ability": "AI.HeavyStaff.Attack.GroundPound",
-        "weight": 0.4
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 95,
+          "max": 120
+        },
+        "token_cost": 2,
+        "cooldown": 6,
+        "initial_cooldown": 4,
+        "max_consecutive": 1,
+        "combat": {
+          "guard": "Unblockable",
+          "guard_cost": 35,
+          "posture_damage": 30,
+          "parry_window": 0.2,
+          "heavy": true,
+          "hyper_armor": true,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        },
+        "weight": 0.4,
+        "max_angle": 40
+      },
+      {
+        "id": "combo1",
+        "ability": "AI.Brawl.Combo1",
+        "approach": "Standing",
+        "range": {
+          "min": 30,
+          "optimal_min": 60,
+          "optimal_max": 105,
+          "max": 125
+        },
+        "max_angle": 30,
+        "weight": 0.8,
+        "token_cost": 2,
+        "cooldown": 3
+      },
+      {
+        "id": "combo2",
+        "ability": "AI.Brawl.Combo2",
+        "approach": "Advancing",
+        "range": {
+          "min": 40,
+          "optimal_min": 90,
+          "optimal_max": 150,
+          "max": 170
+        },
+        "max_angle": 30,
+        "weight": 0.5,
+        "token_cost": 2,
+        "cooldown": 5
+      },
+      {
+        "id": "combo3",
+        "ability": "AI.Brawl.Combo3",
+        "approach": "Advancing",
+        "range": {
+          "min": 40,
+          "optimal_min": 90,
+          "optimal_max": 140,
+          "max": 160
+        },
+        "max_angle": 30,
+        "weight": 0.4,
+        "token_cost": 2,
+        "cooldown": 7,
+        "chain_from": [
+          "combo1"
+        ]
       }
     ],
     "movement_profiles": [
@@ -99,46 +238,113 @@
         "braking_deceleration": 500
       }
     ],
-    "token_cost": 2,
     "variants": [
       {
-        "key": { "name": "EASY", "value": 1 },
+        "key": {
+          "name": "EASY",
+          "value": 1
+        },
         "value": {
-          "variant_tint": { "r": 1.0, "g": 0.05, "b": 0.05, "a": 1.0 },
+          "variant_tint": {
+            "r": 0.03,
+            "g": 0.045,
+            "b": 0.105,
+            "a": 1.0
+          },
           "damage_multiplier": 1.0,
           "health_multiplier": 1.0,
           "death_drop_table": [
-            { "world_item": "FD_StaffFlesh_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_ScrapMetal_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_MetalScrews_SI", "count": 1, "weight": 1 }
+            {
+              "world_item": "FD_StaffFlesh_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_MetalScrews_SI",
+              "count": 1,
+              "weight": 1
+            }
           ]
         }
       },
       {
-        "key": { "name": "MEDIUM", "value": 2 },
+        "key": {
+          "name": "MEDIUM",
+          "value": 2
+        },
         "value": {
-          "variant_tint": { "r": 0.05, "g": 1.0, "b": 0.05, "a": 1.0 },
+          "variant_tint": {
+            "r": 0.034,
+            "g": 0.093,
+            "b": 0.045,
+            "a": 1.0
+          },
           "damage_multiplier": 2.0,
           "health_multiplier": 2.0,
           "death_drop_table": [
-            { "world_item": "FD_StaffFlesh_SI", "count": 3, "weight": 1 },
-            { "world_item": "FD_ScrapMetal_SI", "count": 3, "weight": 1 },
-            { "world_item": "FD_MetalScrews_SI", "count": 2, "weight": 1 },
-            { "world_item": "FD_SteelPanel_SI", "count": 1, "weight": 1 }
+            {
+              "world_item": "FD_StaffFlesh_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_MetalScrews_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_SteelPanel_SI",
+              "count": 1,
+              "weight": 1
+            }
           ]
         }
       },
       {
-        "key": { "name": "HARD", "value": 3 },
+        "key": {
+          "name": "HARD",
+          "value": 3
+        },
         "value": {
-          "variant_tint": { "r": 0.05, "g": 0.05, "b": 1.0, "a": 1.0 },
+          "variant_tint": {
+            "r": 0.133,
+            "g": 0.012,
+            "b": 0.018,
+            "a": 1.0
+          },
           "damage_multiplier": 3.0,
           "health_multiplier": 3.0,
           "death_drop_table": [
-            { "world_item": "FD_StaffFlesh_SI", "count": 3, "weight": 2 },
-            { "world_item": "FD_ScrapMetal_SI", "count": 3, "weight": 1 },
-            { "world_item": "FD_MetalScrews_SI", "count": 4, "weight": 1 },
-            { "world_item": "FD_SteelPanel_SI", "count": 2, "weight": 1 }
+            {
+              "world_item": "FD_StaffFlesh_SI",
+              "count": 3,
+              "weight": 2
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_MetalScrews_SI",
+              "count": 4,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_SteelPanel_SI",
+              "count": 2,
+              "weight": 1
+            }
           ]
         }
       }
@@ -149,6 +355,20 @@
       "planted_abilities": [
         "AI.HeavyStaff.Attack.GroundPound"
       ]
+    },
+    "brawl": {
+      "enabled": true,
+      "close": 0.85
+    },
+    "combat_ai": {
+      "priority": 1,
+      "recovery_seconds": 1.3,
+      "spacing": {
+        "desired_distance": 360,
+        "strafe_profile": "walk",
+        "close_in_profile": "walk_medium",
+        "chase_profile": "walk_medium"
+      }
     }
   }
 }
