@@ -10,22 +10,28 @@
         "skeletal_mesh": "/Game/Items/Equipment/Weapons/SharkToy/Meshes/SKM_SharkToy.SKM_SharkToy",
         "attach_socket": "weapon_r",
         "flop": {
-          "stiffness": 600.0,
-          "damping": 20.0,
-          "max_angle_degrees": 26.0,
-          "gravity_scale": 1.0
+          "stiffness": 1300.0,
+          "damping": 50.0,
+          "follow": 0.75,
+          "max_angle_degrees": 20.0,
+          "gravity_scale": 0.8,
+          "tip_stiffness_scale": 0.8,
+          "fin_stiffness_scale": 0.85,
+          "fin_max_angle_degrees": 35.0,
+          "impact_kick": 120.0,
+          "impact_squash": 3.0
         },
         "attach_transform": {
           "rotation": {
-            "x": 0.0,
-            "y": 0.57725739,
-            "z": 0.05440338,
-            "w": 0.81474793
+            "x": 0.149987,
+            "y": 0.49638,
+            "z": 0.087999,
+            "w": 0.85051
           },
           "translation": {
-            "x": -4.263821,
-            "y": -1.789136,
-            "z": 22.17787
+            "x": -15.653,
+            "y": -5.402,
+            "z": 22.889
           },
           "scale3_d": {
             "x": 1.0,
@@ -104,7 +110,7 @@
       "stamina_heavy": 18,
       "posture_per_hit": 20,
       "parry_posture": 100,
-      "guard_reduction": 0.6,
+      "guard_reduction": 0.9,
       "finisher": "Blunt"
     },
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
@@ -144,6 +150,129 @@
         {
           "x": 1,
           "y": 3
+        }
+      ]
+    },
+    "moveset": {
+      "enabled": true,
+      "style": "MS_Club",
+      "montage": "/Game/Items/Equipment/Weapons/SharkToy/Animations/Montages/AM_SharkToy_Souls.AM_SharkToy_Souls",
+      "attacks": [
+        {
+          "section": "Light1",
+          "style": "Light",
+          "contact": 0.376,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.65
+            },
+            {
+              "time": 0.32,
+              "scale": 0.35
+            },
+            {
+              "time": 0.46,
+              "scale": 0.28
+            },
+            {
+              "time": 0.814,
+              "scale": 0.7
+            },
+            {
+              "time": 1.05,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Light2",
+          "style": "LightAlt",
+          "contact": 0.376,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.65
+            },
+            {
+              "time": 0.32,
+              "scale": 0.35
+            },
+            {
+              "time": 0.46,
+              "scale": 0.28
+            },
+            {
+              "time": 0.814,
+              "scale": 0.7
+            },
+            {
+              "time": 1.05,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Heavy1",
+          "style": "Heavy",
+          "contact": 0.844,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.5
+            },
+            {
+              "time": 0.468,
+              "scale": 0.25
+            },
+            {
+              "time": 0.78,
+              "scale": 0.15
+            },
+            {
+              "time": 0.94,
+              "scale": 0.15
+            },
+            {
+              "time": 1.19,
+              "scale": 0.3
+            },
+            {
+              "time": 1.75,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Heavy2",
+          "style": "Heavy",
+          "contact": 0.844,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.5
+            },
+            {
+              "time": 0.468,
+              "scale": 0.25
+            },
+            {
+              "time": 0.78,
+              "scale": 0.15
+            },
+            {
+              "time": 0.94,
+              "scale": 0.15
+            },
+            {
+              "time": 1.19,
+              "scale": 0.3
+            },
+            {
+              "time": 1.75,
+              "scale": 1.0
+            }
+          ]
         }
       ]
     }

@@ -61,7 +61,24 @@
         "broken_immunity_seconds": 6.0,
         "can_break": true
       },
-      "fov_boost": 0
+      "fov_boost": 0,
+      "stumble": {
+        "start_seconds": 0.5,
+        "play_rate": 1.15,
+        "max_seconds": 3.0,
+        "medium": {
+          "front": "/Game/Characters/Enemies/LivingMannequin/Animations/Stumble/AM_Stumble_Medium_Front_LivingMannequin.AM_Stumble_Medium_Front_LivingMannequin",
+          "back": "/Game/Characters/Enemies/LivingMannequin/Animations/Stumble/AM_Stumble_Medium_Back_LivingMannequin.AM_Stumble_Medium_Back_LivingMannequin",
+          "left": "/Game/Characters/Enemies/LivingMannequin/Animations/Stumble/AM_Stumble_Medium_Left_LivingMannequin.AM_Stumble_Medium_Left_LivingMannequin",
+          "right": "/Game/Characters/Enemies/LivingMannequin/Animations/Stumble/AM_Stumble_Medium_Right_LivingMannequin.AM_Stumble_Medium_Right_LivingMannequin"
+        },
+        "heavy": {
+          "front": "/Game/Characters/Enemies/LivingMannequin/Animations/Stumble/AM_Stumble_Heavy_Front_LivingMannequin.AM_Stumble_Heavy_Front_LivingMannequin",
+          "back": "/Game/Characters/Enemies/LivingMannequin/Animations/Stumble/AM_Stumble_Heavy_Back_LivingMannequin.AM_Stumble_Heavy_Back_LivingMannequin",
+          "left": "/Game/Characters/Enemies/LivingMannequin/Animations/Stumble/AM_Stumble_Heavy_Left_LivingMannequin.AM_Stumble_Heavy_Left_LivingMannequin",
+          "right": "/Game/Characters/Enemies/LivingMannequin/Animations/Stumble/AM_Stumble_Heavy_Right_LivingMannequin.AM_Stumble_Heavy_Right_LivingMannequin"
+        }
+      }
     },
     "attacks": [
       {

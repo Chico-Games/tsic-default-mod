@@ -39,7 +39,9 @@
       "min_role_seconds": 4.0,
       "role_hysteresis": 0.3,
       "spent_after_attacks": 3,
-      "spent_penalty": 0.5
+      "spent_penalty": 0.5,
+      "wait_bonus_per_second": 0.05,
+      "wait_bonus_cap": 1.0
     },
     "day_light_config": {
       "intensity": 1,

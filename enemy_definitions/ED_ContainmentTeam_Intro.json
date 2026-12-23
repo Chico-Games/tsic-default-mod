@@ -17,6 +17,25 @@
       "below": 0.5
     },
     "perception": "PRC_ContainmentTeam_Intro",
+    "combat": {
+      "stumble": {
+        "start_seconds": 0.5,
+        "play_rate": 1.15,
+        "max_seconds": 3.0,
+        "medium": {
+          "front": "/Game/Characters/Enemies/ContainmentTeam/Animations/Stumble/AM_Stumble_Medium_Front_ContainmentTeam.AM_Stumble_Medium_Front_ContainmentTeam",
+          "back": "/Game/Characters/Enemies/ContainmentTeam/Animations/Stumble/AM_Stumble_Medium_Back_ContainmentTeam.AM_Stumble_Medium_Back_ContainmentTeam",
+          "left": "/Game/Characters/Enemies/ContainmentTeam/Animations/Stumble/AM_Stumble_Medium_Left_ContainmentTeam.AM_Stumble_Medium_Left_ContainmentTeam",
+          "right": "/Game/Characters/Enemies/ContainmentTeam/Animations/Stumble/AM_Stumble_Medium_Right_ContainmentTeam.AM_Stumble_Medium_Right_ContainmentTeam"
+        },
+        "heavy": {
+          "front": "/Game/Characters/Enemies/ContainmentTeam/Animations/Stumble/AM_Stumble_Heavy_Front_ContainmentTeam.AM_Stumble_Heavy_Front_ContainmentTeam",
+          "back": "/Game/Characters/Enemies/ContainmentTeam/Animations/Stumble/AM_Stumble_Heavy_Back_ContainmentTeam.AM_Stumble_Heavy_Back_ContainmentTeam",
+          "left": "/Game/Characters/Enemies/ContainmentTeam/Animations/Stumble/AM_Stumble_Heavy_Left_ContainmentTeam.AM_Stumble_Heavy_Left_ContainmentTeam",
+          "right": "/Game/Characters/Enemies/ContainmentTeam/Animations/Stumble/AM_Stumble_Heavy_Right_ContainmentTeam.AM_Stumble_Heavy_Right_ContainmentTeam"
+        }
+      }
+    },
     "attacks": [
       {
         "id": "single",

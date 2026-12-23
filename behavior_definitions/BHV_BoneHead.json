@@ -28,6 +28,23 @@
         ]
       },
       {
+        "name": "Combat",
+        "when": [
+          {
+            "if": "has_target"
+          },
+          {
+            "if": "target_visible"
+          },
+          {
+            "if": "target_within",
+            "distance": 2000
+          }
+        ],
+        "hold_seconds": 1.5,
+        "nav_policy": "breach"
+      },
+      {
         "name": "Chase",
         "when": [
           {

@@ -1,0 +1,14 @@
+{
+  "id": "WaterCoolerSpawnParameters",
+  "class": "EnemySpawnParameters",
+  "schema_version": 2,
+  "properties": {
+    "enemy_spawn_params": {
+      "enemy_class": "/Game/Characters/Enemies/MaleStaff/Blueprints/CH_MaleStaff.CH_MaleStaff_C",
+      "min_distance_to_any_player": 250.0,
+      "min_distance_to_any_enemy": 0.0,
+      "min_distance_to_specific_enemies": [],
+      "max_per_department": 0
+    }
+  }
+}

@@ -6,9 +6,11 @@
     "show_on_action_bar": false,
     "display_name": "Sprint",
     "hotkey": "HK_Sprint",
-    "trigger_type": 6,
-    "hold_threshold_sec": 0.2,
+    "trigger_type": 1,
     "behavior_bar_priority": 200,
-    "toggleable": true
+    "toggleable": true,
+    "use_gamepad_trigger": true,
+    "gamepad_trigger_type": 6,
+    "hold_threshold_sec": 0.2
   }
 }

@@ -29,6 +29,25 @@
       "below": 0.5
     },
     "perception": "PRC_Gardener",
+    "combat": {
+      "stumble": {
+        "start_seconds": 0.5,
+        "play_rate": 1.15,
+        "max_seconds": 3.0,
+        "medium": {
+          "front": "/Game/Characters/Enemies/Gardener/Animations/Stumble/AM_Stumble_Medium_Front_Gardener.AM_Stumble_Medium_Front_Gardener",
+          "back": "/Game/Characters/Enemies/Gardener/Animations/Stumble/AM_Stumble_Medium_Back_Gardener.AM_Stumble_Medium_Back_Gardener",
+          "left": "/Game/Characters/Enemies/Gardener/Animations/Stumble/AM_Stumble_Medium_Left_Gardener.AM_Stumble_Medium_Left_Gardener",
+          "right": "/Game/Characters/Enemies/Gardener/Animations/Stumble/AM_Stumble_Medium_Right_Gardener.AM_Stumble_Medium_Right_Gardener"
+        },
+        "heavy": {
+          "front": "/Game/Characters/Enemies/Gardener/Animations/Stumble/AM_Stumble_Heavy_Front_Gardener.AM_Stumble_Heavy_Front_Gardener",
+          "back": "/Game/Characters/Enemies/Gardener/Animations/Stumble/AM_Stumble_Heavy_Back_Gardener.AM_Stumble_Heavy_Back_Gardener",
+          "left": "/Game/Characters/Enemies/Gardener/Animations/Stumble/AM_Stumble_Heavy_Left_Gardener.AM_Stumble_Heavy_Left_Gardener",
+          "right": "/Game/Characters/Enemies/Gardener/Animations/Stumble/AM_Stumble_Heavy_Right_Gardener.AM_Stumble_Heavy_Right_Gardener"
+        }
+      }
+    },
     "attacks": [
       {
         "id": "single",

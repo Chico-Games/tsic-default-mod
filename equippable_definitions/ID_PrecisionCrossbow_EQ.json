@@ -8,23 +8,23 @@
     "equipment_actors_and_meshes": [
       {
         "skeletal_mesh": "/Game/Items/Equipment/Weapons/Crossbow/Meshes/SKM_Crossbow.SKM_Crossbow",
-        "attach_socket": "hand_l_weapon",
+        "attach_socket": "weapon_r",
         "attach_transform": {
           "rotation": {
-            "x": -0.668721,
-            "y": -0.406194,
-            "z": 0.053857,
-            "w": 0.620418
+            "x": 0.0880192,
+            "y": 0.3670101,
+            "z": 0.7809953,
+            "w": 0.4975968
           },
           "translation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
+            "x": -7.526,
+            "y": 6.2601,
+            "z": 3.5421
           },
           "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
+            "x": 0.8,
+            "y": 0.8,
+            "z": 0.8
           }
         }
       }
@@ -46,6 +46,26 @@
     "has_ammo": true,
     "ammo_definition": "ID_Pencil_AM",
     "max_ammo": 3,
+    "loaded_projectile_class": "/Game/Items/Equipment/Weapons/Crossbow/Blueprints/Projectiles/A_Pencil.A_Pencil_C",
+    "loaded_projectile_socket": "projectile_socket",
+    "loaded_projectile_transform": {
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071067811865476,
+        "w": 0.7071067811865476
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
     "display_name": "Precision Crossbow",
     "description": "Ranged weapon. Fires Pencils. Holds three bolts and deals +25% damage. Upgraded from a Crossbow. Made at the Weapon Bench.\nA crossbow re-sighted against TV Head signal transcripts. Holds three bolts and knows where the static comes from.",
     "stackable": false,
@@ -54,6 +74,524 @@
     "equipment_slot": "Entity.Inventory.Item.Equipment.Slot.Weapon",
     "item_category_tag": "Entity.Inventory.Item.Category.Weapon",
     "storage_class": "general",
-    "material_class": "wood"
+    "material_class": "wood",
+    "moveset": {
+      "enabled": true,
+      "two_handed": true,
+      "montage": "/Game/Items/Equipment/Weapons/Crossbow/Animations/Montages/Character/AM_Crossbow_Fire.AM_Crossbow_Fire",
+      "carry": {
+        "left_hand": {
+          "x": -2,
+          "y": 46,
+          "z": -22
+        },
+        "right_hand": {
+          "x": 14,
+          "y": 14,
+          "z": -25
+        },
+        "tip": {
+          "x": 0,
+          "y": 1,
+          "z": 0.02
+        },
+        "edge": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "sprint_left_hand": {
+          "x": -10,
+          "y": 30,
+          "z": -44
+        },
+        "sprint_right_hand": {
+          "x": 16,
+          "y": 8,
+          "z": -40
+        },
+        "sprint_tip": {
+          "x": 0.4,
+          "y": 0.7,
+          "z": -0.55
+        },
+        "bob_vertical": 1.2,
+        "bob_lateral": 0.8,
+        "sway": 1.0,
+        "aim_pitch": 1.0
+      },
+      "attacks": [
+        {
+          "section": "Default",
+          "keys": [
+            {
+              "time": 0.0,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 14,
+                "y": 14,
+                "z": -25
+              },
+              "tip": {
+                "x": 0,
+                "y": 1,
+                "z": 0.02
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 0,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 0.14,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 14,
+                "y": 14,
+                "z": -25
+              },
+              "tip": {
+                "x": 0,
+                "y": 1,
+                "z": 0.02
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 0,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 0.2,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 14,
+                "y": 9,
+                "z": -22.5
+              },
+              "tip": {
+                "x": 0,
+                "y": 0.95,
+                "z": 0.31
+              },
+              "edge": {
+                "x": 0,
+                "y": -0.31,
+                "z": 0.95
+              },
+              "torso": {
+                "pitch": -3,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 0.45,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 14,
+                "y": 12.5,
+                "z": -24.5
+              },
+              "tip": {
+                "x": 0,
+                "y": 1,
+                "z": 0.07
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": -1,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 0.8,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 14,
+                "y": 14,
+                "z": -25
+              },
+              "tip": {
+                "x": 0,
+                "y": 1,
+                "z": 0.02
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 0,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 1.083,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 14,
+                "y": 14,
+                "z": -25
+              },
+              "tip": {
+                "x": 0,
+                "y": 1,
+                "z": 0.02
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 0,
+                "yaw": 0,
+                "roll": 0
+              }
+            }
+          ],
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.7
+            },
+            {
+              "time": 0.4,
+              "scale": 0.85
+            },
+            {
+              "time": 1.0,
+              "scale": 1.0
+            }
+          ]
+        },
+        {
+          "section": "Default",
+          "montage": "/Game/Items/Equipment/Weapons/Crossbow/Animations/Montages/Character/AM_Crossbow_Reload.AM_Crossbow_Reload",
+          "keys": [
+            {
+              "time": 0.0,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 14,
+                "y": 14,
+                "z": -25
+              },
+              "tip": {
+                "x": 0,
+                "y": 1,
+                "z": 0.02
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 0,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 0.7,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 18,
+                "y": 4,
+                "z": -60
+              },
+              "tip": {
+                "x": -0.4201,
+                "y": 0.4801,
+                "z": 0.7701
+              },
+              "edge": {
+                "x": 0.2792,
+                "y": -0.7391,
+                "z": 0.613
+              },
+              "torso": {
+                "pitch": 6,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 2.6,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 18,
+                "y": 4,
+                "z": -60
+              },
+              "tip": {
+                "x": -0.4201,
+                "y": 0.4801,
+                "z": 0.7701
+              },
+              "edge": {
+                "x": 0.2792,
+                "y": -0.7391,
+                "z": 0.613
+              },
+              "torso": {
+                "pitch": 6,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 3.3,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 18.5,
+                "y": 3,
+                "z": -61.5
+              },
+              "tip": {
+                "x": -0.4201,
+                "y": 0.4801,
+                "z": 0.7701
+              },
+              "edge": {
+                "x": 0.2792,
+                "y": -0.7391,
+                "z": 0.613
+              },
+              "torso": {
+                "pitch": 7,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 4.5,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 18,
+                "y": 4,
+                "z": -60
+              },
+              "tip": {
+                "x": -0.4201,
+                "y": 0.4801,
+                "z": 0.7701
+              },
+              "edge": {
+                "x": 0.2792,
+                "y": -0.7391,
+                "z": 0.613
+              },
+              "torso": {
+                "pitch": 6,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 5.3,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 14,
+                "y": 14,
+                "z": -25
+              },
+              "tip": {
+                "x": 0,
+                "y": 1,
+                "z": 0.02
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 0,
+                "yaw": 0,
+                "roll": 0
+              }
+            },
+            {
+              "time": 6.167,
+              "left_hand": {
+                "x": -2,
+                "y": 46,
+                "z": -22
+              },
+              "right_hand": {
+                "x": 14,
+                "y": 14,
+                "z": -25
+              },
+              "tip": {
+                "x": 0,
+                "y": 1,
+                "z": 0.02
+              },
+              "edge": {
+                "x": 0,
+                "y": 0,
+                "z": 1
+              },
+              "torso": {
+                "pitch": 0,
+                "yaw": 0,
+                "roll": 0
+              }
+            }
+          ],
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.55
+            },
+            {
+              "time": 6.2,
+              "scale": 0.55
+            }
+          ],
+          "off_hand_targets": [
+            {
+              "socket": "joint26_L",
+              "start": 2.55,
+              "end": 3.75,
+              "offset": {
+                "x": 0,
+                "y": 1.5,
+                "z": 1
+              },
+              "palm": {
+                "x": 0,
+                "y": -0.7,
+                "z": -0.7
+              },
+              "fingers": {
+                "x": -0.9,
+                "y": 0.3,
+                "z": -0.3
+              }
+            },
+            {
+              "socket": "projectile_socket",
+              "start": 4.1,
+              "end": 4.65,
+              "offset": {
+                "x": 0,
+                "y": 2,
+                "z": 3
+              },
+              "palm": {
+                "x": 0,
+                "y": 0,
+                "z": -1
+              },
+              "fingers": {
+                "x": -0.9,
+                "y": 0.4,
+                "z": 0
+              }
+            }
+          ]
+        }
+      ],
+      "weapon_forward": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      },
+      "weapon_up": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "use_off_hand_grip": true,
+      "off_hand_grip_in_weapon": true,
+      "off_hand_grip_location": {
+        "x": 0,
+        "y": 30,
+        "z": -3.4
+      },
+      "off_hand_palm": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "off_hand_fingers": {
+        "x": -1,
+        "y": 0.25,
+        "z": 0.2
+      },
+      "main_hand_curl": 0.55,
+      "off_hand_curl": 0.45
+    }
   }
 }

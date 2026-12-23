@@ -47,6 +47,16 @@
     ],
     "transitions": [
      {
+      "on": "tick",
+      "conditions": [
+       {
+        "if": "timer_elapsed",
+        "seconds": 15
+       }
+      ],
+      "to": "Fight"
+     },
+     {
       "on": "actions_succeeded",
       "to": "Fight"
      },

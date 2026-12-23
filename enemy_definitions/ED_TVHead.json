@@ -29,6 +29,25 @@
       "below": 0.5
     },
     "perception": "PRC_TVHead",
+    "combat": {
+      "stumble": {
+        "start_seconds": 0.5,
+        "play_rate": 1.15,
+        "max_seconds": 3.0,
+        "medium": {
+          "front": "/Game/Characters/Enemies/TVHead/Animations/Stumble/AM_Stumble_Medium_Front_TVHead.AM_Stumble_Medium_Front_TVHead",
+          "back": "/Game/Characters/Enemies/TVHead/Animations/Stumble/AM_Stumble_Medium_Back_TVHead.AM_Stumble_Medium_Back_TVHead",
+          "left": "/Game/Characters/Enemies/TVHead/Animations/Stumble/AM_Stumble_Medium_Left_TVHead.AM_Stumble_Medium_Left_TVHead",
+          "right": "/Game/Characters/Enemies/TVHead/Animations/Stumble/AM_Stumble_Medium_Right_TVHead.AM_Stumble_Medium_Right_TVHead"
+        },
+        "heavy": {
+          "front": "/Game/Characters/Enemies/TVHead/Animations/Stumble/AM_Stumble_Heavy_Front_TVHead.AM_Stumble_Heavy_Front_TVHead",
+          "back": "/Game/Characters/Enemies/TVHead/Animations/Stumble/AM_Stumble_Heavy_Back_TVHead.AM_Stumble_Heavy_Back_TVHead",
+          "left": "/Game/Characters/Enemies/TVHead/Animations/Stumble/AM_Stumble_Heavy_Left_TVHead.AM_Stumble_Heavy_Left_TVHead",
+          "right": "/Game/Characters/Enemies/TVHead/Animations/Stumble/AM_Stumble_Heavy_Right_TVHead.AM_Stumble_Heavy_Right_TVHead"
+        }
+      }
+    },
     "attacks": [
       {
         "id": "single",

@@ -64,6 +64,19 @@
           },
           {
             "on": "actions_succeeded",
+            "conditions": [
+              {
+                "if": "target_within",
+                "distance": 300
+              },
+              {
+                "if": "target_visible"
+              }
+            ],
+            "result": "succeeded"
+          },
+          {
+            "on": "actions_succeeded",
             "to": "Smash"
           },
           {

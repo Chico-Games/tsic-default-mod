@@ -4,10 +4,12 @@
   "properties": {
     "behavior_tag_name": "Input.Behavior.Dodge",
     "display_name": "Dodge",
-    "description": "Tap to dodge in the direction you are moving. Hold to sprint.",
-    "hotkey": "HK_Sprint",
-    "trigger_type": 5,
+    "description": "Dodge in the direction you are moving, or step back when standing still.",
+    "hotkey": "HK_Dodge",
+    "trigger_type": 0,
     "hold_threshold_sec": 0.2,
-    "behavior_bar_priority": 199
+    "behavior_bar_priority": 199,
+    "use_gamepad_trigger": true,
+    "gamepad_trigger_type": 5
   }
 }
