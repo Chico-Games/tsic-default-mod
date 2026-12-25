@@ -1,0 +1,319 @@
+{
+  "id": "FD_RetroTelevision_3_DF",
+  "asset_path": "/Game/Furniture/ShowFloor/Furniture/FD_RetroTelevision_3_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 80,
+    "furniture_armour": 1,
+    "destructible_collection": "/Game/MidcenturyCombo/Midcentury_VOL4/GeometryCollections/GCS_TV_05a.GCS_TV_05a",
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_TelevisionLoot"
+    ],
+    "constructable_item_to_grant": "ID_RetroTelevision_3_CI",
+    "deconstruction_tier": 1,
+    "catalogue_type": "Electronics",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 1
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_CircuitBoard_CM",
+        "value": 1
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.2,
+          "y": -0.61,
+          "z": 15.91
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 48.76,
+          "y": 20.71,
+          "z": 11.91
+        }
+      },
+      {
+        "offset": {
+          "x": 0.33,
+          "y": -5.29,
+          "z": 47.74
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 30.39,
+          "y": 18.96,
+          "z": 11.91
+        }
+      },
+      {
+        "offset": {
+          "x": 0.41,
+          "y": -6.26,
+          "z": 79.57
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 30.59,
+          "y": 20.21,
+          "z": 11.91
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.94,
+          "z": 15.91
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 53.0,
+          "y": 25.29,
+          "z": 18.91
+        }
+      },
+      {
+        "offset": {
+          "x": 0.0,
+          "y": -9.97,
+          "z": 47.74
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 42.24,
+          "y": 27.78,
+          "z": 18.91
+        }
+      },
+      {
+        "offset": {
+          "x": 0.0,
+          "y": -9.96,
+          "z": 79.57
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 42.24,
+          "y": 27.79,
+          "z": 18.91
+        }
+      }
+    ],
+    "effect_hitboxes": [],
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "construction_category_tag": "",
+    "is_draggable": true,
+    "drag_tier": 1,
+    "drag_mass": 1,
+    "friction": 0.699999988079071,
+    "restitution": 0.30000001192092896,
+    "drag_linear_damping": 5,
+    "drag_angular_damping": 1.25,
+    "drag_max_angular_velocity": 90,
+    "release_linear_damping": 0.009999999776482582,
+    "release_angular_damping": 0.05000000074505806,
+    "display_name": "Tabletop Television",
+    "description": "A white-framed television on a teal cabinet.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureCategory.LivingRoom",
+      "Entity.RandomGeneration.FurnitureType.Television",
+      "Entity.RandomGeneration.Materials.Electronic",
+      "Entity.RandomGeneration.Materials.Plastic",
+      "Entity.RandomGeneration.Size.Medium",
+      "Tile.Biome.ShowFloor"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/FlatPack/SM_TV_05a/SM_TV_05a_FP.SM_TV_05a_FP",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [
+      {
+        "key": 0,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Televisions/Advert/Materials/MI_NoSignalTV_05a.MI_NoSignalTV_05a",
+            "/Game/Furniture/Televisions/Advert/Materials/MI_AdvertTV_05a.MI_AdvertTV_05a"
+          ]
+        }
+      },
+      {
+        "key": 1,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Televisions/Advert/Materials/MI_NoSignalTV_05a_Far.MI_NoSignalTV_05a_Far",
+            "/Game/Furniture/Televisions/Advert/Materials/MI_AdvertTV_05a_Far.MI_AdvertTV_05a_Far"
+          ],
+          "match_slot": 0
+        }
+      }
+    ],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_TV_05a/T_TV_05a_FP_Pos.T_TV_05a_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_TV_05a/T_TV_05a_FP_Rot.T_TV_05a_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_TV_05a/MI_TV_05a_FP_0.MI_TV_05a_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -5.759,
+        "z": -0.0
+      },
+      "box_width": 102.4,
+      "box_depth": 63.8,
+      "box_height": 43.73,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 124.0,
+      "screws": [
+        {
+          "seat": {
+            "x": 50.0,
+            "y": -19.512,
+            "z": 27.709
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 83.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 21.957,
+            "y": -19.512,
+            "z": 27.709
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 87.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": 44.752,
+            "y": -19.512,
+            "z": 27.709
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 66.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 22.083,
+            "y": -19.512,
+            "z": 27.709
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 75.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
+  }
+}

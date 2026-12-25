@@ -285,7 +285,27 @@
     "collision_profile_name": {
       "name": "Furniture"
     },
-    "random_material_overrides": [],
+    "random_material_overrides": [
+      {
+        "key": 4,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Televisions/Advert/Materials/MI_NoSignalTV_CRT.MI_NoSignalTV_CRT",
+            "/Game/Furniture/Televisions/Advert/Materials/M_AdvertCRT.M_AdvertCRT"
+          ]
+        }
+      },
+      {
+        "key": 6,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Televisions/Advert/Materials/MI_NoSignalTV_CRT_Far.MI_NoSignalTV_CRT_Far",
+            "/Game/Furniture/Televisions/Advert/Materials/M_AdvertCRT_Far.M_AdvertCRT_Far"
+          ],
+          "match_slot": 4
+        }
+      }
+    ],
     "loot_positions": [],
     "weighted_chance": 1000,
     "world_gen_priority": 6000
