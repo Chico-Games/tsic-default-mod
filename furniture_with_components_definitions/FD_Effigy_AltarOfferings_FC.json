@@ -1,0 +1,322 @@
+{
+  "id": "FD_Effigy_AltarOfferings_FC",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_AltarOfferings_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_AltarOfferings.SM_Effigy_AltarOfferings",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_WoodenTableLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Offering Table",
+    "description": "Telephones, toasters and heads, given up willingly.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.04,
+          "y": 0.04,
+          "z": 21.09
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.76,
+          "y": 37.69,
+          "z": 21.09
+        }
+      },
+      {
+        "offset": {
+          "x": 0.07,
+          "y": 20.02,
+          "z": 63.28
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 67.22,
+          "y": 51.11,
+          "z": 21.09
+        }
+      },
+      {
+        "offset": {
+          "x": -2.58,
+          "y": 18.32,
+          "z": 105.47
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 66.36,
+          "y": 44.57,
+          "z": 21.09
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.03,
+          "y": 0.0,
+          "z": 21.09
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 36.2,
+          "y": 36.11,
+          "z": 17.09
+        }
+      },
+      {
+        "offset": {
+          "x": 0.11,
+          "y": 28.77,
+          "z": 63.28
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 53.36,
+          "y": 40.83,
+          "z": 17.09
+        }
+      },
+      {
+        "offset": {
+          "x": -5.4,
+          "y": 20.19,
+          "z": 105.47
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 56.25,
+          "y": 39.9,
+          "z": 17.09
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Medium"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_AltarOfferings.GCS_Effigy_AltarOfferings",
+    "has_static_v_f_x": true,
+    "static_v_f_x": {
+      "v_f_x_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": -59.95,
+          "y": 60.25,
+          "z": 96.75
+        },
+        "scale3_d": {
+          "x": 0.35,
+          "y": 0.35,
+          "z": 0.35
+        }
+      },
+      "b_attach_to_entity": true,
+      "attach_socket_name": "None",
+      "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+    },
+    "additional_static_v_f_x": [
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": -25.69,
+            "y": 60.02,
+            "z": 101.74
+          },
+          "scale3_d": {
+            "x": 0.35,
+            "y": 0.35,
+            "z": 0.35
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": -8.56,
+            "y": 60.98,
+            "z": 92.74
+          },
+          "scale3_d": {
+            "x": 0.35,
+            "y": 0.35,
+            "z": 0.35
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": 8.56,
+            "y": 58.76,
+            "z": 92.74
+          },
+          "scale3_d": {
+            "x": 0.35,
+            "y": 0.35,
+            "z": 0.35
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": 42.82,
+            "y": 59.16,
+            "z": 92.74
+          },
+          "scale3_d": {
+            "x": 0.35,
+            "y": 0.35,
+            "z": 0.35
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      }
+    ],
+    "has_static_lights": true,
+    "static_light": {
+      "light_datas": [
+        {
+          "light_type": {
+            "name": "POINT_LIGHT",
+            "value": 0
+          },
+          "relative_transform": {
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "translation": {
+              "x": -8.56,
+              "y": 74.98,
+              "z": 109.34
+            },
+            "scale3_d": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "intensity": 72.0,
+          "attenuation_radius": 382.4,
+          "casts_shadows": false,
+          "light_color": {
+            "r": 255,
+            "g": 176,
+            "b": 105,
+            "a": 255
+          },
+          "source_radius": 8.0,
+          "soft_source_radius": 8.0,
+          "volumetric_scattering_intensity": 1.0,
+          "flickers_like_fire": true
+        }
+      ]
+    }
+  }
+}

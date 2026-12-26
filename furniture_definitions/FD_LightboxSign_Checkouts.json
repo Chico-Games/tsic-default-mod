@@ -4,12 +4,12 @@
   "class": "UFurnitureDefinition",
   "schema_version": 2,
   "properties": {
-    "display_name": "Checkouts Lightbox Sign",
+    "display_name": "Checkouts Sign",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Signs/Meshes/SM_LightboxSign_Hanging.SM_LightboxSign_Hanging",
+    "static_mesh": "/Game/Furniture/Signs/Durham/Meshes/SM_DurhamSign_Lightbox.SM_DurhamSign_Lightbox",
     "casts_shadow": false,
     "collision_profile_name": {
       "name": "NoCollision"
@@ -19,7 +19,7 @@
         "key": 0,
         "value": {
           "materials": [
-            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Checkouts.MI_Lightbox_Hanging_Checkouts"
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamLightbox_Checkouts.MI_DurhamLightbox_Checkouts"
           ]
         }
       }

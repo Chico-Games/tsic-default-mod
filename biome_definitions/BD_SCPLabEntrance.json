@@ -1,0 +1,58 @@
+{
+  "id": "BD_SCPLabEntrance",
+  "asset_path": "/Game/WorldGeneration/Biomes/SCPLabEntrance/BD_SCPLabEntrance",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.SCPLabEntrance",
+    "biome_tag": "Tile.Biome.SCPLabEntrance",
+    "elevator_style": "FD_Elevator_SCPLab_EV",
+    "display_name": "SCP Lab Entrance",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 0.9181,
+      "g": 0.7994,
+      "b": 0.5082,
+      "a": 1
+    },
+    "map_pattern": "FloorTiles",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.SCPLabEntrance.Up",
+        "Tile.Offset.Biome.SCPLabEntrance.Right",
+        "Tile.Offset.Biome.SCPLabEntrance.Down",
+        "Tile.Offset.Biome.SCPLabEntrance.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.SCPLabEntrance.Above",
+        "Tile.Offset.Biome.SCPLabEntrance.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_SCPBase_Floor",
+    "furniture_lsp": "LSP_SCPBase_Furniture",
+    "container_loot_table": "LSP_SCPBase_Container",
+    "layouts": [
+      "LYD_SCPLabEntrance_All",
+      "LYD_SCPLabEntrance_All_2",
+      "LYD_SCPLabEntrance_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.SCPBase",
+      "volume": 0.4,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

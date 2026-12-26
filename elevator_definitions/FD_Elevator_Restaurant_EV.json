@@ -1,0 +1,241 @@
+{
+  "id": "FD_Elevator_Restaurant_EV",
+  "asset_path": "/Game/Furniture/Elevators/Furniture/FD_Elevator_Restaurant_EV",
+  "class": "UElevatorDefinition",
+  "schema_version": 2,
+  "properties": {
+    "floor_offset": {
+      "x": 0,
+      "y": 0,
+      "z": -1000
+    },
+    "left_door_closed_transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": -27.5,
+        "y": 141.5,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "right_door_closed_transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 27.5,
+        "y": 141.5,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "left_door_open_offset": {
+      "x": -54,
+      "y": 0,
+      "z": 0
+    },
+    "right_door_open_offset": {
+      "x": 54,
+      "y": 0,
+      "z": 0
+    },
+    "doorway_volume_transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0,
+        "y": 145,
+        "z": 106
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "doorway_volume_extent": {
+      "x": 55,
+      "y": 10,
+      "z": 105
+    },
+    "interior_volume_transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0,
+        "y": 23,
+        "z": 127.5
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "interior_volume_extent": {
+      "x": 128,
+      "y": 108,
+      "z": 125
+    },
+    "call_sound": "Elevator.Call",
+    "blocked_sound": "Elevator.Blocked",
+    "door_open_sound": "Elevator.DoorOpen",
+    "door_close_sound": "Elevator.DoorClose",
+    "moving_sound": "Elevator.Moving",
+    "arrived_sound": "Elevator.Arrived",
+    "interaction_hold_time": 0,
+    "interaction_prompt_text": "Call Elevator",
+    "has_static_audio": false,
+    "has_toggled_on_audio": false,
+    "has_toggled_off_audio": false,
+    "has_static_lights": false,
+    "has_toggled_on_lights": false,
+    "has_toggled_off_lights": false,
+    "has_static_vfx": false,
+    "has_toggled_on_vfx": false,
+    "has_toggled_off_vfx": false,
+    "is_damageable": false,
+    "starting_health": 200,
+    "loot_dropped_on_death": [],
+    "deconstruction_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "is_draggable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "destruction_impulse_strength": 0,
+    "door_anim_duration": 0.800000011920929,
+    "door_timeout_duration": 8,
+    "boarding_close_delay": 0,
+    "drag_angular_damping": 1.25,
+    "drag_linear_damping": 5,
+    "drag_mass": 1,
+    "drag_max_angular_velocity": 90,
+    "drag_tier": 0,
+    "friction": 0.699999988079071,
+    "furniture_armour": 2,
+    "gameplay_tags": [],
+    "release_angular_damping": 0.05000000074505806,
+    "release_linear_damping": 0.009999999776482582,
+    "restitution": 0.30000001192092896,
+    "landing_left_door_closed_transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": -27.5,
+        "y": 147,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "landing_right_door_closed_transform": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 27.5,
+        "y": 147,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "shaft_segment_height": 250,
+    "solid_segments_below_upper_landing": 2,
+    "cable_anchor": {
+      "x": 0,
+      "y": 0,
+      "z": 80
+    },
+    "cab_cable_attach_z": 290,
+    "cab_light_location": {
+      "x": 0,
+      "y": 23,
+      "z": 200
+    },
+    "cab_light_lumens": 90,
+    "cab_light_radius": 400,
+    "travel_speed": 200,
+    "travel_accel_seconds": 1.0,
+    "static_mesh": "/Game/Furniture/Elevator/Biomes/Restaurant/SM_Lift_Restaurant_ShaftLanding.SM_Lift_Restaurant_ShaftLanding",
+    "cab_mesh": "/Game/Furniture/Elevator/Biomes/Restaurant/SM_Lift_Restaurant_Cab.SM_Lift_Restaurant_Cab",
+    "cab_door_mesh": "/Game/Furniture/Elevator/Biomes/Restaurant/SM_Lift_Restaurant_CabDoorLeaf.SM_Lift_Restaurant_CabDoorLeaf",
+    "landing_door_mesh": "/Game/Furniture/Elevator/Biomes/Restaurant/SM_Lift_Restaurant_LandingDoorLeaf.SM_Lift_Restaurant_LandingDoorLeaf",
+    "shaft_segment_mesh": "/Game/Furniture/Elevator/Biomes/Restaurant/SM_Lift_Restaurant_ShaftSegment_Windows.SM_Lift_Restaurant_ShaftSegment_Windows",
+    "shaft_solid_segment_mesh": "/Game/Furniture/Elevator/Biomes/Restaurant/SM_Lift_Restaurant_ShaftSegment_Solid.SM_Lift_Restaurant_ShaftSegment_Solid",
+    "shaft_landing_mesh": "/Game/Furniture/Elevator/Biomes/Restaurant/SM_Lift_Restaurant_ShaftLanding.SM_Lift_Restaurant_ShaftLanding",
+    "shaft_pit_mesh": "/Game/Furniture/SCPOffice/Elevator/SM_ScpLift_ShaftPit.SM_ScpLift_ShaftPit",
+    "shaft_head_mesh": "/Game/Furniture/Elevator/Biomes/Restaurant/SM_Lift_Restaurant_ShaftHead.SM_Lift_Restaurant_ShaftHead",
+    "cable_mesh": "/Game/Furniture/SCPOffice/Elevator/SM_ScpLift_Cables.SM_ScpLift_Cables",
+    "cab_light_color": {
+      "r": 1,
+      "g": 0.88,
+      "b": 0.72,
+      "a": 1
+    }
+  }
+}

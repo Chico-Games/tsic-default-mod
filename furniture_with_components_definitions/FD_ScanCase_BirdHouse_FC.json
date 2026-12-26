@@ -1,0 +1,138 @@
+{
+  "id": "FD_ScanCase_BirdHouse_FC",
+  "asset_path": "/Game/Furniture/ScanCases/Furniture/FD_ScanCase_BirdHouse_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "is_damageable": false,
+    "starting_health": 1000.0,
+    "furniture_armour": 4,
+    "deconstruction_tier": 0,
+    "blocking_collision_boxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 119.8
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": 0.0,
+          "roll": 0.0
+        },
+        "box_size": {
+          "x": 62.6,
+          "y": 44.5,
+          "z": 119.8
+        }
+      }
+    ],
+    "building_base": {
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "is_draggable": false,
+    "display_name": "Display Case: Bird House",
+    "description": "A locked Durham display case. Scan it to add the Bird House to your catalogue.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.CanBeRandom",
+      "Entity.RandomGeneration.FurnitureType.ScanCase",
+      "Entity.RandomGeneration.FurnitureType.ScanCase.Standard",
+      "Tile.Biome.Gardening"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/ScanCases/Meshes/SM_ScanCase_Medium.SM_ScanCase_Medium",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [
+      {
+        "key": 9,
+        "value": {
+          "materials": [
+            "/Game/Furniture/ScanCases/Materials/MI_ScanCase_BirdHouse.MI_ScanCase_BirdHouse"
+          ]
+        }
+      }
+    ],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 3000,
+    "scan_unlocks": "FD_BirdHouse_PS",
+    "display_case": {
+      "floor": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 45.0
+      },
+      "interior": {
+        "x": 118.0,
+        "y": 80.0,
+        "z": 146.0
+      },
+      "exhibit_yaw": 0.0
+    },
+    "has_static_lights": true,
+    "static_light": {
+      "light_datas": [
+        {
+          "light_type": {
+            "name": "POINT_LIGHT",
+            "value": 0
+          },
+          "relative_transform": {
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 1.0
+            },
+            "translation": {
+              "x": 0.0,
+              "y": 24.5,
+              "z": 186.0
+            },
+            "scale3_d": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "intensity": 70.0,
+          "attenuation_radius": 260.0,
+          "casts_shadows": false,
+          "light_color": {
+            "r": 255,
+            "g": 224,
+            "b": 178,
+            "a": 255
+          },
+          "source_radius": 6.0,
+          "soft_source_radius": 10.0,
+          "max_draw_distance": 1800.0,
+          "max_distance_fade_range": 400.0,
+          "volumetric_scattering_intensity": 0.0
+        }
+      ]
+    }
+  }
+}

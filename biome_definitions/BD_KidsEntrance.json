@@ -1,0 +1,58 @@
+{
+  "id": "BD_KidsEntrance",
+  "asset_path": "/Game/WorldGeneration/Biomes/KidsEntrance/BD_KidsEntrance",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.KidsEntrance",
+    "biome_tag": "Tile.Biome.KidsEntrance",
+    "elevator_style": "FD_Elevator_Kids_EV",
+    "display_name": "Kids Entrance",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 1.0,
+      "g": 0.6766,
+      "b": 0.8383,
+      "a": 1
+    },
+    "map_pattern": "Dots",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.KidsEntrance.Up",
+        "Tile.Offset.Biome.KidsEntrance.Right",
+        "Tile.Offset.Biome.KidsEntrance.Down",
+        "Tile.Offset.Biome.KidsEntrance.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.KidsEntrance.Above",
+        "Tile.Offset.Biome.KidsEntrance.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_Kids_Floor",
+    "furniture_lsp": "LSP_Kids_Furniture",
+    "container_loot_table": "LSP_Kids_Container",
+    "layouts": [
+      "LYD_KidsEntrance_All",
+      "LYD_KidsEntrance_All_2",
+      "LYD_KidsEntrance_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.StoreTone",
+      "volume": 0.3,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

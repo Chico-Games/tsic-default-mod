@@ -1,0 +1,403 @@
+{
+  "id": "FD_BoomerangClock_DF",
+  "asset_path": "/Game/Furniture/ShowFloor/Furniture/FD_BoomerangClock_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 30,
+    "furniture_armour": 1,
+    "destructible_collection": "/Game/MidcenturyCombo/Midcentury_VOL5/GeometryCollections/GCS_RetroClock_01a.GCS_RetroClock_01a",
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [],
+    "constructable_item_to_grant": "ID_BoomerangClock_CI",
+    "deconstruction_tier": 1,
+    "catalogue_type": "Decor",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 1
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 1
+      }
+    ],
+    "blocking_collision_boxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": -0.0,
+          "z": 23.45
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 64.46,
+          "y": 4.8,
+          "z": 31.73
+        }
+      }
+    ],
+    "effect_hitboxes": [],
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "construction_category_tag": "",
+    "is_draggable": true,
+    "drag_tier": 0,
+    "drag_mass": 1,
+    "friction": 0.699999988079071,
+    "restitution": 0.30000001192092896,
+    "drag_linear_damping": 5,
+    "drag_angular_damping": 1.25,
+    "drag_max_angular_velocity": 90,
+    "release_linear_damping": 0.009999999776482582,
+    "release_angular_damping": 0.05000000074505806,
+    "display_name": "Boomerang Clock",
+    "description": "A wall clock set in a walnut boomerang. It will not come back.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureCategory.LivingRoom",
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Medium",
+      "Tile.Biome.ShowFloor"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/FlatPack/SM_RetroClock_01a/SM_RetroClock_01a_FP.SM_RetroClock_01a_FP",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_RetroClock_01a/T_RetroClock_01a_FP_Pos.T_RetroClock_01a_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_RetroClock_01a/T_RetroClock_01a_FP_Rot.T_RetroClock_01a_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_RetroClock_01a/MI_RetroClock_01a_FP_0.MI_RetroClock_01a_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": -5.278
+      },
+      "box_width": 125.33,
+      "box_depth": 59.86,
+      "box_height": 7.21,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 142.0,
+      "screws": [
+        {
+          "seat": {
+            "x": 43.189,
+            "y": -0.41,
+            "z": 51.042
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 85.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.37,
+          "scale": 1.092694918314616,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 43.189,
+            "y": -0.41,
+            "z": -4.141
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -1.0
+          },
+          "start_frame": 89.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.37,
+          "scale": 1.092694918314616,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 47.636,
+            "y": -0.41,
+            "z": 51.197
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 90.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.37,
+          "scale": 1.092694918314616,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 47.636,
+            "y": -0.41,
+            "z": -4.296
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -1.0
+          },
+          "start_frame": 94.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.37,
+          "scale": 1.092694918314616,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 51.943,
+            "y": -0.41,
+            "z": 51.347
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 102.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.37,
+          "scale": 1.092694918314616,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 51.943,
+            "y": -0.41,
+            "z": -4.446
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -1.0
+          },
+          "start_frame": 106.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.37,
+          "scale": 1.092694918314616,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 18.879,
+            "y": -0.41,
+            "z": 48.579
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.37,
+          "scale": 1.092694918314616,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 18.879,
+            "y": -0.41,
+            "z": -1.677
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -1.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.37,
+          "scale": 1.092694918314616,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": 43.189,
+            "y": -0.41,
+            "z": 47.249
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 68.0,
+          "tap_frames": 10.0,
+          "scale": 1.092694918314616
+        },
+        {
+          "at": {
+            "x": 43.189,
+            "y": -0.41,
+            "z": -2.272
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": 1.0
+          },
+          "start_frame": 68.0,
+          "tap_frames": 10.0,
+          "scale": 1.092694918314616
+        },
+        {
+          "at": {
+            "x": 47.636,
+            "y": -0.41,
+            "z": 47.249
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 73.0,
+          "tap_frames": 10.0,
+          "scale": 1.092694918314616
+        },
+        {
+          "at": {
+            "x": 47.636,
+            "y": -0.41,
+            "z": -2.272
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": 1.0
+          },
+          "start_frame": 73.0,
+          "tap_frames": 10.0,
+          "scale": 1.092694918314616
+        },
+        {
+          "at": {
+            "x": 51.943,
+            "y": -0.41,
+            "z": 47.249
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 85.0,
+          "tap_frames": 10.0,
+          "scale": 1.092694918314616
+        },
+        {
+          "at": {
+            "x": 51.943,
+            "y": -0.41,
+            "z": -2.272
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": 1.0
+          },
+          "start_frame": 85.0,
+          "tap_frames": 10.0,
+          "scale": 1.092694918314616
+        },
+        {
+          "at": {
+            "x": 18.879,
+            "y": -0.41,
+            "z": 47.232
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 96.0,
+          "tap_frames": 10.0,
+          "scale": 1.092694918314616
+        },
+        {
+          "at": {
+            "x": 18.879,
+            "y": -0.41,
+            "z": 2.902
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": 1.0
+          },
+          "start_frame": 96.0,
+          "tap_frames": 10.0,
+          "scale": 1.092694918314616
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
+  }
+}

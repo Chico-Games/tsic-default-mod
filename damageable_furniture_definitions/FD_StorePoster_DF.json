@@ -15,7 +15,7 @@
     "scavenge_verb_text": "Tear Down",
     "starting_health": 60,
     "furniture_armour": 1,
-    "destructible_collection": "/Game/Furniture/StorePosters/GeometryCollections/GCS_StorePoster_Framed.GCS_StorePoster_Framed",
+    "destructible_collection": "/Game/Furniture/StorePosters/GeometryCollections/GCS_Poster_Swivel.GCS_Poster_Swivel",
     "destruction_impulse_strength": 0,
     "loot_dropped_on_death": [
       "LD_PosterLoot"
@@ -108,7 +108,7 @@
         "key": 1,
         "value": {
           "materials": [
-            "/Game/Furniture/StorePosters/Materials/MI_Poster_Warehouse.MI_Poster_Warehouse"
+            "/Game/Furniture/StorePosters/Materials/MI_Poster_Swivel.MI_Poster_Swivel"
           ]
         }
       }
@@ -120,8 +120,8 @@
       "position_texture": "/Game/Furniture/FlatPack/SM_StorePoster_Framed/T_StorePoster_Framed_FP_Pos.T_StorePoster_Framed_FP_Pos",
       "rotation_texture": "/Game/Furniture/FlatPack/SM_StorePoster_Framed/T_StorePoster_Framed_FP_Rot.T_StorePoster_Framed_FP_Rot",
       "assemble_materials": [
-        "/Game/Furniture/FlatPack/SM_StorePoster_Framed/MI_StorePoster_Framed_FP_0.MI_StorePoster_Framed_FP_0",
-        "/Game/Furniture/FlatPack/SM_StorePoster_Framed/MI_StorePoster_Framed_FP_1.MI_StorePoster_Framed_FP_1"
+        "/Game/Furniture/StorePosters/Materials/MI_PosterFrame_DarkWood_FP.MI_PosterFrame_DarkWood_FP",
+        "/Game/Furniture/StorePosters/Materials/MI_Poster_Swivel_FP.MI_Poster_Swivel_FP"
       ],
       "frames": 150,
       "frames_per_second": 30.0,

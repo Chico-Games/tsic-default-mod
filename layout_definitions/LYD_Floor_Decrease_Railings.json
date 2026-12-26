@@ -205,6 +205,21 @@
                 "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -295,10 +310,130 @@
                 "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 375.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.2,
           "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 525.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
         },
         "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
@@ -385,6 +520,81 @@
                 "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 675.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -430,6 +640,21 @@
                 "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -655,6 +880,21 @@
                 "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -745,10 +985,130 @@
                 "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 375.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.2,
           "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 525.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
         },
         "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
@@ -835,6 +1195,81 @@
                 "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 675.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 0,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Up",
+                "Tile.Offset.MazeOpening.Up"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -880,6 +1315,21 @@
                 "Tile.Offset.MazeOpening.Up"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -1105,6 +1555,21 @@
                 "Tile.Offset.MazeOpening.Right"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -1195,10 +1660,130 @@
                 "Tile.Offset.MazeOpening.Right"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": 375.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.2,
           "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": 525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
         },
         "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
@@ -1285,6 +1870,81 @@
                 "Tile.Offset.MazeOpening.Right"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": 675.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -1330,6 +1990,21 @@
                 "Tile.Offset.MazeOpening.Right"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -1555,6 +2230,21 @@
                 "Tile.Offset.MazeOpening.Right"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -1645,10 +2335,130 @@
                 "Tile.Offset.MazeOpening.Right"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": 375.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.2,
           "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": 525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
         },
         "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
@@ -1735,6 +2545,81 @@
                 "Tile.Offset.MazeOpening.Right"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": 675.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 8,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Right",
+                "Tile.Offset.MazeOpening.Right"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -1780,6 +2665,21 @@
                 "Tile.Offset.MazeOpening.Right"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -2005,6 +2905,21 @@
                 "Tile.Offset.MazeOpening.Down"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -2095,10 +3010,130 @@
                 "Tile.Offset.MazeOpening.Down"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -375.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.2,
           "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -525.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
         },
         "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
@@ -2185,6 +3220,81 @@
                 "Tile.Offset.MazeOpening.Down"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -675.0,
+            "y": -205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -2230,6 +3340,21 @@
                 "Tile.Offset.MazeOpening.Down"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -2455,6 +3580,21 @@
                 "Tile.Offset.MazeOpening.Down"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -2545,10 +3685,130 @@
                 "Tile.Offset.MazeOpening.Down"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -375.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.2,
           "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -525.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
         },
         "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
@@ -2635,6 +3895,81 @@
                 "Tile.Offset.MazeOpening.Down"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": -675.0,
+            "y": 205.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 17,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Down",
+                "Tile.Offset.MazeOpening.Down"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -2680,6 +4015,21 @@
                 "Tile.Offset.MazeOpening.Down"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -2905,6 +4255,21 @@
                 "Tile.Offset.MazeOpening.Left"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -2995,10 +4360,130 @@
                 "Tile.Offset.MazeOpening.Left"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": -375.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.2,
           "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
         },
         "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
@@ -3085,6 +4570,81 @@
                 "Tile.Offset.MazeOpening.Left"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": 205.0,
+            "y": -675.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -3130,6 +4690,21 @@
                 "Tile.Offset.MazeOpening.Left"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -3355,6 +4930,21 @@
                 "Tile.Offset.MazeOpening.Left"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -3445,10 +5035,130 @@
                 "Tile.Offset.MazeOpening.Left"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": -375.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
             }
           ],
           "spawn_chance_over": 0.2,
           "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": -525.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
         },
         "furniture_definition": "FD_Railing_Glass_DF",
         "transform": {
@@ -3535,6 +5245,81 @@
                 "Tile.Offset.MazeOpening.Left"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 0.2
+        },
+        "furniture_definition": "FD_Railing_Glass_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.7071067811865476,
+            "w": 0.7071067811865476
+          },
+          "translation": {
+            "x": -205.0,
+            "y": -675.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 3,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ALL_EXACT",
+                "value": 4
+              },
+              "tags": [
+                "Tile.Offset.Height.-1.Left",
+                "Tile.Offset.MazeOpening.Left"
+              ],
+              "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,
@@ -3580,6 +5365,21 @@
                 "Tile.Offset.MazeOpening.Left"
               ],
               "b_not": false
+            },
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": true
             }
           ],
           "spawn_chance_over": 0.0,

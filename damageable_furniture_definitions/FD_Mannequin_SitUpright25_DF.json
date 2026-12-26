@@ -1,0 +1,242 @@
+{
+  "id": "FD_Mannequin_SitUpright25_DF",
+  "asset_path": "/Game/Furniture/Mannequins/Furniture/FD_Mannequin_SitUpright25_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 86,
+    "furniture_armour": 1,
+    "destructible_collection": "/Game/Furniture/Mannequins/GeometryCollections/GCS_Mannequin_sit_upright_25.GCS_Mannequin_sit_upright_25",
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "constructable_item_to_grant": "ID_Mannequin_2_CI",
+    "deconstruction_tier": 1,
+    "build_cost": [
+      {
+        "key": "ID_PlasticScrap_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_PlasticSheet_CM",
+        "value": 1
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.15,
+          "y": 6.39,
+          "z": 76.47
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 16.01,
+          "y": 7.95,
+          "z": 13.3
+        }
+      },
+      {
+        "offset": {
+          "x": -0.03,
+          "y": 5.25,
+          "z": 107.07
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 6.56,
+          "y": 5.98,
+          "z": 13.3
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.01,
+          "y": 31.14,
+          "z": 12.21
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 30.04,
+          "y": 33.24,
+          "z": 14.24
+        }
+      },
+      {
+        "offset": {
+          "x": 0.01,
+          "y": 15.88,
+          "z": 36.69
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 27.85,
+          "y": 29.1,
+          "z": 14.24
+        }
+      },
+      {
+        "offset": {
+          "x": -0.0,
+          "y": 15.17,
+          "z": 61.17
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 41.17,
+          "y": 31.29,
+          "z": 14.24
+        }
+      },
+      {
+        "offset": {
+          "x": 0.1,
+          "y": 3.29,
+          "z": 85.65
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 38.74,
+          "y": 18.91,
+          "z": 14.24
+        }
+      },
+      {
+        "offset": {
+          "x": -0.16,
+          "y": 8.33,
+          "z": 110.13
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 24.58,
+          "y": 17.22,
+          "z": 14.24
+        }
+      }
+    ],
+    "effect_hitboxes": [],
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "construction_category_tag": "",
+    "is_draggable": true,
+    "drag_tier": 1,
+    "drag_mass": 1,
+    "friction": 0.699999988079071,
+    "restitution": 0.30000001192092896,
+    "drag_linear_damping": 5,
+    "drag_angular_damping": 1.25,
+    "drag_max_angular_velocity": 90,
+    "release_linear_damping": 0.009999999776482582,
+    "release_angular_damping": 0.05000000074505806,
+    "display_name": "Mannequin",
+    "description": "Store furniture.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureType.Mannequin",
+      "Entity.RandomGeneration.Materials.Wood",
+      "Tile.Biome.Restaurant",
+      "Tile.Biome.ShowFloor",
+      "Tile.Biome.Warehouse"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Mannequin_sit_upright_25/SM_Mannequin_sit_upright_25_FP.SM_Mannequin_sit_upright_25_FP",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Mannequin_sit_upright_25/T_Mannequin_sit_upright_25_FP_Pos.T_Mannequin_sit_upright_25_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Mannequin_sit_upright_25/T_Mannequin_sit_upright_25_FP_Rot.T_Mannequin_sit_upright_25_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Mannequin_sit_upright_25/MI_Mannequin_sit_upright_25_FP_0.MI_Mannequin_sit_upright_25_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": -0.002,
+        "y": 24.113,
+        "z": -0.029
+      },
+      "box_width": 48.56,
+      "box_depth": 38.32,
+      "box_height": 55.01,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 126.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    },
+    "scan_unlocks": "FD_Mannequin_2_DF"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BD_StaffRoomExit",
+  "asset_path": "/Game/WorldGeneration/Biomes/StaffRoomExit/BD_StaffRoomExit",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.StaffRoomExit",
+    "biome_tag": "Tile.Biome.StaffRoomExit",
+    "elevator_style": "FD_Elevator_StaffRoom_EV",
+    "display_name": "Staff Room Exit",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 0.479,
+      "g": 0.3971,
+      "b": 0.2909,
+      "a": 1
+    },
+    "map_pattern": "Hatch",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.StaffRoomExit.Up",
+        "Tile.Offset.Biome.StaffRoomExit.Right",
+        "Tile.Offset.Biome.StaffRoomExit.Down",
+        "Tile.Offset.Biome.StaffRoomExit.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.StaffRoomExit.Above",
+        "Tile.Offset.Biome.StaffRoomExit.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_StaffRoom_Floor",
+    "furniture_lsp": "LSP_StaffRoom_Furniture",
+    "container_loot_table": "LSP_StaffRoom_Container",
+    "layouts": [
+      "LYD_StaffRoomExit_All",
+      "LYD_StaffRoomExit_All_2",
+      "LYD_StaffRoomExit_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.BackOfHouse",
+      "volume": 0.3,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

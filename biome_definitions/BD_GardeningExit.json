@@ -1,0 +1,58 @@
+{
+  "id": "BD_GardeningExit",
+  "asset_path": "/Game/WorldGeneration/Biomes/GardeningExit/BD_GardeningExit",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.GardeningExit",
+    "biome_tag": "Tile.Biome.GardeningExit",
+    "elevator_style": "FD_Elevator_Gardening_EV",
+    "display_name": "Gardening Exit",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 0.0732,
+      "g": 0.4252,
+      "b": 0.2029,
+      "a": 1
+    },
+    "map_pattern": "Stipple",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.GardeningExit.Up",
+        "Tile.Offset.Biome.GardeningExit.Right",
+        "Tile.Offset.Biome.GardeningExit.Down",
+        "Tile.Offset.Biome.GardeningExit.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.GardeningExit.Above",
+        "Tile.Offset.Biome.GardeningExit.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_Gardening_Floor",
+    "furniture_lsp": "LSP_Gardening_Furniture",
+    "container_loot_table": "LSP_Gardening_Container",
+    "layouts": [
+      "LYD_GardeningExit_All",
+      "LYD_GardeningExit_All_2",
+      "LYD_GardeningExit_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.Gardening",
+      "volume": 0.3,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

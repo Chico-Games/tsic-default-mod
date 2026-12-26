@@ -1,0 +1,60 @@
+{
+  "id": "BD_ShowFloorExit",
+  "asset_path": "/Game/WorldGeneration/Biomes/ShowFloorExit/BD_ShowFloorExit",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.ShowFloorExit",
+    "biome_tag": "Tile.Biome.ShowFloorExit",
+    "elevator_style": "FD_Elevator_ShowFloor_EV",
+    "display_name": "Show Floor Exit",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 0.55,
+      "g": 0.231,
+      "b": 0.231,
+      "a": 1
+    },
+    "map_pattern": "Planks",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.ShowFloorExit.Up",
+        "Tile.Offset.Biome.ShowFloorExit.Right",
+        "Tile.Offset.Biome.ShowFloorExit.Down",
+        "Tile.Offset.Biome.ShowFloorExit.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.ShowFloorExit.Above",
+        "Tile.Offset.Biome.ShowFloorExit.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_ShowFloor_Floor",
+    "furniture_lsp": "LSP_ShowFloor_Furniture",
+    "container_loot_table": "LSP_ShowFloor_Container",
+    "layouts": [
+      "LYD_ShowFloorExit_All",
+      "LYD_ShowFloorExit_All_2",
+      "LYD_ShowFloorExit_All_3",
+      "LYD_ShowFloorExit_All_4",
+      "LYD_ShowFloorExit_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.StoreTone",
+      "volume": 0.3,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

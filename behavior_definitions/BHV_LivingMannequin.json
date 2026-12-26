@@ -138,7 +138,7 @@
                 "skill": "SKL_DestroyEntity",
                 "params": {
                   "Entity": "$Path.BlockingEntity",
-                  "Ability": "AI.LivingMannequin.Attack.Regular"
+                  "Ability": "AI.Brawl.Combo1"
                 }
               }
             ],
@@ -198,7 +198,7 @@
             "skill": "SKL_DestroyEntity",
             "params": {
               "Entity": "$Perception.Nuisance",
-              "Ability": "AI.LivingMannequin.Attack.Regular"
+              "Ability": "AI.Brawl.Combo1"
             }
           }
         ]

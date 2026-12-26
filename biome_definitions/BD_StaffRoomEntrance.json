@@ -1,0 +1,58 @@
+{
+  "id": "BD_StaffRoomEntrance",
+  "asset_path": "/Game/WorldGeneration/Biomes/StaffRoomEntrance/BD_StaffRoomEntrance",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.StaffRoomEntrance",
+    "biome_tag": "Tile.Biome.StaffRoomEntrance",
+    "elevator_style": "FD_Elevator_StaffRoom_EV",
+    "display_name": "Staff Room Entrance",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 0.929,
+      "g": 0.8471,
+      "b": 0.7409,
+      "a": 1
+    },
+    "map_pattern": "Hatch",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.StaffRoomEntrance.Up",
+        "Tile.Offset.Biome.StaffRoomEntrance.Right",
+        "Tile.Offset.Biome.StaffRoomEntrance.Down",
+        "Tile.Offset.Biome.StaffRoomEntrance.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.StaffRoomEntrance.Above",
+        "Tile.Offset.Biome.StaffRoomEntrance.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_StaffRoom_Floor",
+    "furniture_lsp": "LSP_StaffRoom_Furniture",
+    "container_loot_table": "LSP_StaffRoom_Container",
+    "layouts": [
+      "LYD_StaffRoomEntrance_All",
+      "LYD_StaffRoomEntrance_All_2",
+      "LYD_StaffRoomEntrance_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.BackOfHouse",
+      "volume": 0.3,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

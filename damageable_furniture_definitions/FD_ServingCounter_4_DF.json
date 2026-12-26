@@ -232,7 +232,9 @@
         "/Game/Furniture/FlatPack/SM_25_Mesh_025/MI_25_Mesh_025_FP_0.MI_25_Mesh_025_FP_0",
         "/Game/Furniture/FlatPack/SM_25_Mesh_025/MI_25_Mesh_025_FP_1.MI_25_Mesh_025_FP_1",
         "/Game/Furniture/FlatPack/SM_25_Mesh_025/MI_25_Mesh_025_FP_2.MI_25_Mesh_025_FP_2",
-        "/Game/Furniture/FlatPack/SM_25_Mesh_025/MI_25_Mesh_025_FP_3.MI_25_Mesh_025_FP_3"
+        "/Game/Furniture/FlatPack/SM_25_Mesh_025/MI_25_Mesh_025_FP_3.MI_25_Mesh_025_FP_3",
+        "/Game/Furniture/FlatPack/SM_25_Mesh_025/MI_25_Mesh_025_FP_4.MI_25_Mesh_025_FP_4",
+        "/Game/Furniture/FlatPack/SM_25_Mesh_025/MI_25_Mesh_025_FP_5.MI_25_Mesh_025_FP_5"
       ],
       "frames": 150,
       "frames_per_second": 30.0,
@@ -242,8 +244,8 @@
         "z": 0.0
       },
       "box_width": 114.64,
-      "box_depth": 85.59,
-      "box_height": 70.33,
+      "box_depth": 72.61,
+      "box_height": 33.3,
       "box_board": 0.8,
       "flap_frames": {
         "x": 1.0,
@@ -261,8 +263,80 @@
       "screws": [
         {
           "seat": {
-            "x": -52.62,
-            "y": 21.068,
+            "x": 56.073,
+            "y": 15.583,
+            "z": 9.342
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 66.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -56.041,
+            "y": 15.583,
+            "z": 9.342
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 70.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 56.073,
+            "y": -41.968,
+            "z": 7.265
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 67.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -56.041,
+            "y": -41.968,
+            "z": 7.265
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 71.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 0.049,
+            "y": -44.165,
             "z": 85.087
           },
           "out": {
@@ -270,7 +344,169 @@
             "y": -0.0,
             "z": 1.0
           },
-          "start_frame": 111.0,
+          "start_frame": 73.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -54.055,
+            "y": -44.165,
+            "z": 85.087
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 76.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 54.087,
+            "y": -44.165,
+            "z": 85.087
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 78.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 56.066,
+            "y": 18.343,
+            "z": 25.626
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 82.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -56.034,
+            "y": 18.343,
+            "z": 25.626
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 86.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 56.066,
+            "y": 20.836,
+            "z": 17.097
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 83.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -56.034,
+            "y": 20.836,
+            "z": 17.097
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 87.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 56.066,
+            "y": 15.809,
+            "z": 40.998
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 98.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -56.034,
+            "y": 15.809,
+            "z": 40.998
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 102.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -52.205,
+            "y": 11.996,
+            "z": 67.743
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 100.0,
           "drive_frames": 13.0,
           "fade_frames": 20.0,
           "length": 3.0,
@@ -279,16 +515,16 @@
         },
         {
           "seat": {
-            "x": 52.617,
-            "y": 21.068,
-            "z": 85.087
+            "x": 52.315,
+            "y": 11.996,
+            "z": 67.743
           },
           "out": {
             "x": 0.0,
             "y": -0.0,
             "z": 1.0
           },
-          "start_frame": 112.0,
+          "start_frame": 102.0,
           "drive_frames": 13.0,
           "fade_frames": 20.0,
           "length": 3.0,
@@ -297,16 +533,16 @@
         },
         {
           "seat": {
-            "x": -52.62,
-            "y": -42.14,
-            "z": 85.087
+            "x": -52.205,
+            "y": -39.76,
+            "z": 67.743
           },
           "out": {
             "x": 0.0,
             "y": -0.0,
             "z": 1.0
           },
-          "start_frame": 112.0,
+          "start_frame": 104.0,
           "drive_frames": 13.0,
           "fade_frames": 20.0,
           "length": 3.0,
@@ -315,24 +551,391 @@
         },
         {
           "seat": {
-            "x": 52.617,
-            "y": -42.14,
-            "z": 85.087
+            "x": 52.315,
+            "y": -39.76,
+            "z": 67.743
           },
           "out": {
             "x": 0.0,
             "y": -0.0,
             "z": 1.0
           },
-          "start_frame": 112.0,
+          "start_frame": 106.0,
           "drive_frames": 13.0,
           "fade_frames": 20.0,
           "length": 3.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 56.066,
+            "y": 16.186,
+            "z": 70.863
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 104.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -56.034,
+            "y": 16.186,
+            "z": 70.863
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 108.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 56.066,
+            "y": -41.968,
+            "z": 75.25
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 108.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -56.034,
+            "y": -41.968,
+            "z": 75.25
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 56.066,
+            "y": 15.091,
+            "z": 55.852
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 108.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -56.034,
+            "y": 15.091,
+            "z": 55.852
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
+          "scale": 1.0,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 56.073,
+            "y": 20.412,
+            "z": 80.867
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 4.0,
           "scale": 1.0,
           "turns": 4.0
         }
       ],
-      "dowels": [],
+      "dowels": [
+        {
+          "at": {
+            "x": 55.617,
+            "y": 15.583,
+            "z": 9.342
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 58.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -55.593,
+            "y": 15.583,
+            "z": 9.342
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 67.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 52.82,
+            "y": -41.968,
+            "z": 7.265
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 58.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -53.435,
+            "y": -41.968,
+            "z": 7.265
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 67.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 0.049,
+            "y": -44.165,
+            "z": 83.091
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 126.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -54.055,
+            "y": -44.165,
+            "z": 83.091
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 126.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 54.087,
+            "y": -44.165,
+            "z": 83.091
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 126.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 55.628,
+            "y": 18.343,
+            "z": 25.626
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 84.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -55.572,
+            "y": 18.343,
+            "z": 25.626
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 83.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 55.624,
+            "y": 20.836,
+            "z": 17.097
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 84.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -55.683,
+            "y": 20.836,
+            "z": 17.097
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 83.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 55.628,
+            "y": 15.809,
+            "z": 40.998
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 84.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -55.572,
+            "y": 15.809,
+            "z": 40.998
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 83.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 55.628,
+            "y": 16.186,
+            "z": 70.863
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 87.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": -55.572,
+            "y": 16.186,
+            "z": 70.863
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 87.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        },
+        {
+          "at": {
+            "x": 52.873,
+            "y": -41.968,
+            "z": 75.25
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 91.0,
+          "tap_frames": 10.0,
+          "scale": 1.0
+        }
+      ],
       "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
       "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
       "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",

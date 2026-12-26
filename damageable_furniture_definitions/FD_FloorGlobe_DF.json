@@ -1,0 +1,223 @@
+{
+  "id": "FD_FloorGlobe_DF",
+  "asset_path": "/Game/Furniture/ShowFloor/Furniture/FD_FloorGlobe_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 60,
+    "furniture_armour": 1,
+    "destructible_collection": "/Game/MidcenturyCombo/Midcentury_VOL5/GeometryCollections/GCS_Globe_01a.GCS_Globe_01a",
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [],
+    "constructable_item_to_grant": "ID_FloorGlobe_CI",
+    "deconstruction_tier": 1,
+    "catalogue_type": "Decor",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 1
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 42.24,
+          "y": 41.96,
+          "z": 20.28
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 39.79,
+          "y": 39.42,
+          "z": 16.28
+        }
+      },
+      {
+        "offset": {
+          "x": 42.49,
+          "y": 41.84,
+          "z": 60.83
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 29.92,
+          "y": 30.89,
+          "z": 16.28
+        }
+      },
+      {
+        "offset": {
+          "x": 42.13,
+          "y": 42.06,
+          "z": 101.39
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 25.04,
+          "y": 26.29,
+          "z": 16.28
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 42.09,
+          "y": 42.08,
+          "z": 20.28
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 45.09,
+          "y": 45.09,
+          "z": 23.28
+        }
+      },
+      {
+        "offset": {
+          "x": 42.09,
+          "y": 42.08,
+          "z": 60.83
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 45.08,
+          "y": 45.08,
+          "z": 23.28
+        }
+      },
+      {
+        "offset": {
+          "x": 42.09,
+          "y": 42.08,
+          "z": 101.39
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 45.08,
+          "y": 45.08,
+          "z": 23.28
+        }
+      }
+    ],
+    "effect_hitboxes": [],
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "construction_category_tag": "",
+    "is_draggable": true,
+    "drag_tier": 1,
+    "drag_mass": 1,
+    "friction": 0.699999988079071,
+    "restitution": 0.30000001192092896,
+    "drag_linear_damping": 5,
+    "drag_angular_damping": 1.25,
+    "drag_max_angular_velocity": 90,
+    "release_linear_damping": 0.009999999776482582,
+    "release_angular_damping": 0.05000000074505806,
+    "display_name": "Floor Globe",
+    "description": "A globe on four walnut legs. The store is not marked.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureCategory.Office",
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Medium",
+      "Tile.Biome.ShowFloor"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Globe_01a/SM_Globe_01a_FP.SM_Globe_01a_FP",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Globe_01a/T_Globe_01a_FP_Pos.T_Globe_01a_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Globe_01a/T_Globe_01a_FP_Rot.T_Globe_01a_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Globe_01a/MI_Globe_01a_FP_0.MI_Globe_01a_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 42.087,
+        "y": 42.08,
+        "z": -0.0
+      },
+      "box_width": 66.48,
+      "box_depth": 94.44,
+      "box_height": 59.09,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 115.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
+  }
+}

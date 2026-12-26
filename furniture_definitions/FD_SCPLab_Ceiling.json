@@ -1,0 +1,23 @@
+{
+  "id": "FD_SCPLab_Ceiling",
+  "asset_path": "/Game/Furniture/SCPLab/Furniture/FD_SCPLab_Ceiling",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "display_name": "Lab Ceiling",
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/SCPLab/Ceiling/SM_Ceiling_Lab_Moons.SM_Ceiling_Lab_Moons",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 10000,
+    "gameplay_tags": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "FD_LightboxSign_AisleWarehouse",
+  "asset_path": "/Game/Furniture/Signs/Furniture/FD_LightboxSign_AisleWarehouse",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "display_name": "Warehouse Department Sign",
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/Signs/Durham/Meshes/SM_DurhamSign_Board.SM_DurhamSign_Board",
+    "casts_shadow": false,
+    "collision_profile_name": {
+      "name": "NoCollision"
+    },
+    "random_material_overrides": [
+      {
+        "key": 2,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Beds.MI_DurhamBoard_Beds",
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Sofas.MI_DurhamBoard_Sofas",
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Lighting.MI_DurhamBoard_Lighting",
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Televisions.MI_DurhamBoard_Televisions",
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Kitchens.MI_DurhamBoard_Kitchens",
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Aisle.MI_DurhamBoard_Aisle"
+          ]
+        }
+      }
+    ],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 5000,
+    "gameplay_tags": []
+  }
+}

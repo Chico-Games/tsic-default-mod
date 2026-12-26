@@ -22,6 +22,148 @@
     ],
     "weighted_chance": 1000,
     "world_gen_priority": 1000,
+    "deaths": [
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Light_Back.AN_Death_Fab_Light_Back",
+        "hit_from": "Back",
+        "start_at": 0.27,
+        "ragdoll_at": 1.53,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Light_Front.AN_Death_Fab_Light_Front",
+        "hit_from": "Front",
+        "start_at": 0.2,
+        "ragdoll_at": 1.87,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Light_Left.AN_Death_Fab_Light_Left",
+        "hit_from": "Left",
+        "start_at": 0.2,
+        "ragdoll_at": 1.37,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Light_Right.AN_Death_Fab_Light_Right",
+        "hit_from": "Right",
+        "start_at": 0.27,
+        "ragdoll_at": 1.67,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Medium_Back.AN_Death_Fab_Medium_Back",
+        "hit_from": "Back",
+        "start_at": 0.53,
+        "ragdoll_at": 1.5,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Medium_Front.AN_Death_Fab_Medium_Front",
+        "hit_from": "Front",
+        "start_at": 0.57,
+        "ragdoll_at": 1.6,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Medium_Left.AN_Death_Fab_Medium_Left",
+        "hit_from": "Left",
+        "start_at": 0.53,
+        "ragdoll_at": 1.63,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Medium_Right.AN_Death_Fab_Medium_Right",
+        "hit_from": "Right",
+        "start_at": 0.57,
+        "ragdoll_at": 1.9,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Heavy_Back.AN_Death_Fab_Heavy_Back",
+        "hit_from": "Back",
+        "start_at": 0.9,
+        "ragdoll_at": 1.4,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Heavy_Front.AN_Death_Fab_Heavy_Front",
+        "hit_from": "Front",
+        "start_at": 0.83,
+        "ragdoll_at": 1.27,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Heavy_Left.AN_Death_Fab_Heavy_Left",
+        "hit_from": "Left",
+        "start_at": 0.87,
+        "ragdoll_at": 1.4,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Fab_Heavy_Right.AN_Death_Fab_Heavy_Right",
+        "hit_from": "Right",
+        "start_at": 0.87,
+        "ragdoll_at": 1.47,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Epic_Back_01.AN_Death_Epic_Back_01",
+        "hit_from": "Back",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Epic_Front_01.AN_Death_Epic_Front_01",
+        "hit_from": "Front",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Epic_Front_02.AN_Death_Epic_Front_02",
+        "hit_from": "Left",
+        "start_at": 0.0,
+        "ragdoll_at": 1.05,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Epic_Front_03.AN_Death_Epic_Front_03",
+        "hit_from": "Right",
+        "start_at": 0.0,
+        "ragdoll_at": 0.85,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Epic_Left_01.AN_Death_Epic_Left_01",
+        "hit_from": "Left",
+        "start_at": 0.0,
+        "ragdoll_at": 0.89,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Epic_Right_01.AN_Death_Epic_Right_01",
+        "hit_from": "Right",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Golem_01.AN_Death_Golem_01",
+        "hit_from": "Back",
+        "start_at": 0.0,
+        "ragdoll_at": 2.3,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Janitor/Animations/Deaths/AN_Death_Golem_02.AN_Death_Golem_02",
+        "hit_from": "Front",
+        "start_at": 0.0,
+        "ragdoll_at": 1.37,
+        "weight": 1.0
+      }
+    ],
     "ai_stack": "v2",
     "behavior": "BHV_Janitor",
     "wounded_tag": {
@@ -67,34 +209,6 @@
       }
     },
     "attacks": [
-      {
-        "id": "single",
-        "ability": "AI.Janitor.Attack.Melee",
-        "approach": "Standing",
-        "range": {
-          "min": 0,
-          "optimal_min": 0,
-          "optimal_max": 65,
-          "max": 85
-        },
-        "token_cost": 1,
-        "smashes_furniture": true,
-        "combat": {
-          "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
-          "parry_window": 0.2,
-          "heavy": false,
-          "hyper_armor": false,
-          "timing": {
-            "windup_rate": 1.0,
-            "swing_rate": 1.0,
-            "recovery_rate": 1.0
-          }
-        },
-        "weight": 0,
-        "max_angle": 35
-      },
       {
         "id": "acid_spit",
         "ability": "AI.Janitor.Attack.Acid.Ranged",
@@ -155,7 +269,8 @@
             "swing_rate": 1.0,
             "recovery_rate": 1.0
           }
-        }
+        },
+        "smashes_furniture": true
       },
       {
         "id": "mop_jab",

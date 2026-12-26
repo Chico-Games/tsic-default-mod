@@ -26,7 +26,17 @@
                 "Tile.Biome.Gardening",
                 "Tile.Biome.Restaurant",
                 "Tile.Biome.StaffRoom",
-                "Tile.Biome.WaterCooler"
+                "Tile.Biome.WaterCooler",
+                "Tile.Biome.ShowFloorEntrance",
+                "Tile.Biome.ShowFloorExit",
+                "Tile.Biome.KidsEntrance",
+                "Tile.Biome.KidsExit",
+                "Tile.Biome.GardeningEntrance",
+                "Tile.Biome.GardeningExit",
+                "Tile.Biome.RestaurantEntrance",
+                "Tile.Biome.RestaurantExit",
+                "Tile.Biome.StaffRoomEntrance",
+                "Tile.Biome.StaffRoomExit"
               ],
               "b_not": true
             },
@@ -87,7 +97,17 @@
                 "Tile.Biome.Gardening",
                 "Tile.Biome.Restaurant",
                 "Tile.Biome.StaffRoom",
-                "Tile.Biome.WaterCooler"
+                "Tile.Biome.WaterCooler",
+                "Tile.Biome.ShowFloorEntrance",
+                "Tile.Biome.ShowFloorExit",
+                "Tile.Biome.KidsEntrance",
+                "Tile.Biome.KidsExit",
+                "Tile.Biome.GardeningEntrance",
+                "Tile.Biome.GardeningExit",
+                "Tile.Biome.RestaurantEntrance",
+                "Tile.Biome.RestaurantExit",
+                "Tile.Biome.StaffRoomEntrance",
+                "Tile.Biome.StaffRoomExit"
               ],
               "b_not": true
             },
@@ -146,7 +166,17 @@
                 "Tile.Biome.Gardening",
                 "Tile.Biome.Restaurant",
                 "Tile.Biome.StaffRoom",
-                "Tile.Biome.WaterCooler"
+                "Tile.Biome.WaterCooler",
+                "Tile.Biome.ShowFloorEntrance",
+                "Tile.Biome.ShowFloorExit",
+                "Tile.Biome.KidsEntrance",
+                "Tile.Biome.KidsExit",
+                "Tile.Biome.GardeningEntrance",
+                "Tile.Biome.GardeningExit",
+                "Tile.Biome.RestaurantEntrance",
+                "Tile.Biome.RestaurantExit",
+                "Tile.Biome.StaffRoomEntrance",
+                "Tile.Biome.StaffRoomExit"
               ],
               "b_not": true
             },
@@ -205,7 +235,17 @@
                 "Tile.Biome.Gardening",
                 "Tile.Biome.Restaurant",
                 "Tile.Biome.StaffRoom",
-                "Tile.Biome.WaterCooler"
+                "Tile.Biome.WaterCooler",
+                "Tile.Biome.ShowFloorEntrance",
+                "Tile.Biome.ShowFloorExit",
+                "Tile.Biome.KidsEntrance",
+                "Tile.Biome.KidsExit",
+                "Tile.Biome.GardeningEntrance",
+                "Tile.Biome.GardeningExit",
+                "Tile.Biome.RestaurantEntrance",
+                "Tile.Biome.RestaurantExit",
+                "Tile.Biome.StaffRoomEntrance",
+                "Tile.Biome.StaffRoomExit"
               ],
               "b_not": true
             },
@@ -259,7 +299,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.ShowFloor"
+                "Tile.Biome.ShowFloor",
+                "Tile.Biome.ShowFloorEntrance",
+                "Tile.Biome.ShowFloorExit"
               ],
               "b_not": false
             }
@@ -303,7 +345,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Kids"
+                "Tile.Biome.Kids",
+                "Tile.Biome.KidsEntrance",
+                "Tile.Biome.KidsExit"
               ],
               "b_not": false
             }
@@ -347,7 +391,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Gardening"
+                "Tile.Biome.Gardening",
+                "Tile.Biome.GardeningEntrance",
+                "Tile.Biome.GardeningExit"
               ],
               "b_not": false
             }
@@ -391,7 +437,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Restaurant"
+                "Tile.Biome.Restaurant",
+                "Tile.Biome.RestaurantEntrance",
+                "Tile.Biome.RestaurantExit"
               ],
               "b_not": false
             }
@@ -436,7 +484,9 @@
               },
               "tags": [
                 "Tile.Biome.StaffRoom",
-                "Tile.Biome.WaterCooler"
+                "Tile.Biome.WaterCooler",
+                "Tile.Biome.StaffRoomEntrance",
+                "Tile.Biome.StaffRoomExit"
               ],
               "b_not": false
             }
@@ -456,882 +506,6 @@
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.ShowFloor"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.ShowFloor"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": -0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 19.9,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.ShowFloor"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.ShowFloor"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 5.2,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Kids"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Kids"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": -0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 19.9,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Kids"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Kids"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 5.2,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Gardening"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Gardening"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": -0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 19.9,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Gardening"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Gardening"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 5.2,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Restaurant"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Restaurant"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": -0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 19.9,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Restaurant"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Restaurant"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 5.2,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Bathroom"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Bathroom"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": -0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 19.9,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Bathroom"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.Bathroom"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 5.2,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.SCPBase"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.SCPBase"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": -0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 19.9,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.ScanPoster"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.SCPBase"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.SCPBase"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.05
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 5.2,
-            "y": 150.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.ShowFloor"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Difficulty.Easy"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.25
-        },
-        "furniture_definition": "FD_ScanPoster_CraftingTableTierOne_DF",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": -0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 19.9,
-            "y": 60.0,
-            "z": 125.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Biome.ShowFloor"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Difficulty.Easy"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 0.25
-        },
-        "furniture_definition": "FD_ScanPoster_CraftingTableTierOne_DF",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.70710678,
-            "w": 0.70710678
-          },
-          "translation": {
-            "x": 5.2,
-            "y": 60.0,
-            "z": 125.0
           },
           "scale3_d": {
             "x": 1.0,

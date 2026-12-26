@@ -1,0 +1,491 @@
+{
+  "id": "FD_SCP_CubicleCorner_DF",
+  "asset_path": "/Game/Furniture/SCPOffice/Furniture/FD_SCP_CubicleCorner_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 70,
+    "furniture_armour": 1,
+    "destructible_collection": "/Game/Furniture/SCPOffice/GeometryCollections/GCS_SCP_CubicleCorner.GCS_SCP_CubicleCorner",
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [],
+    "constructable_item_to_grant": "ID_SCP_CubicleCorner_CI",
+    "deconstruction_tier": 1,
+    "catalogue_type": "Fixtures",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_UpholsteryFabric_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_ScrapMetal_CM",
+        "value": 1
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 2
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 80.35
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 42.84,
+          "y": 42.84,
+          "z": 67.49
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 80.35
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 53.0,
+          "y": 53.0,
+          "z": 82.35
+        }
+      }
+    ],
+    "effect_hitboxes": [],
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "construction_category_tag": "",
+    "is_draggable": true,
+    "drag_tier": 1,
+    "drag_mass": 1,
+    "friction": 0.699999988079071,
+    "restitution": 0.30000001192092896,
+    "drag_linear_damping": 5,
+    "drag_angular_damping": 1.25,
+    "drag_max_angular_velocity": 90,
+    "release_linear_damping": 0.009999999776482582,
+    "release_angular_damping": 0.05000000074505806,
+    "display_name": "Cubicle Corner",
+    "description": "Two fabric screens and the feeling of an office.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureCategory.Office",
+      "Entity.RandomGeneration.Materials.Fabric",
+      "Entity.RandomGeneration.Size.Large",
+      "Tile.Biome.SCPOffice"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/FlatPack/SM_SCP_CubicleCorner/SM_SCP_CubicleCorner_FP.SM_SCP_CubicleCorner_FP",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_SCP_CubicleCorner/T_SCP_CubicleCorner_FP_Pos.T_SCP_CubicleCorner_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_SCP_CubicleCorner/T_SCP_CubicleCorner_FP_Rot.T_SCP_CubicleCorner_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_SCP_CubicleCorner/MI_SCP_CubicleCorner_FP_0.MI_SCP_CubicleCorner_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": 0.0
+      },
+      "box_width": 163.07,
+      "box_depth": 102.4,
+      "box_height": 12.8,
+      "box_board": 0.86,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 142.0,
+      "screws": [
+        {
+          "seat": {
+            "x": -49.25,
+            "y": -50.95,
+            "z": 2.0
+          },
+          "out": {
+            "x": 0.0,
+            "y": -1.0,
+            "z": 0.0
+          },
+          "start_frame": 59.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.71,
+          "scale": 1.428177727593316,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -49.25,
+            "y": 50.95,
+            "z": 2.0
+          },
+          "out": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "start_frame": 63.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.71,
+          "scale": 1.428177727593316,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 50.95,
+            "y": 49.25,
+            "z": 2.0
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 65.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.71,
+          "scale": 1.428177727593316,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -50.95,
+            "y": 49.25,
+            "z": 2.0
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 69.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.71,
+          "scale": 1.428177727593316,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -48.85,
+            "y": 48.85,
+            "z": -0.0
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -1.0
+          },
+          "start_frame": 82.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.71,
+          "scale": 1.428177727593316,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -49.25,
+            "y": -49.75,
+            "z": -0.0
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": -1.0
+          },
+          "start_frame": 99.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.71,
+          "scale": 1.428177727593316,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -49.25,
+            "y": -50.95,
+            "z": 159.0
+          },
+          "out": {
+            "x": 0.0,
+            "y": -1.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.71,
+          "scale": 1.428177727593316,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -49.25,
+            "y": 50.95,
+            "z": 159.0
+          },
+          "out": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.71,
+          "scale": 1.428177727593316,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 50.95,
+            "y": 49.25,
+            "z": 159.0
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.71,
+          "scale": 1.428177727593316,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -50.95,
+            "y": 49.25,
+            "z": 159.0
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 5.71,
+          "scale": 1.428177727593316,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": -49.25,
+            "y": -50.65,
+            "z": 2.0
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 1.0,
+            "z": -0.0
+          },
+          "start_frame": 90.0,
+          "tap_frames": 10.0,
+          "scale": 1.428177727593316
+        },
+        {
+          "at": {
+            "x": -49.25,
+            "y": 49.15,
+            "z": 2.0
+          },
+          "axis": {
+            "x": -0.0,
+            "y": -1.0,
+            "z": -0.0
+          },
+          "start_frame": 73.0,
+          "tap_frames": 10.0,
+          "scale": 1.428177727593316
+        },
+        {
+          "at": {
+            "x": 50.65,
+            "y": 49.25,
+            "z": 2.0
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 80.0,
+          "tap_frames": 10.0,
+          "scale": 1.428177727593316
+        },
+        {
+          "at": {
+            "x": -49.15,
+            "y": 49.25,
+            "z": 2.0
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 73.0,
+          "tap_frames": 10.0,
+          "scale": 1.428177727593316
+        },
+        {
+          "at": {
+            "x": -48.85,
+            "y": 48.85,
+            "z": 0.1
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": 1.0
+          },
+          "start_frame": 61.0,
+          "tap_frames": 10.0,
+          "scale": 1.428177727593316
+        },
+        {
+          "at": {
+            "x": -49.25,
+            "y": -49.75,
+            "z": 0.1
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": 1.0
+          },
+          "start_frame": 78.0,
+          "tap_frames": 10.0,
+          "scale": 1.428177727593316
+        },
+        {
+          "at": {
+            "x": -49.25,
+            "y": -50.65,
+            "z": 159.0
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 1.0,
+            "z": -0.0
+          },
+          "start_frame": 104.0,
+          "tap_frames": 10.0,
+          "scale": 1.428177727593316
+        },
+        {
+          "at": {
+            "x": -49.25,
+            "y": 49.15,
+            "z": 159.0
+          },
+          "axis": {
+            "x": -0.0,
+            "y": -1.0,
+            "z": -0.0
+          },
+          "start_frame": 104.0,
+          "tap_frames": 10.0,
+          "scale": 1.428177727593316
+        },
+        {
+          "at": {
+            "x": 50.65,
+            "y": 49.25,
+            "z": 159.0
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 104.0,
+          "tap_frames": 10.0,
+          "scale": 1.428177727593316
+        },
+        {
+          "at": {
+            "x": -49.15,
+            "y": 49.25,
+            "z": 159.0
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 104.0,
+          "tap_frames": 10.0,
+          "scale": 1.428177727593316
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
+  }
+}

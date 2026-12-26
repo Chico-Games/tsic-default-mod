@@ -1019,20 +1019,9 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": 4,
+          "seed_offset": 5,
           "search_queries": [],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Offset.MazeOpening.Left"
-              ],
-              "b_not": false
-            }
-          ],
+          "tile_requirements": [],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
@@ -1040,12 +1029,12 @@
           "rotation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
+            "z": 0.707107,
+            "w": -0.707107
           },
           "translation": {
-            "x": 520.0,
-            "y": -420.0,
+            "x": -540.0,
+            "y": -360.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -1054,7 +1043,7 @@
             "z": 1.0
           }
         },
-        "layout_definition": "LYD_ScanSign_Spot"
+        "layout_definition": "LYD_ScanCase_Spot"
       },
       {
         "layout_actor_type": {
@@ -1063,64 +1052,9 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": 3,
+          "seed_offset": 6,
           "search_queries": [],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Offset.MazeOpening.Right"
-              ],
-              "b_not": false
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": 280.0,
-            "y": 320.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanSign_Spot"
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 1,
-          "search_queries": [],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Offset.MazeOpening.Up"
-              ],
-              "b_not": false
-            }
-          ],
+          "tile_requirements": [],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
@@ -1132,8 +1066,8 @@
             "w": 0.707107
           },
           "translation": {
-            "x": 250.0,
-            "y": 360.0,
+            "x": 290.0,
+            "y": 230.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -1142,106 +1076,7 @@
             "z": 1.0
           }
         },
-        "layout_definition": "LYD_ScanSign_Spot"
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "layout_definition": "LYD_Mannequin_FloorSpot",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.173648,
-            "w": -0.984808
-          },
-          "translation": {
-            "x": -505.0,
-            "y": -455.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "layout_definition": "LYD_Mannequin_FloorSpot",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.382683,
-            "w": 0.92388
-          },
-          "translation": {
-            "x": -195.0,
-            "y": 265.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "layout_definition": "LYD_Mannequin_FloorSpot",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.300706,
-            "w": 0.953717
-          },
-          "translation": {
-            "x": 265.0,
-            "y": 195.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
+        "layout_definition": "LYD_ScanCase_Spot"
       }
     ],
     "weighted_chance": 1000,

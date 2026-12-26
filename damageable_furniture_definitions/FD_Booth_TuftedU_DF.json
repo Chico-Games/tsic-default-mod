@@ -1,0 +1,423 @@
+{
+  "id": "FD_Booth_TuftedU_DF",
+  "asset_path": "/Game/Furniture/Cafe/Furniture/FD_Booth_TuftedU_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 200,
+    "furniture_armour": 2,
+    "destructible_collection": "/Game/Furniture/Cafe/GeometryCollections/GCS_Booth_TuftedU.GCS_Booth_TuftedU",
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_BigSofaLoot"
+    ],
+    "constructable_item_to_grant": "ID_Booth_TuftedU_CI",
+    "deconstruction_tier": 1,
+    "catalogue_type": "Seating",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 3
+      },
+      {
+        "key": "ID_UpholsteryFabric_CM",
+        "value": 3
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -159.91,
+          "y": 2.62,
+          "z": 35.0
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.97,
+          "y": 140.95,
+          "z": 23.0
+        }
+      },
+      {
+        "offset": {
+          "x": -159.91,
+          "y": 4.15,
+          "z": 88.09
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.97,
+          "y": 141.42,
+          "z": 24.09
+        }
+      },
+      {
+        "offset": {
+          "x": -79.97,
+          "y": 2.48,
+          "z": 35.0
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.97,
+          "y": 141.06,
+          "z": 23.0
+        }
+      },
+      {
+        "offset": {
+          "x": -79.97,
+          "y": -125.92,
+          "z": 88.09
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.97,
+          "y": 11.78,
+          "z": 24.09
+        }
+      },
+      {
+        "offset": {
+          "x": -0.03,
+          "y": -88.0,
+          "z": 35.0
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.97,
+          "y": 50.6,
+          "z": 23.0
+        }
+      },
+      {
+        "offset": {
+          "x": -0.03,
+          "y": -126.15,
+          "z": 88.09
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.97,
+          "y": 11.58,
+          "z": 24.09
+        }
+      },
+      {
+        "offset": {
+          "x": 79.91,
+          "y": 2.26,
+          "z": 35.0
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.97,
+          "y": 141.22,
+          "z": 23.0
+        }
+      },
+      {
+        "offset": {
+          "x": 79.91,
+          "y": -126.18,
+          "z": 88.09
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.97,
+          "y": 11.58,
+          "z": 24.09
+        }
+      },
+      {
+        "offset": {
+          "x": 159.85,
+          "y": 2.24,
+          "z": 35.0
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.97,
+          "y": 141.23,
+          "z": 23.0
+        }
+      },
+      {
+        "offset": {
+          "x": 159.85,
+          "y": 3.83,
+          "z": 88.09
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.97,
+          "y": 141.61,
+          "z": 24.09
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.03,
+          "y": 2.29,
+          "z": 60.59
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 202.85,
+          "y": 148.28,
+          "z": 60.59
+        }
+      }
+    ],
+    "effect_hitboxes": [],
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "construction_category_tag": "",
+    "upgrade_recipe": "RD_BigSofa_CN",
+    "is_draggable": true,
+    "drag_tier": 2,
+    "drag_mass": 1,
+    "friction": 0.699999988079071,
+    "restitution": 0.30000001192092896,
+    "drag_linear_damping": 5,
+    "drag_angular_damping": 1.25,
+    "drag_max_angular_velocity": 90,
+    "release_linear_damping": 0.009999999776482582,
+    "release_angular_damping": 0.05000000074505806,
+    "display_name": "Tufted Booth Lounge",
+    "description": "Buttoned seating on three sides, with room for a table in the middle.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureCategory.Cafeteria",
+      "Entity.RandomGeneration.FurnitureType.Sofa",
+      "Entity.RandomGeneration.Materials.Fabric",
+      "Entity.RandomGeneration.Materials.Wood",
+      "Tile.Biome.Restaurant"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Booth_TuftedU/SM_Booth_TuftedU_FP.SM_Booth_TuftedU_FP",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [
+      {
+        "local_transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.866025,
+            "w": -0.5
+          },
+          "translation": {
+            "x": -159.9,
+            "y": 125.6,
+            "z": 66.4
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "weight": 1000
+      },
+      {
+        "local_transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.382683,
+            "w": 0.92388
+          },
+          "translation": {
+            "x": -80.0,
+            "y": -55.4,
+            "z": 66.4
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "weight": 1000
+      },
+      {
+        "local_transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.130526,
+            "w": -0.991445
+          },
+          "translation": {
+            "x": -0.0,
+            "y": -55.4,
+            "z": 66.4
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "weight": 1000
+      },
+      {
+        "local_transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.130526,
+            "w": -0.991445
+          },
+          "translation": {
+            "x": 79.9,
+            "y": -55.4,
+            "z": 66.4
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "weight": 1000
+      },
+      {
+        "local_transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.866025,
+            "w": -0.5
+          },
+          "translation": {
+            "x": 159.9,
+            "y": 125.5,
+            "z": 66.4
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "weight": 1000
+      }
+    ],
+    "weighted_chance": 1000,
+    "world_gen_priority": 6000,
+    "loot_position_rolls": 1,
+    "loot_position_chance": 0.2,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Booth_TuftedU/T_Booth_TuftedU_FP_Pos.T_Booth_TuftedU_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Booth_TuftedU/T_Booth_TuftedU_FP_Rot.T_Booth_TuftedU_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Booth_TuftedU/MI_Booth_TuftedU_FP_0.MI_Booth_TuftedU_FP_0",
+        "/Game/Furniture/FlatPack/SM_Booth_TuftedU/MI_Booth_TuftedU_FP_1.MI_Booth_TuftedU_FP_1",
+        "/Game/Furniture/FlatPack/SM_Booth_TuftedU/MI_Booth_TuftedU_FP_2.MI_Booth_TuftedU_FP_2",
+        "/Game/Furniture/FlatPack/SM_Booth_TuftedU/MI_Booth_TuftedU_FP_3.MI_Booth_TuftedU_FP_3"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": -0.027,
+        "y": 2.292,
+        "z": -0.0
+      },
+      "box_width": 183.34,
+      "box_depth": 111.61,
+      "box_height": 50.89,
+      "box_board": 2.13,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 127.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
+  }
+}

@@ -1625,12 +1625,12 @@
           "rotation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
+            "z": 1.0,
+            "w": 0.0
           },
           "translation": {
-            "x": 300.0,
-            "y": -300.0,
+            "x": -340.0,
+            "y": -290.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -1639,7 +1639,7 @@
             "z": 1.0
           }
         },
-        "layout_definition": "LYD_ScanSign_Spot"
+        "layout_definition": "LYD_ScanCase_SpotLarge"
       },
       {
         "layout_actor_type": {
@@ -1662,8 +1662,8 @@
             "w": 1.0
           },
           "translation": {
-            "x": -300.0,
-            "y": 340.0,
+            "x": -380.0,
+            "y": 240.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -1672,7 +1672,7 @@
             "z": 1.0
           }
         },
-        "layout_definition": "LYD_ScanSign_Spot"
+        "layout_definition": "LYD_ScanCase_Spot"
       },
       {
         "layout_actor_type": {
@@ -1681,13 +1681,12 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": -1,
+          "seed_offset": 7,
           "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "layout_definition": "LYD_Mannequin_FloorSpot",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -1696,8 +1695,8 @@
             "w": -0.707107
           },
           "translation": {
-            "x": -575.0,
-            "y": 5.0,
+            "x": 400.0,
+            "y": 260.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -1705,73 +1704,8 @@
             "y": 1.0,
             "z": 1.0
           }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
         },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "layout_definition": "LYD_Mannequin_FloorSpot",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.866025,
-            "w": 0.5
-          },
-          "translation": {
-            "x": -295.0,
-            "y": -315.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "layout_definition": "LYD_Mannequin_FloorSpot",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.843391,
-            "w": 0.5373
-          },
-          "translation": {
-            "x": 525.0,
-            "y": -325.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
+        "layout_definition": "LYD_ScanCase_Spot"
       }
     ],
     "weighted_chance": 1000,

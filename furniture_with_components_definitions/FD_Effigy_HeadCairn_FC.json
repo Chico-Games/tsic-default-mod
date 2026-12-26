@@ -1,0 +1,299 @@
+{
+  "id": "FD_Effigy_HeadCairn_FC",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_HeadCairn_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_HeadCairn.SM_Effigy_HeadCairn",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 110,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Head Cairn",
+    "description": "Someone marked the way with these. It does not say the way to what.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.49,
+          "y": 1.77,
+          "z": 10.72
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 39.13,
+          "y": 40.53,
+          "z": 15.0
+        }
+      },
+      {
+        "offset": {
+          "x": 0.3,
+          "y": 2.16,
+          "z": 40.71
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 26.25,
+          "y": 28.13,
+          "z": 15.0
+        }
+      },
+      {
+        "offset": {
+          "x": 2.53,
+          "y": -4.84,
+          "z": 70.71
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 8.46,
+          "y": 14.31,
+          "z": 15.0
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.82,
+          "y": 2.47,
+          "z": 10.72
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 31.83,
+          "y": 31.45,
+          "z": 11.0
+        }
+      },
+      {
+        "offset": {
+          "x": -0.36,
+          "y": -1.26,
+          "z": 40.71
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 18.35,
+          "y": 18.24,
+          "z": 11.0
+        }
+      },
+      {
+        "offset": {
+          "x": 2.51,
+          "y": -6.66,
+          "z": 70.71
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 6.02,
+          "y": 7.98,
+          "z": 11.0
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Medium"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_HeadCairn.GCS_Effigy_HeadCairn",
+    "has_static_v_f_x": true,
+    "static_v_f_x": {
+      "v_f_x_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0.0,
+          "y": -2.25,
+          "z": 85.7
+        },
+        "scale3_d": {
+          "x": 0.35,
+          "y": 0.35,
+          "z": 0.35
+        }
+      },
+      "b_attach_to_entity": true,
+      "attach_socket_name": "None",
+      "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+    },
+    "additional_static_v_f_x": [
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": 38.53,
+            "y": -13.98,
+            "z": 15.2
+          },
+          "scale3_d": {
+            "x": 0.35,
+            "y": 0.35,
+            "z": 0.35
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": -31.41,
+            "y": -25.65,
+            "z": 15.18
+          },
+          "scale3_d": {
+            "x": 0.35,
+            "y": 0.35,
+            "z": 0.35
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": -3.57,
+            "y": 41.21,
+            "z": 15.2
+          },
+          "scale3_d": {
+            "x": 0.35,
+            "y": 0.35,
+            "z": 0.35
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      }
+    ],
+    "has_static_lights": true,
+    "static_light": {
+      "light_datas": [
+        {
+          "light_type": {
+            "name": "POINT_LIGHT",
+            "value": 0
+          },
+          "relative_transform": {
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "translation": {
+              "x": 0.89,
+              "y": 55.21,
+              "z": 46.82
+            },
+            "scale3_d": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "intensity": 63.0,
+          "attenuation_radius": 369.8,
+          "casts_shadows": false,
+          "light_color": {
+            "r": 255,
+            "g": 176,
+            "b": 105,
+            "a": 255
+          },
+          "source_radius": 8.0,
+          "soft_source_radius": 8.0,
+          "volumetric_scattering_intensity": 1.0,
+          "flickers_like_fire": true
+        }
+      ]
+    }
+  }
+}

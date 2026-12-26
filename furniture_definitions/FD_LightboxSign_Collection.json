@@ -1,0 +1,32 @@
+{
+  "id": "FD_LightboxSign_Collection",
+  "asset_path": "/Game/Furniture/Signs/Furniture/FD_LightboxSign_Collection",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "display_name": "Collection Sign",
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/Signs/Durham/Meshes/SM_DurhamSign_Lightbox.SM_DurhamSign_Lightbox",
+    "casts_shadow": false,
+    "collision_profile_name": {
+      "name": "NoCollision"
+    },
+    "random_material_overrides": [
+      {
+        "key": 0,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamLightbox_Collection.MI_DurhamLightbox_Collection"
+          ]
+        }
+      }
+    ],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 5000,
+    "gameplay_tags": []
+  }
+}

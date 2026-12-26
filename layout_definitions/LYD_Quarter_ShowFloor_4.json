@@ -335,29 +335,17 @@
       },
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
           "seed_offset": 1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.Sign.Floor"
-              ],
-              "b_not": false
-            }
-          ],
+          "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "layout_definition": "LYD_TableChairs",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -375,33 +363,22 @@
             "y": 1.0,
             "z": 1.0
           }
-        }
+        },
+        "layout_definition": "LYD_FloorSign_Spot"
       },
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
           "seed_offset": 1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.Sign.Floor"
-              ],
-              "b_not": false
-            }
-          ],
+          "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "layout_definition": "LYD_TableChairs",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -419,33 +396,22 @@
             "y": 1.0,
             "z": 1.0
           }
-        }
+        },
+        "layout_definition": "LYD_FloorSign_Spot"
       },
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
           "seed_offset": 1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.Sign.Floor"
-              ],
-              "b_not": false
-            }
-          ],
+          "search_queries": [],
           "tile_requirements": [],
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "layout_definition": "LYD_TableChairs",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -463,7 +429,8 @@
             "y": 1.0,
             "z": 1.0
           }
-        }
+        },
+        "layout_definition": "LYD_FloorSign_Spot"
       },
       {
         "layout_actor_type": {

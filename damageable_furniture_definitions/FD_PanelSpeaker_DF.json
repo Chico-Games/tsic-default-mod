@@ -1,0 +1,223 @@
+{
+  "id": "FD_PanelSpeaker_DF",
+  "asset_path": "/Game/Furniture/ShowFloor/Furniture/FD_PanelSpeaker_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 70,
+    "furniture_armour": 1,
+    "destructible_collection": "/Game/MidcenturyCombo/Midcentury_VOL4/GeometryCollections/GCS_Speakerset_01a.GCS_Speakerset_01a",
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [],
+    "constructable_item_to_grant": "ID_PanelSpeaker_CI",
+    "deconstruction_tier": 1,
+    "catalogue_type": "Decor",
+    "scan_level": 1,
+    "build_cost": [
+      {
+        "key": "ID_SawnPlank_CM",
+        "value": 1
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 2
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 35.22,
+          "y": 41.98,
+          "z": 20.15
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 31.04,
+          "y": 31.38,
+          "z": 16.16
+        }
+      },
+      {
+        "offset": {
+          "x": 35.33,
+          "y": 41.59,
+          "z": 60.48
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 28.55,
+          "y": 21.71,
+          "z": 16.16
+        }
+      },
+      {
+        "offset": {
+          "x": 35.12,
+          "y": 41.5,
+          "z": 100.8
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 27.55,
+          "y": 19.17,
+          "z": 16.16
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 35.27,
+          "y": 42.06,
+          "z": 20.15
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 38.27,
+          "y": 45.06,
+          "z": 23.16
+        }
+      },
+      {
+        "offset": {
+          "x": 35.27,
+          "y": 42.08,
+          "z": 60.48
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 38.27,
+          "y": 34.24,
+          "z": 23.16
+        }
+      },
+      {
+        "offset": {
+          "x": 35.27,
+          "y": 41.98,
+          "z": 100.8
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 38.27,
+          "y": 33.62,
+          "z": 23.16
+        }
+      }
+    ],
+    "effect_hitboxes": [],
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "construction_category_tag": "",
+    "is_draggable": true,
+    "drag_tier": 1,
+    "drag_mass": 1,
+    "friction": 0.699999988079071,
+    "restitution": 0.30000001192092896,
+    "drag_linear_damping": 5,
+    "drag_angular_damping": 1.25,
+    "drag_max_angular_velocity": 90,
+    "release_linear_damping": 0.009999999776482582,
+    "release_angular_damping": 0.05000000074505806,
+    "display_name": "Panel Speaker",
+    "description": "A speaker made of two bent panels and one steel ball.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureCategory.LivingRoom",
+      "Entity.RandomGeneration.Materials.Plastic",
+      "Entity.RandomGeneration.Size.Medium",
+      "Tile.Biome.ShowFloor"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/FlatPack/SM_Speakerset_01a/SM_Speakerset_01a_FP.SM_Speakerset_01a_FP",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_Speakerset_01a/T_Speakerset_01a_FP_Pos.T_Speakerset_01a_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_Speakerset_01a/T_Speakerset_01a_FP_Rot.T_Speakerset_01a_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_Speakerset_01a/MI_Speakerset_01a_FP_0.MI_Speakerset_01a_FP_0"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 35.267,
+        "y": 42.06,
+        "z": -0.011
+      },
+      "box_width": 72.93,
+      "box_depth": 86.52,
+      "box_height": 123.37,
+      "box_board": 0.8,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 114.0,
+      "screws": [],
+      "dowels": [],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
+  }
+}

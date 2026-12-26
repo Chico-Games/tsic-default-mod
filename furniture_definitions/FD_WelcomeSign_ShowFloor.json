@@ -9,12 +9,29 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Signs/Meshes/SM_WelcomeSignPanel_ShowFloor.SM_WelcomeSignPanel_ShowFloor",
+    "static_mesh": "/Game/Furniture/Signs/Durham/Meshes/SM_DurhamSign_Welcome.SM_DurhamSign_Welcome",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "NoCollision"
     },
-    "random_material_overrides": [],
+    "random_material_overrides": [
+      {
+        "key": 0,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamEnamel_Show.MI_DurhamEnamel_Show"
+          ]
+        }
+      },
+      {
+        "key": 1,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamWelcome_Show.MI_DurhamWelcome_Show"
+          ]
+        }
+      }
+    ],
     "loot_positions": [],
     "weighted_chance": 1000,
     "world_gen_priority": 9000,

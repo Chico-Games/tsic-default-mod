@@ -1,0 +1,333 @@
+{
+  "id": "FD_Effigy_AlwaysOn_FC",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_AlwaysOn_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_AlwaysOn.SM_Effigy_AlwaysOn",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 240,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_TelevisionLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Effigy of the Always On",
+    "description": "A mannequin holding up a television. It is not plugged in.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 11.52,
+          "z": 38.58
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 93.97,
+          "y": 44.46,
+          "z": 38.69
+        }
+      },
+      {
+        "offset": {
+          "x": -9.23,
+          "y": -4.16,
+          "z": 115.96
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 78.62,
+          "y": 25.79,
+          "z": 38.69
+        }
+      },
+      {
+        "offset": {
+          "x": -10.98,
+          "y": -0.42,
+          "z": 193.34
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 64.09,
+          "y": 17.95,
+          "z": 38.69
+        }
+      },
+      {
+        "offset": {
+          "x": 1.35,
+          "y": 1.14,
+          "z": 270.72
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 45.25,
+          "y": 22.43,
+          "z": 38.69
+        }
+      },
+      {
+        "offset": {
+          "x": 0.87,
+          "y": 6.46,
+          "z": 348.1
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 42.99,
+          "y": 22.21,
+          "z": 38.69
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 13.26,
+          "z": 38.58
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 89.69,
+          "y": 41.28,
+          "z": 34.69
+        }
+      },
+      {
+        "offset": {
+          "x": -4.03,
+          "y": -1.56,
+          "z": 115.96
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 67.05,
+          "y": 14.67,
+          "z": 34.69
+        }
+      },
+      {
+        "offset": {
+          "x": 0.53,
+          "y": -0.44,
+          "z": 193.34
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 44.19,
+          "y": 14.71,
+          "z": 34.69
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_AlwaysOn.GCS_Effigy_AlwaysOn",
+    "has_static_v_f_x": true,
+    "static_v_f_x": {
+      "v_f_x_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": -42.0,
+          "y": 44.34,
+          "z": 10.19
+        },
+        "scale3_d": {
+          "x": 0.35,
+          "y": 0.35,
+          "z": 0.35
+        }
+      },
+      "b_attach_to_entity": true,
+      "attach_socket_name": "None",
+      "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+    },
+    "additional_static_v_f_x": [
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": 44.0,
+            "y": 42.58,
+            "z": 22.19
+          },
+          "scale3_d": {
+            "x": 0.35,
+            "y": 0.35,
+            "z": 0.35
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": 30.0,
+            "y": 52.27,
+            "z": 10.2
+          },
+          "scale3_d": {
+            "x": 0.35,
+            "y": 0.35,
+            "z": 0.35
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": -24.0,
+            "y": 53.74,
+            "z": 16.2
+          },
+          "scale3_d": {
+            "x": 0.35,
+            "y": 0.35,
+            "z": 0.35
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      }
+    ],
+    "has_static_lights": true,
+    "static_light": {
+      "light_datas": [
+        {
+          "light_type": {
+            "name": "POINT_LIGHT",
+            "value": 0
+          },
+          "relative_transform": {
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "translation": {
+              "x": 2.0,
+              "y": 67.74,
+              "z": 28.7
+            },
+            "scale3_d": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "intensity": 63.0,
+          "attenuation_radius": 369.8,
+          "casts_shadows": false,
+          "light_color": {
+            "r": 255,
+            "g": 176,
+            "b": 105,
+            "a": 255
+          },
+          "source_radius": 8.0,
+          "soft_source_radius": 8.0,
+          "volumetric_scattering_intensity": 1.0,
+          "flickers_like_fire": true
+        }
+      ]
+    }
+  }
+}

@@ -4,29 +4,26 @@
   "class": "UFurnitureDefinition",
   "schema_version": 2,
   "properties": {
-    "display_name": "Aisle Lightbox Sign",
+    "display_name": "Department Sign",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Signs/Meshes/SM_LightboxSign_Hanging.SM_LightboxSign_Hanging",
+    "static_mesh": "/Game/Furniture/Signs/Durham/Meshes/SM_DurhamSign_Board.SM_DurhamSign_Board",
     "casts_shadow": false,
     "collision_profile_name": {
       "name": "NoCollision"
     },
     "random_material_overrides": [
       {
-        "key": 0,
+        "key": 2,
         "value": {
           "materials": [
-            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Sofas.MI_Lightbox_Hanging_Sofas",
-            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Chairs.MI_Lightbox_Hanging_Chairs",
-            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Materials.MI_Lightbox_Hanging_Materials",
-            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Tables.MI_Lightbox_Hanging_Tables",
-            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Beds.MI_Lightbox_Hanging_Beds",
-            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Lighting.MI_Lightbox_Hanging_Lighting",
-            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Storage.MI_Lightbox_Hanging_Storage",
-            "/Game/Furniture/Signs/Materials/MI_Lightbox_Hanging_Rugs.MI_Lightbox_Hanging_Rugs"
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Beds.MI_DurhamBoard_Beds",
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Sofas.MI_DurhamBoard_Sofas",
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Lighting.MI_DurhamBoard_Lighting",
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Televisions.MI_DurhamBoard_Televisions",
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamBoard_Kitchens.MI_DurhamBoard_Kitchens"
           ]
         }
       }

@@ -1,0 +1,204 @@
+{
+  "id": "FD_Effigy_TorchWall_FC",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_TorchWall_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_TorchWall.SM_Effigy_TorchWall",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 40,
+    "furniture_armour": 0,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Wall Torch",
+    "description": "A chair leg wrapped in curtain and set alight.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 2.3,
+          "y": 4.45,
+          "z": -20.04
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 17.98,
+          "y": 5.24,
+          "z": 13.48
+        }
+      },
+      {
+        "offset": {
+          "x": 0.16,
+          "y": 7.72,
+          "z": 6.92
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 18.16,
+          "y": 8.31,
+          "z": 13.48
+        }
+      },
+      {
+        "offset": {
+          "x": 0.06,
+          "y": 15.03,
+          "z": 33.88
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 7.0,
+          "y": 13.69,
+          "z": 13.48
+        }
+      }
+    ],
+    "blocking_collision_boxes": [],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Medium"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_TorchWall.GCS_Effigy_TorchWall",
+    "has_static_v_f_x": true,
+    "static_v_f_x": {
+      "v_f_x_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 2.14,
+          "y": 25.31,
+          "z": 43.86
+        },
+        "scale3_d": {
+          "x": 0.67,
+          "y": 0.67,
+          "z": 0.67
+        }
+      },
+      "b_attach_to_entity": true,
+      "attach_socket_name": "None",
+      "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Torch.NS_Fire_Torch"
+    },
+    "additional_static_v_f_x": [],
+    "has_static_lights": true,
+    "static_light": {
+      "light_datas": [
+        {
+          "light_type": {
+            "name": "POINT_LIGHT",
+            "value": 0
+          },
+          "relative_transform": {
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "translation": {
+              "x": 2.14,
+              "y": 60.31,
+              "z": 61.86
+            },
+            "scale3_d": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "intensity": 150.0,
+          "attenuation_radius": 700.0,
+          "casts_shadows": false,
+          "light_color": {
+            "r": 255,
+            "g": 176,
+            "b": 105,
+            "a": 255
+          },
+          "source_radius": 14.0,
+          "soft_source_radius": 14.0,
+          "volumetric_scattering_intensity": 1.0,
+          "flickers_like_fire": true
+        }
+      ]
+    },
+    "has_static_audio": true,
+    "static_audio": {
+      "sound": "Furniture.Loop.Fire",
+      "volume_multiplier": 0.22,
+      "pitch_multiplier": 1.15,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "audio_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 43.86
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "attenuation_distance": 550,
+      "fade_in_time": 0,
+      "fade_out_time": 0.3
+    }
+  }
+}

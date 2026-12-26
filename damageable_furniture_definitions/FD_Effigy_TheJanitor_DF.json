@@ -1,0 +1,196 @@
+{
+  "id": "FD_Effigy_TheJanitor_DF",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_TheJanitor_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_TheJanitor.SM_Effigy_TheJanitor",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 200,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Effigy of the Janitor",
+    "description": "The mop is real. The beard is last season.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -6.73,
+          "y": 12.1,
+          "z": 28.66
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 27.94,
+          "y": 35.24,
+          "z": 29.07
+        }
+      },
+      {
+        "offset": {
+          "x": -1.12,
+          "y": 12.76,
+          "z": 86.8
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 24.52,
+          "y": 35.6,
+          "z": 29.07
+        }
+      },
+      {
+        "offset": {
+          "x": -0.94,
+          "y": 18.39,
+          "z": 144.94
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 22.61,
+          "y": 37.66,
+          "z": 29.07
+        }
+      },
+      {
+        "offset": {
+          "x": 1.93,
+          "y": 17.09,
+          "z": 203.08
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 28.15,
+          "y": 41.09,
+          "z": 29.07
+        }
+      },
+      {
+        "offset": {
+          "x": 6.88,
+          "y": 18.43,
+          "z": 261.23
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 38.12,
+          "y": 42.87,
+          "z": 29.07
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.33,
+          "y": -1.61,
+          "z": 28.66
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 19.03,
+          "y": 18.5,
+          "z": 25.07
+        }
+      },
+      {
+        "offset": {
+          "x": -1.33,
+          "y": -0.39,
+          "z": 86.8
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 19.23,
+          "y": 16.37,
+          "z": 25.07
+        }
+      },
+      {
+        "offset": {
+          "x": -0.03,
+          "y": 20.24,
+          "z": 144.94
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 17.75,
+          "y": 32.28,
+          "z": 25.07
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_TheJanitor.GCS_Effigy_TheJanitor"
+  }
+}

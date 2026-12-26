@@ -1,0 +1,196 @@
+{
+  "id": "FD_Effigy_ValuedCustomer_DF",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_ValuedCustomer_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_ValuedCustomer.SM_Effigy_ValuedCustomer",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 180,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Our Valued Customer",
+    "description": "Tied to the shelving. The sign says thank you.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.19,
+          "y": -24.48,
+          "z": 26.49
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 46.1,
+          "y": 40.84,
+          "z": 27.92
+        }
+      },
+      {
+        "offset": {
+          "x": 0.79,
+          "y": -7.3,
+          "z": 82.34
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 23.53,
+          "y": 25.48,
+          "z": 27.92
+        }
+      },
+      {
+        "offset": {
+          "x": 24.6,
+          "y": -3.71,
+          "z": 138.18
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 47.81,
+          "y": 20.54,
+          "z": 27.92
+        }
+      },
+      {
+        "offset": {
+          "x": -0.0,
+          "y": -8.42,
+          "z": 194.03
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 88.86,
+          "y": 15.96,
+          "z": 27.92
+        }
+      },
+      {
+        "offset": {
+          "x": 2.33,
+          "y": -9.43,
+          "z": 249.88
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 64.33,
+          "y": 5.56,
+          "z": 27.92
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.81,
+          "y": -4.29,
+          "z": 26.49
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 15.82,
+          "y": 16.12,
+          "z": 23.92
+        }
+      },
+      {
+        "offset": {
+          "x": 0.37,
+          "y": -2.12,
+          "z": 82.34
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 17.58,
+          "y": 16.22,
+          "z": 23.92
+        }
+      },
+      {
+        "offset": {
+          "x": 0.8,
+          "y": -1.91,
+          "z": 138.18
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 17.62,
+          "y": 14.73,
+          "z": 23.92
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_ValuedCustomer.GCS_Effigy_ValuedCustomer"
+  }
+}

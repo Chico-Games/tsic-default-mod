@@ -16,6 +16,148 @@
     ],
     "weighted_chance": 1000,
     "world_gen_priority": 1000,
+    "deaths": [
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Light_Back.AN_Death_Fab_Light_Back",
+        "hit_from": "Back",
+        "start_at": 0.27,
+        "ragdoll_at": 1.6,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Light_Front.AN_Death_Fab_Light_Front",
+        "hit_from": "Front",
+        "start_at": 0.2,
+        "ragdoll_at": 1.87,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Light_Left.AN_Death_Fab_Light_Left",
+        "hit_from": "Left",
+        "start_at": 0.23,
+        "ragdoll_at": 1.37,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Light_Right.AN_Death_Fab_Light_Right",
+        "hit_from": "Right",
+        "start_at": 0.27,
+        "ragdoll_at": 1.7,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Medium_Back.AN_Death_Fab_Medium_Back",
+        "hit_from": "Back",
+        "start_at": 0.53,
+        "ragdoll_at": 1.5,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Medium_Front.AN_Death_Fab_Medium_Front",
+        "hit_from": "Front",
+        "start_at": 0.57,
+        "ragdoll_at": 1.6,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Medium_Left.AN_Death_Fab_Medium_Left",
+        "hit_from": "Left",
+        "start_at": 0.53,
+        "ragdoll_at": 1.63,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Medium_Right.AN_Death_Fab_Medium_Right",
+        "hit_from": "Right",
+        "start_at": 0.57,
+        "ragdoll_at": 1.9,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Heavy_Back.AN_Death_Fab_Heavy_Back",
+        "hit_from": "Back",
+        "start_at": 0.9,
+        "ragdoll_at": 1.43,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Heavy_Front.AN_Death_Fab_Heavy_Front",
+        "hit_from": "Front",
+        "start_at": 0.83,
+        "ragdoll_at": 1.27,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Heavy_Left.AN_Death_Fab_Heavy_Left",
+        "hit_from": "Left",
+        "start_at": 0.87,
+        "ragdoll_at": 1.4,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Fab_Heavy_Right.AN_Death_Fab_Heavy_Right",
+        "hit_from": "Right",
+        "start_at": 0.87,
+        "ragdoll_at": 1.47,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Epic_Back_01.AN_Death_Epic_Back_01",
+        "hit_from": "Back",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Epic_Front_01.AN_Death_Epic_Front_01",
+        "hit_from": "Front",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Epic_Front_02.AN_Death_Epic_Front_02",
+        "hit_from": "Left",
+        "start_at": 0.0,
+        "ragdoll_at": 1.05,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Epic_Front_03.AN_Death_Epic_Front_03",
+        "hit_from": "Right",
+        "start_at": 0.0,
+        "ragdoll_at": 0.85,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Epic_Left_01.AN_Death_Epic_Left_01",
+        "hit_from": "Left",
+        "start_at": 0.0,
+        "ragdoll_at": 0.89,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Epic_Right_01.AN_Death_Epic_Right_01",
+        "hit_from": "Right",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Golem_01.AN_Death_Golem_01",
+        "hit_from": "Back",
+        "start_at": 0.0,
+        "ragdoll_at": 2.3,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Deaths/AN_Death_Golem_02.AN_Death_Golem_02",
+        "hit_from": "Front",
+        "start_at": 0.0,
+        "ragdoll_at": 1.37,
+        "weight": 1.0
+      }
+    ],
     "ai_stack": "v2",
     "behavior": "BHV_LivingMannequin",
     "wounded_tag": {
@@ -82,6 +224,91 @@
     },
     "attacks": [
       {
+        "id": "combo1",
+        "ability": "AI.Brawl.Combo1",
+        "smashes_furniture": true,
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 20,
+          "optimal_max": 95,
+          "max": 120
+        },
+        "max_angle": 35,
+        "weight": 1.0,
+        "token_cost": 1,
+        "cooldown": 1.5,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "combo2",
+        "ability": "AI.Brawl.Combo2",
+        "approach": "Advancing",
+        "range": {
+          "min": 30,
+          "optimal_min": 90,
+          "optimal_max": 118,
+          "max": 145
+        },
+        "max_angle": 35,
+        "weight": 0.6,
+        "token_cost": 1,
+        "cooldown": 3,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "combo3",
+        "ability": "AI.Brawl.Combo3",
+        "approach": "Advancing",
+        "range": {
+          "min": 40,
+          "optimal_min": 90,
+          "optimal_max": 118,
+          "max": 145
+        },
+        "max_angle": 35,
+        "weight": 0.45,
+        "token_cost": 2,
+        "cooldown": 5,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 30,
+          "posture_damage": 25,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
         "id": "grab",
         "ability": "AI.LivingMannequin.Attack.Grab",
         "approach": "Standing",
@@ -108,66 +335,6 @@
           }
         },
         "weight": 2
-      },
-      {
-        "id": "single",
-        "ability": "AI.LivingMannequin.Attack.Regular",
-        "approach": "Standing",
-        "range": {
-          "min": 0,
-          "optimal_min": 0,
-          "optimal_max": 30,
-          "max": 45
-        },
-        "token_cost": 1,
-        "smashes_furniture": true,
-        "combat": {
-          "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
-          "parry_window": 0.2,
-          "heavy": false,
-          "hyper_armor": false,
-          "timing": {
-            "windup_rate": 1.0,
-            "swing_rate": 1.0,
-            "recovery_rate": 1.0
-          }
-        },
-        "weight": 1,
-        "max_angle": 35
-      },
-      {
-        "id": "power_swing",
-        "ability": "AI.LivingMannequin.Attack.PowerSwing.Forward",
-        "approach": "Advancing",
-        "range": {
-          "min": 40,
-          "optimal_min": 60,
-          "optimal_max": 170,
-          "max": 220
-        },
-        "token_cost": 2,
-        "cooldown": 7,
-        "max_consecutive": 1,
-        "chain_from": [
-          "single"
-        ],
-        "combat": {
-          "guard": "Blockable",
-          "guard_cost": 35,
-          "posture_damage": 30,
-          "parry_window": 0.2,
-          "heavy": true,
-          "hyper_armor": true,
-          "timing": {
-            "windup_rate": 1.0,
-            "swing_rate": 1.0,
-            "recovery_rate": 1.0
-          }
-        },
-        "weight": 0.4,
-        "max_angle": 25
       }
     ],
     "attack_layer": {
@@ -315,6 +482,1691 @@
           "distance": 230,
           "duration": 0.32,
           "invulnerable_seconds": 0.25
+        }
+      ]
+    },
+    "brawl": {
+      "enabled": true,
+      "damage_scale": 0.55,
+      "knock_scale": 0.5,
+      "close": 0.5,
+      "torso_half_width": 0.17,
+      "torso_half_depth": 0.13,
+      "torso_bands": [],
+      "off_pose": {
+        "elev": 44,
+        "azim": 34,
+        "roll": -35,
+        "flex": 78,
+        "twist": 0,
+        "lean": 0,
+        "crouch": 0,
+        "grip": 0.4,
+        "wrist": 6
+      },
+      "off_weight": 0.85,
+      "combos": [
+        {
+          "name": "One_OverStep",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 0.9,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.575,
+              "hold_time": 0.5,
+              "swing_time": 0.124,
+              "follow_time": 0.46,
+              "knock": 1.56,
+              "damage": 31,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_02.AN_Atk_Moc_IPAttackSingle_02",
+              "clip_start": 0.12,
+              "clip_peak": 0.62,
+              "clip_hit": 0.8,
+              "clip_end": 1.2,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_OverStep_LongHold",
+          "kind": 1,
+          "weight": 0.5,
+          "walk_speed": 0.9,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.575,
+              "hold_time": 0.85,
+              "swing_time": 0.124,
+              "follow_time": 0.46,
+              "knock": 1.56,
+              "damage": 31,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_02.AN_Atk_Moc_IPAttackSingle_02",
+              "clip_start": 0.12,
+              "clip_peak": 0.62,
+              "clip_hit": 0.8,
+              "clip_end": 1.2,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_OverStep_Quick",
+          "kind": 1,
+          "weight": 0.5,
+          "walk_speed": 0.9,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.575,
+              "hold_time": 0.25,
+              "swing_time": 0.124,
+              "follow_time": 0.46,
+              "knock": 1.56,
+              "damage": 31,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_02.AN_Atk_Moc_IPAttackSingle_02",
+              "clip_start": 0.12,
+              "clip_peak": 0.62,
+              "clip_hit": 0.8,
+              "clip_end": 1.2,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_OverStill",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 0.9,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.5,
+              "hold_time": 0.5,
+              "swing_time": 0.159,
+              "follow_time": 0.448,
+              "knock": 1.56,
+              "damage": 31,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_01.AN_Atk_Moc_IPAttackSingle_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.43,
+              "clip_hit": 0.66,
+              "clip_end": 1.05,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_OverLunge",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 0.9,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.5,
+              "hold_time": 0.5,
+              "swing_time": 0.117,
+              "follow_time": 0.449,
+              "knock": 1.56,
+              "damage": 31,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_MoveAttackSingle_01.AN_Atk_Moc_MoveAttackSingle_01",
+              "clip_start": 0.12,
+              "clip_peak": 0.54,
+              "clip_hit": 0.71,
+              "clip_end": 1.1,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_ArmStill",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 0.9,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.5,
+              "hold_time": 0.5,
+              "swing_time": 0.207,
+              "follow_time": 0.437,
+              "knock": 1.43,
+              "damage": 29,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Ani_Attack_Swing01_InPlace.AN_Atk_Ani_Attack_Swing01_InPlace",
+              "clip_start": 0.02,
+              "clip_peak": 0.27,
+              "clip_hit": 0.57,
+              "clip_end": 0.95,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_ArmStep",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 0.9,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.5,
+              "hold_time": 0.5,
+              "swing_time": 0.262,
+              "follow_time": 0.46,
+              "knock": 1.56,
+              "damage": 31,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Ani_Attack_Swing01_Forward.AN_Atk_Ani_Attack_Swing01_Forward",
+              "clip_start": 0.02,
+              "clip_peak": 0.42,
+              "clip_hit": 0.8,
+              "clip_end": 1.2,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_Power",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 0.9,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.702,
+              "hold_time": 0.5,
+              "swing_time": 0.145,
+              "follow_time": 0.437,
+              "knock": 1.82,
+              "damage": 36,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Ani_Attack_PowerSwing01_Forward.AN_Atk_Ani_Attack_PowerSwing01_Forward",
+              "clip_start": 0.45,
+              "clip_peak": 1.06,
+              "clip_hit": 1.27,
+              "clip_end": 1.65,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_Power_LongHold",
+          "kind": 1,
+          "weight": 0.5,
+          "walk_speed": 0.9,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.702,
+              "hold_time": 0.85,
+              "swing_time": 0.145,
+              "follow_time": 0.437,
+              "knock": 1.82,
+              "damage": 36,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Ani_Attack_PowerSwing01_Forward.AN_Atk_Ani_Attack_PowerSwing01_Forward",
+              "clip_start": 0.45,
+              "clip_peak": 1.06,
+              "clip_hit": 1.27,
+              "clip_end": 1.65,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_ZombieLeft",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 0.9,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.5,
+              "hold_time": 0.5,
+              "swing_time": 0.103,
+              "follow_time": 0.368,
+              "knock": 1.43,
+              "damage": 29,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.45,
+              "clip_hit": 0.6,
+              "clip_end": 0.92,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_GolemBack",
+          "kind": 1,
+          "weight": 0.5,
+          "walk_speed": 0.9,
+          "fist": 1,
+          "settle_time": 1.1,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.69,
+              "hold_time": 0.5,
+              "swing_time": 0.172,
+              "follow_time": 0.403,
+              "knock": 1.69,
+              "damage": 34,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Gol_attack01.AN_Atk_Gol_attack01",
+              "clip_start": 1.0,
+              "clip_peak": 1.6,
+              "clip_hit": 1.85,
+              "clip_end": 2.2,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_Slam",
+          "kind": 1,
+          "weight": 0.7,
+          "walk_speed": 0.9,
+          "fist": 1,
+          "settle_time": 1.2,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Both",
+              "wind_time": 0.564,
+              "hold_time": 0.5,
+              "swing_time": 0.159,
+              "follow_time": 0.379,
+              "knock": 1.95,
+              "damage": 39,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
+              "clip_start": 0.35,
+              "clip_peak": 0.84,
+              "clip_hit": 1.07,
+              "clip_end": 1.4,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "One_Hook",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 0.9,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.5,
+              "hold_time": 0.5,
+              "swing_time": 0.124,
+              "follow_time": 0.345,
+              "knock": 1.3,
+              "damage": 26,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.14,
+              "clip_hit": 0.32,
+              "clip_end": 0.62,
+              "peak_speed": 0.07,
+              "body_twist": 34,
+              "body_lean": 14
+            }
+          ]
+        },
+        {
+          "name": "One_HookLeft",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 0.9,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.5,
+              "hold_time": 0.5,
+              "swing_time": 0.09,
+              "follow_time": 0.31,
+              "knock": 1.3,
+              "damage": 26,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.11,
+              "clip_hit": 0.23,
+              "clip_end": 0.5,
+              "peak_speed": 0.07,
+              "body_twist": 34,
+              "body_lean": 14
+            }
+          ]
+        },
+        {
+          "name": "One_Uppercut",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 0.9,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 1.68,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.5,
+              "hold_time": 0.5,
+              "swing_time": 0.09,
+              "follow_time": 0.368,
+              "knock": 1.56,
+              "damage": 31,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_uppercut_Rhand_02.AN_Atk_Fist_uppercut_Rhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.11,
+              "clip_hit": 0.23,
+              "clip_end": 0.55,
+              "peak_speed": 0.07,
+              "body_twist": 34,
+              "body_lean": -6
+            }
+          ]
+        },
+        {
+          "name": "Two_Overhands",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 0.5,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.536,
+              "hold_time": 0.35,
+              "swing_time": 0.152,
+              "follow_time": 0.06,
+              "knock": 0.3,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_03.AN_Atk_Moc_IPAttackDouble_03",
+              "clip_start": 0.45,
+              "clip_peak": 0.96,
+              "clip_hit": 1.15,
+              "clip_end": 1.21,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.15,
+              "hold_time": 0,
+              "swing_time": 0.24,
+              "follow_time": 0.45,
+              "knock": 1.43,
+              "damage": 21,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_03.AN_Atk_Moc_IPAttackDouble_03",
+              "clip_start": 1.21,
+              "clip_peak": 1.36,
+              "clip_hit": 1.6,
+              "clip_end": 2.05,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Two_SameArm",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 0.5,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.389,
+              "hold_time": 0.35,
+              "swing_time": 0.168,
+              "follow_time": 0.24,
+              "knock": 0.3,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_01.AN_Atk_Moc_IPAttackDouble_01",
+              "clip_start": 0.1,
+              "clip_peak": 0.47,
+              "clip_hit": 0.68,
+              "clip_end": 0.92,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.08,
+              "hold_time": 0,
+              "swing_time": 0.25,
+              "follow_time": 0.4,
+              "knock": 1.43,
+              "damage": 21,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_01.AN_Atk_Moc_IPAttackDouble_01",
+              "clip_start": 0.92,
+              "clip_peak": 1.0,
+              "clip_hit": 1.25,
+              "clip_end": 1.65,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Two_LeftLeft",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 0.5,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.525,
+              "hold_time": 0.35,
+              "swing_time": 0.2,
+              "follow_time": 0.23,
+              "knock": 0.3,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_02.AN_Atk_Moc_IPAttackDouble_02",
+              "clip_start": 0.1,
+              "clip_peak": 0.6,
+              "clip_hit": 0.85,
+              "clip_end": 1.08,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.08,
+              "hold_time": 0,
+              "swing_time": 0.25,
+              "follow_time": 0.54,
+              "knock": 1.43,
+              "damage": 21,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_02.AN_Atk_Moc_IPAttackDouble_02",
+              "clip_start": 1.08,
+              "clip_peak": 1.16,
+              "clip_hit": 1.41,
+              "clip_end": 1.95,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Two_WalkIn",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 0.5,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.578,
+              "hold_time": 0.35,
+              "swing_time": 0.144,
+              "follow_time": 0.03,
+              "knock": 0.3,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_MoveAttackDouble_01.AN_Atk_Moc_MoveAttackDouble_01",
+              "clip_start": 0.7,
+              "clip_peak": 1.25,
+              "clip_hit": 1.43,
+              "clip_end": 1.46,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.18,
+              "hold_time": 0,
+              "swing_time": 0.22,
+              "follow_time": 0.39,
+              "knock": 1.43,
+              "damage": 21,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_MoveAttackDouble_01.AN_Atk_Moc_MoveAttackDouble_01",
+              "clip_start": 1.46,
+              "clip_peak": 1.64,
+              "clip_hit": 1.86,
+              "clip_end": 2.25,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Two_Arms",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 0.5,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.36,
+              "hold_time": 0.35,
+              "swing_time": 0.24,
+              "follow_time": 0.38,
+              "knock": 0.33,
+              "damage": 14,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Ani_Attack_Swing01_InPlace.AN_Atk_Ani_Attack_Swing01_InPlace",
+              "clip_start": 0.02,
+              "clip_peak": 0.27,
+              "clip_hit": 0.57,
+              "clip_end": 0.95,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.43,
+              "hold_time": 0,
+              "swing_time": 0.15,
+              "follow_time": 0.32,
+              "knock": 1.43,
+              "damage": 21,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.45,
+              "clip_hit": 0.6,
+              "clip_end": 0.92,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Two_Zombie",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 0.5,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.462,
+              "hold_time": 0.35,
+              "swing_time": 0.152,
+              "follow_time": 0.15,
+              "knock": 0.3,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_02.AN_Atk_Zom_Attack_02",
+              "clip_start": 0.02,
+              "clip_peak": 0.46,
+              "clip_hit": 0.65,
+              "clip_end": 0.8,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.41,
+              "hold_time": 0,
+              "swing_time": 0.22,
+              "follow_time": 0.37,
+              "knock": 1.3,
+              "damage": 20,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_03.AN_Atk_Zom_Attack_03",
+              "clip_start": 0.05,
+              "clip_peak": 0.46,
+              "clip_hit": 0.68,
+              "clip_end": 1.05,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Two_ArmOver",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 0.5,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.452,
+              "hold_time": 0.35,
+              "swing_time": 0.12,
+              "follow_time": 0.32,
+              "knock": 0.33,
+              "damage": 14,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.45,
+              "clip_hit": 0.6,
+              "clip_end": 0.92,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.41,
+              "hold_time": 0,
+              "swing_time": 0.23,
+              "follow_time": 0.39,
+              "knock": 1.56,
+              "damage": 23,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_01.AN_Atk_Moc_IPAttackSingle_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.43,
+              "clip_hit": 0.66,
+              "clip_end": 1.05,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Two_ArmOver_Delayed",
+          "kind": 2,
+          "weight": 0.6,
+          "walk_speed": 0.95,
+          "fist": 0.5,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.452,
+              "hold_time": 0.6,
+              "swing_time": 0.12,
+              "follow_time": 0.32,
+              "knock": 0.33,
+              "damage": 14,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.45,
+              "clip_hit": 0.6,
+              "clip_end": 0.92,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.41,
+              "hold_time": 0,
+              "swing_time": 0.23,
+              "follow_time": 0.39,
+              "knock": 1.56,
+              "damage": 23,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_01.AN_Atk_Moc_IPAttackSingle_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.43,
+              "clip_hit": 0.66,
+              "clip_end": 1.05,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Two_Golem",
+          "kind": 2,
+          "weight": 0.5,
+          "walk_speed": 0.95,
+          "fist": 1,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.431,
+              "hold_time": 0.35,
+              "swing_time": 0.208,
+              "follow_time": 0.28,
+              "knock": 0.36,
+              "damage": 16,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
+              "clip_start": 0.25,
+              "clip_peak": 0.66,
+              "clip_hit": 0.92,
+              "clip_end": 1.2,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.51,
+              "hold_time": 0,
+              "swing_time": 0.29,
+              "follow_time": 0.35,
+              "knock": 1.56,
+              "damage": 23,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
+              "clip_start": 1.2,
+              "clip_peak": 1.71,
+              "clip_hit": 2.0,
+              "clip_end": 2.35,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Two_Hooks",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 1,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.36,
+              "hold_time": 0.35,
+              "swing_time": 0.144,
+              "follow_time": 0.3,
+              "knock": 0.3,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.14,
+              "clip_hit": 0.32,
+              "clip_end": 0.62,
+              "peak_speed": 0.3,
+              "body_twist": 34,
+              "body_lean": 14
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.11,
+              "hold_time": 0,
+              "swing_time": 0.12,
+              "follow_time": 0.27,
+              "knock": 1.3,
+              "damage": 20,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.11,
+              "clip_hit": 0.23,
+              "clip_end": 0.5,
+              "peak_speed": 0.3,
+              "body_twist": 34,
+              "body_lean": 14
+            }
+          ]
+        },
+        {
+          "name": "Two_JabHook",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 1,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.36,
+              "hold_time": 0.35,
+              "swing_time": 0.09,
+              "follow_time": 0.23,
+              "knock": 0.21,
+              "damage": 9,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_jab_Lhand_01.AN_Atk_Fist_jab_Lhand_01",
+              "clip_start": 0.0,
+              "clip_peak": 0.1,
+              "clip_hit": 0.19,
+              "clip_end": 0.42,
+              "peak_speed": 0.3,
+              "body_twist": 18,
+              "body_lean": 8
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.14,
+              "hold_time": 0,
+              "swing_time": 0.18,
+              "follow_time": 0.3,
+              "knock": 1.3,
+              "damage": 20,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.14,
+              "clip_hit": 0.32,
+              "clip_end": 0.62,
+              "peak_speed": 0.3,
+              "body_twist": 34,
+              "body_lean": 14
+            }
+          ]
+        },
+        {
+          "name": "Two_HookUpper",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 1,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.36,
+              "hold_time": 0.35,
+              "swing_time": 0.096,
+              "follow_time": 0.27,
+              "knock": 0.3,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.11,
+              "clip_hit": 0.23,
+              "clip_end": 0.5,
+              "peak_speed": 0.3,
+              "body_twist": 34,
+              "body_lean": 14
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.11,
+              "hold_time": 0,
+              "swing_time": 0.12,
+              "follow_time": 0.32,
+              "knock": 1.56,
+              "damage": 23,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_uppercut_Rhand_02.AN_Atk_Fist_uppercut_Rhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.11,
+              "clip_hit": 0.23,
+              "clip_end": 0.55,
+              "peak_speed": 0.3,
+              "body_twist": 34,
+              "body_lean": -6
+            }
+          ]
+        },
+        {
+          "name": "Two_HookPower",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 0.95,
+          "fist": 1,
+          "settle_time": 0.7,
+          "range": 1.93,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.36,
+              "hold_time": 0.35,
+              "swing_time": 0.096,
+              "follow_time": 0.27,
+              "knock": 0.3,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.11,
+              "clip_hit": 0.23,
+              "clip_end": 0.5,
+              "peak_speed": 0.3,
+              "body_twist": 34,
+              "body_lean": 14
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.61,
+              "hold_time": 0,
+              "swing_time": 0.21,
+              "follow_time": 0.38,
+              "knock": 1.82,
+              "damage": 27,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Ani_Attack_PowerSwing01_Forward.AN_Atk_Ani_Attack_PowerSwing01_Forward",
+              "clip_start": 0.45,
+              "clip_peak": 1.06,
+              "clip_hit": 1.27,
+              "clip_end": 1.65,
+              "peak_speed": 0.3,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Three_Overhands",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.15,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 2.33,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.4,
+              "hold_time": 0.3,
+              "swing_time": 0.173,
+              "follow_time": 0.198,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_MoveAttackTriple_01.AN_Atk_Moc_MoveAttackTriple_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.42,
+              "clip_hit": 0.61,
+              "clip_end": 0.83,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.09,
+              "hold_time": 0,
+              "swing_time": 0.24,
+              "follow_time": 0.39,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_MoveAttackTriple_01.AN_Atk_Moc_MoveAttackTriple_01",
+              "clip_start": 0.83,
+              "clip_peak": 0.92,
+              "clip_hit": 1.16,
+              "clip_end": 1.55,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.15,
+              "hold_time": 0,
+              "swing_time": 0.24,
+              "follow_time": 0.45,
+              "knock": 1.43,
+              "damage": 18,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_03.AN_Atk_Moc_IPAttackDouble_03",
+              "clip_start": 1.21,
+              "clip_peak": 1.36,
+              "clip_hit": 1.6,
+              "clip_end": 2.05,
+              "peak_speed": 0.8,
+              "body_twist": -18,
+              "body_lean": 6
+            }
+          ]
+        },
+        {
+          "name": "Three_LeftRightLeft",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.15,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 2.33,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.5,
+              "hold_time": 0.3,
+              "swing_time": 0.227,
+              "follow_time": 0.207,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_02.AN_Atk_Moc_IPAttackDouble_02",
+              "clip_start": 0.1,
+              "clip_peak": 0.6,
+              "clip_hit": 0.85,
+              "clip_end": 1.08,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.37,
+              "hold_time": 0,
+              "swing_time": 0.21,
+              "follow_time": 0.24,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_01.AN_Atk_Moc_IPAttackDouble_01",
+              "clip_start": 0.1,
+              "clip_peak": 0.47,
+              "clip_hit": 0.68,
+              "clip_end": 0.92,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.15,
+              "hold_time": 0,
+              "swing_time": 0.24,
+              "follow_time": 0.45,
+              "knock": 1.43,
+              "damage": 18,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_03.AN_Atk_Moc_IPAttackDouble_03",
+              "clip_start": 1.21,
+              "clip_peak": 1.36,
+              "clip_hit": 1.6,
+              "clip_end": 2.05,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Three_Arms",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.15,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 2.33,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.3,
+              "hold_time": 0.3,
+              "swing_time": 0.273,
+              "follow_time": 0.342,
+              "knock": 0.33,
+              "damage": 12,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Ani_Attack_Swing01_InPlace.AN_Atk_Ani_Attack_Swing01_InPlace",
+              "clip_start": 0.02,
+              "clip_peak": 0.27,
+              "clip_hit": 0.57,
+              "clip_end": 0.95,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.43,
+              "hold_time": 0,
+              "swing_time": 0.15,
+              "follow_time": 0.32,
+              "knock": 0.33,
+              "damage": 12,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.45,
+              "clip_hit": 0.6,
+              "clip_end": 0.92,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.5,
+              "hold_time": 0,
+              "swing_time": 0.18,
+              "follow_time": 0.4,
+              "knock": 1.56,
+              "damage": 20,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_02.AN_Atk_Moc_IPAttackSingle_02",
+              "clip_start": 0.12,
+              "clip_peak": 0.62,
+              "clip_hit": 0.8,
+              "clip_end": 1.2,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Three_Zombie",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.15,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 2.33,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.44,
+              "hold_time": 0.3,
+              "swing_time": 0.173,
+              "follow_time": 0.135,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_02.AN_Atk_Zom_Attack_02",
+              "clip_start": 0.02,
+              "clip_peak": 0.46,
+              "clip_hit": 0.65,
+              "clip_end": 0.8,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.43,
+              "hold_time": 0,
+              "swing_time": 0.15,
+              "follow_time": 0.32,
+              "knock": 0.33,
+              "damage": 12,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.45,
+              "clip_hit": 0.6,
+              "clip_end": 0.92,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.44,
+              "hold_time": 0,
+              "swing_time": 0.19,
+              "follow_time": 0.15,
+              "knock": 1.3,
+              "damage": 16,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_02.AN_Atk_Zom_Attack_02",
+              "clip_start": 0.02,
+              "clip_peak": 0.46,
+              "clip_hit": 0.65,
+              "clip_end": 0.8,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Three_Hooks",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.15,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 2.33,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.3,
+              "hold_time": 0.3,
+              "swing_time": 0.164,
+              "follow_time": 0.27,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.14,
+              "clip_hit": 0.32,
+              "clip_end": 0.62,
+              "peak_speed": 0.8,
+              "body_twist": 34,
+              "body_lean": 14
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.11,
+              "hold_time": 0,
+              "swing_time": 0.12,
+              "follow_time": 0.27,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.11,
+              "clip_hit": 0.23,
+              "clip_end": 0.5,
+              "peak_speed": 0.8,
+              "body_twist": 34,
+              "body_lean": 14
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.14,
+              "hold_time": 0,
+              "swing_time": 0.18,
+              "follow_time": 0.3,
+              "knock": 1.3,
+              "damage": 16,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.14,
+              "clip_hit": 0.32,
+              "clip_end": 0.62,
+              "peak_speed": 0.8,
+              "body_twist": 34,
+              "body_lean": 14
+            }
+          ]
+        },
+        {
+          "name": "Three_JabsHook",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.15,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 2.33,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.3,
+              "hold_time": 0.3,
+              "swing_time": 0.09,
+              "follow_time": 0.207,
+              "knock": 0.21,
+              "damage": 8,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_jab_Lhand_01.AN_Atk_Fist_jab_Lhand_01",
+              "clip_start": 0.0,
+              "clip_peak": 0.1,
+              "clip_hit": 0.19,
+              "clip_end": 0.42,
+              "peak_speed": 0.8,
+              "body_twist": 18,
+              "body_lean": 8
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.1,
+              "hold_time": 0,
+              "swing_time": 0.09,
+              "follow_time": 0.23,
+              "knock": 0.21,
+              "damage": 8,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_jab_Rhand_01.AN_Atk_Fist_jab_Rhand_01",
+              "clip_start": 0.0,
+              "clip_peak": 0.1,
+              "clip_hit": 0.19,
+              "clip_end": 0.42,
+              "peak_speed": 0.8,
+              "body_twist": 18,
+              "body_lean": 8
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.11,
+              "hold_time": 0,
+              "swing_time": 0.12,
+              "follow_time": 0.27,
+              "knock": 1.3,
+              "damage": 16,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.11,
+              "clip_hit": 0.23,
+              "clip_end": 0.5,
+              "peak_speed": 0.8,
+              "body_twist": 34,
+              "body_lean": 14
+            }
+          ]
+        },
+        {
+          "name": "Three_HooksUpper",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.15,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 2.33,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.3,
+              "hold_time": 0.3,
+              "swing_time": 0.109,
+              "follow_time": 0.243,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.11,
+              "clip_hit": 0.23,
+              "clip_end": 0.5,
+              "peak_speed": 0.8,
+              "body_twist": 34,
+              "body_lean": 14
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.14,
+              "hold_time": 0,
+              "swing_time": 0.18,
+              "follow_time": 0.3,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.14,
+              "clip_hit": 0.32,
+              "clip_end": 0.62,
+              "peak_speed": 0.8,
+              "body_twist": 34,
+              "body_lean": 14
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.13,
+              "hold_time": 0,
+              "swing_time": 0.11,
+              "follow_time": 0.31,
+              "knock": 1.56,
+              "damage": 20,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_uppercut_Lhand_02.AN_Atk_Fist_uppercut_Lhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.13,
+              "clip_hit": 0.24,
+              "clip_end": 0.55,
+              "peak_speed": 0.8,
+              "body_twist": 34,
+              "body_lean": -6
+            }
+          ]
+        },
+        {
+          "name": "Three_HooksPower",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.15,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 2.33,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.3,
+              "hold_time": 0.3,
+              "swing_time": 0.164,
+              "follow_time": 0.27,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.14,
+              "clip_hit": 0.32,
+              "clip_end": 0.62,
+              "peak_speed": 0.8,
+              "body_twist": 34,
+              "body_lean": 14
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.11,
+              "hold_time": 0,
+              "swing_time": 0.12,
+              "follow_time": 0.27,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
+              "clip_start": 0.0,
+              "clip_peak": 0.11,
+              "clip_hit": 0.23,
+              "clip_end": 0.5,
+              "peak_speed": 0.8,
+              "body_twist": 34,
+              "body_lean": 14
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.61,
+              "hold_time": 0,
+              "swing_time": 0.21,
+              "follow_time": 0.38,
+              "knock": 1.82,
+              "damage": 23,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Ani_Attack_PowerSwing01_Forward.AN_Atk_Ani_Attack_PowerSwing01_Forward",
+              "clip_start": 0.45,
+              "clip_peak": 1.06,
+              "clip_hit": 1.27,
+              "clip_end": 1.65,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Three_ArmsSlam",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.15,
+          "fist": 1,
+          "settle_time": 1.2,
+          "range": 2.33,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.41,
+              "hold_time": 0.3,
+              "swing_time": 0.2,
+              "follow_time": 0.333,
+              "knock": 0.3,
+              "damage": 11,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Zom_Attack_03.AN_Atk_Zom_Attack_03",
+              "clip_start": 0.05,
+              "clip_peak": 0.46,
+              "clip_hit": 0.68,
+              "clip_end": 1.05,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.41,
+              "hold_time": 0,
+              "swing_time": 0.23,
+              "follow_time": 0.39,
+              "knock": 0.36,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_01.AN_Atk_Moc_IPAttackSingle_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.43,
+              "clip_hit": 0.66,
+              "clip_end": 1.05,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Both",
+              "wind_time": 0.49,
+              "hold_time": 0,
+              "swing_time": 0.23,
+              "follow_time": 0.33,
+              "knock": 1.95,
+              "damage": 25,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
+              "clip_start": 0.35,
+              "clip_peak": 0.84,
+              "clip_hit": 1.07,
+              "clip_end": 1.4,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        },
+        {
+          "name": "Three_GolemPower",
+          "kind": 3,
+          "weight": 0.5,
+          "walk_speed": 1.15,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 2.33,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.41,
+              "hold_time": 0.3,
+              "swing_time": 0.236,
+              "follow_time": 0.252,
+              "knock": 0.36,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
+              "clip_start": 0.25,
+              "clip_peak": 0.66,
+              "clip_hit": 0.92,
+              "clip_end": 1.2,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.51,
+              "hold_time": 0,
+              "swing_time": 0.29,
+              "follow_time": 0.35,
+              "knock": 0.36,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
+              "clip_start": 1.2,
+              "clip_peak": 1.71,
+              "clip_hit": 2.0,
+              "clip_end": 2.35,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            },
+            {
+              "arm": "Main",
+              "wind_time": 0.61,
+              "hold_time": 0,
+              "swing_time": 0.21,
+              "follow_time": 0.38,
+              "knock": 1.82,
+              "damage": 23,
+              "clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Ani_Attack_PowerSwing01_Forward.AN_Atk_Ani_Attack_PowerSwing01_Forward",
+              "clip_start": 0.45,
+              "clip_peak": 1.06,
+              "clip_hit": 1.27,
+              "clip_end": 1.65,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 0
+            }
+          ]
+        }
+      ],
+      "fist_clip": "/Game/Characters/Enemies/LivingMannequin/Animations/Attacks/AN_Atk_Fist_idle_pose.AN_Atk_Fist_idle_pose",
+      "strike_distance": 0.78,
+      "fist_radius": 0.18,
+      "move_curve": [
+        {
+          "phase": 0,
+          "speed": 1.0
+        },
+        {
+          "phase": 1,
+          "speed": 0.95
+        },
+        {
+          "phase": 1.55,
+          "speed": 0.95
+        },
+        {
+          "phase": 2,
+          "speed": 1.6
+        },
+        {
+          "phase": 2.35,
+          "speed": 1.6
+        },
+        {
+          "phase": 2.8,
+          "speed": 0.5
+        },
+        {
+          "phase": 3.35,
+          "speed": 0.5
+        },
+        {
+          "phase": 4,
+          "speed": 1.05
         }
       ]
     }

@@ -1,0 +1,296 @@
+{
+  "id": "FD_SCP_InstrumentWall_DF",
+  "asset_path": "/Game/Furniture/SCPLab/Furniture/FD_SCP_InstrumentWall_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "starting_health": 160,
+    "furniture_armour": 2,
+    "destructible_collection": "/Game/Furniture/SCPLab/GeometryCollections/GCS_SCP_InstrumentWall.GCS_SCP_InstrumentWall",
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_ElectronicsLoot"
+    ],
+    "constructable_item_to_grant": "ID_SCP_InstrumentWall_CI",
+    "deconstruction_tier": 2,
+    "catalogue_type": "Electronics",
+    "scan_level": 2,
+    "build_cost": [
+      {
+        "key": "ID_SteelPanel_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_CircuitBoard_CM",
+        "value": 2
+      },
+      {
+        "key": "ID_MetalScrews_CM",
+        "value": 3
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 120.25
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 84.0,
+          "y": 6.64,
+          "z": 101.01
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 120.25
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 102.0,
+          "y": 9.9,
+          "z": 122.25
+        }
+      }
+    ],
+    "effect_hitboxes": [],
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "scale3_d": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      }
+    },
+    "construction_category_tag": "",
+    "is_draggable": true,
+    "drag_tier": 2,
+    "drag_mass": 1,
+    "friction": 0.699999988079071,
+    "restitution": 0.30000001192092896,
+    "drag_linear_damping": 5,
+    "drag_angular_damping": 1.25,
+    "drag_max_angular_velocity": 90,
+    "release_linear_damping": 0.009999999776482582,
+    "release_angular_damping": 0.05000000074505806,
+    "display_name": "Instrument Wall",
+    "description": "A wall panel of gauges, floor to nearly ceiling.",
+    "level": 1,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.FurnitureCategory.ScienceLab",
+      "Entity.RandomGeneration.Materials.Electronic",
+      "Entity.RandomGeneration.Size.Large",
+      "Tile.Biome.SCPLab"
+    ],
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/FlatPack/SM_SCP_InstrumentWall/SM_SCP_InstrumentWall_FP.SM_SCP_InstrumentWall_FP",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 4000,
+    "flat_pack": {
+      "position_texture": "/Game/Furniture/FlatPack/SM_SCP_InstrumentWall/T_SCP_InstrumentWall_FP_Pos.T_SCP_InstrumentWall_FP_Pos",
+      "rotation_texture": "/Game/Furniture/FlatPack/SM_SCP_InstrumentWall/T_SCP_InstrumentWall_FP_Rot.T_SCP_InstrumentWall_FP_Rot",
+      "assemble_materials": [
+        "/Game/Furniture/FlatPack/SM_SCP_InstrumentWall/MI_SCP_InstrumentWall_FP_0.MI_SCP_InstrumentWall_FP_0",
+        "/Game/Furniture/FlatPack/SM_SCP_InstrumentWall/MI_SCP_InstrumentWall_FP_1.MI_SCP_InstrumentWall_FP_1"
+      ],
+      "frames": 150,
+      "frames_per_second": 30.0,
+      "box_centre": {
+        "x": 0.0,
+        "y": -0.0,
+        "z": 0.0
+      },
+      "box_width": 242.4,
+      "box_depth": 102.08,
+      "box_height": 47.42,
+      "box_board": 1.28,
+      "flap_frames": {
+        "x": 1.0,
+        "y": 12.0
+      },
+      "flat_frames": {
+        "x": 26.0,
+        "y": 54.0
+      },
+      "fade_frames": {
+        "x": 36.0,
+        "y": 54.0
+      },
+      "dowels_gone_frame": 142.0,
+      "screws": [
+        {
+          "seat": {
+            "x": -98.742,
+            "y": -5.048,
+            "z": 240.512
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 72.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 8.55,
+          "scale": 2.1378881666395397,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 98.726,
+            "y": -5.048,
+            "z": 240.512
+          },
+          "out": {
+            "x": 0.0,
+            "y": -0.0,
+            "z": 1.0
+          },
+          "start_frame": 83.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 8.55,
+          "scale": 2.1378881666395397,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": 0.184,
+            "y": -5.048,
+            "z": 239.255
+          },
+          "out": {
+            "x": 1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 110.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 8.55,
+          "scale": 2.1378881666395397,
+          "turns": 4.0
+        },
+        {
+          "seat": {
+            "x": -0.041,
+            "y": -5.048,
+            "z": 239.255
+          },
+          "out": {
+            "x": -1.0,
+            "y": -0.0,
+            "z": 0.0
+          },
+          "start_frame": 112.0,
+          "drive_frames": 13.0,
+          "fade_frames": 20.0,
+          "length": 8.55,
+          "scale": 2.1378881666395397,
+          "turns": 4.0
+        }
+      ],
+      "dowels": [
+        {
+          "at": {
+            "x": -98.742,
+            "y": -5.048,
+            "z": 239.9
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 105.0,
+          "tap_frames": 10.0,
+          "scale": 2.1378881666395397
+        },
+        {
+          "at": {
+            "x": 98.726,
+            "y": -5.048,
+            "z": 239.9
+          },
+          "axis": {
+            "x": -0.0,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "start_frame": 129.0,
+          "tap_frames": 10.0,
+          "scale": 2.1378881666395397
+        },
+        {
+          "at": {
+            "x": -0.102,
+            "y": -5.048,
+            "z": 239.255
+          },
+          "axis": {
+            "x": -1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 93.0,
+          "tap_frames": 10.0,
+          "scale": 2.1378881666395397
+        },
+        {
+          "at": {
+            "x": 0.102,
+            "y": -5.048,
+            "z": 239.255
+          },
+          "axis": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "start_frame": 117.0,
+          "tap_frames": 10.0,
+          "scale": 2.1378881666395397
+        }
+      ],
+      "screw_mesh": "/Game/Shared/FlatPack/SM_FlatPackScrew.SM_FlatPackScrew",
+      "dowel_mesh": "/Game/Shared/FlatPack/SM_FlatPackDowel.SM_FlatPackDowel",
+      "box_panel_mesh": "/Engine/BasicShapes/Cube.Cube",
+      "screw_material": "/Game/Shared/FlatPack/M_FlatPackScrewFade.M_FlatPackScrewFade",
+      "dowel_material": "/Game/Shared/FlatPack/M_FlatPackDowelFade.M_FlatPackDowelFade",
+      "box_material": "/Game/Shared/FlatPack/M_FlatPackBox.M_FlatPackBox"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "BD_KidsExit",
+  "asset_path": "/Game/WorldGeneration/Biomes/KidsExit/BD_KidsExit",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.KidsExit",
+    "biome_tag": "Tile.Biome.KidsExit",
+    "elevator_style": "FD_Elevator_Kids_EV",
+    "display_name": "Kids Exit",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 0.55,
+      "g": 0.2266,
+      "b": 0.3883,
+      "a": 1
+    },
+    "map_pattern": "Dots",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.KidsExit.Up",
+        "Tile.Offset.Biome.KidsExit.Right",
+        "Tile.Offset.Biome.KidsExit.Down",
+        "Tile.Offset.Biome.KidsExit.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.KidsExit.Above",
+        "Tile.Offset.Biome.KidsExit.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_Kids_Floor",
+    "furniture_lsp": "LSP_Kids_Furniture",
+    "container_loot_table": "LSP_Kids_Container",
+    "layouts": [
+      "LYD_KidsExit_All",
+      "LYD_KidsExit_All_2",
+      "LYD_KidsExit_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.StoreTone",
+      "volume": 0.3,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

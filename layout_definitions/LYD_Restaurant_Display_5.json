@@ -22,14 +22,80 @@
         "transform": {
           "rotation": {
             "x": 0.0,
-            "y": -0.0,
-            "z": 0.7071067645431802,
-            "w": 0.7071067978299145
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
           },
           "translation": {
-            "x": -51.47137345609762,
-            "y": -17.173475851725158,
-            "z": -5.684341886080801e-13
+            "x": 0.0,
+            "y": 75.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_ServingCounter_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": -101.5,
+            "y": 75.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_ServingCounter_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.707107,
+            "w": -0.707107
+          },
+          "translation": {
+            "x": 101.5,
+            "y": 75.0,
+            "z": 0.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -54,15 +120,15 @@
         "furniture_definition": "FD_ServingCounter_2_DF",
         "transform": {
           "rotation": {
-            "x": -0.0,
+            "x": 0.0,
             "y": 0.0,
-            "z": -2.0095957613012146e-08,
-            "w": 0.9999999999999997
+            "z": 1.0,
+            "w": 0.0
           },
           "translation": {
-            "x": 49.14645173854049,
-            "y": 83.30892423160711,
-            "z": 5.684341886080802e-14
+            "x": 0.0,
+            "y": -15.0,
+            "z": 0.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -84,18 +150,51 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_ServingCounter_5_DF",
+        "furniture_definition": "FD_ServingCounter_DF",
         "transform": {
           "rotation": {
-            "x": -0.0,
+            "x": 0.0,
             "y": 0.0,
-            "z": -1.7453292475877967e-08,
-            "w": 0.9999999999999998
+            "z": 0.707107,
+            "w": 0.707107
           },
           "translation": {
-            "x": -41.773601158016234,
-            "y": 72.32643914130375,
-            "z": -5.684341886080802e-14
+            "x": -101.5,
+            "y": -15.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_ServingCounter_DF",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.0,
+            "w": 0.0
+          },
+          "translation": {
+            "x": 101.5,
+            "y": -15.0,
+            "z": 0.0
           },
           "scale3_d": {
             "x": 1.0,

@@ -1,0 +1,40 @@
+{
+  "id": "FD_SCPOffice_PanelLight_Warm",
+  "asset_path": "/Game/Furniture/SCPOffice/Furniture/FD_SCPOffice_PanelLight_Warm",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/SCPOffice/Ceiling/SM_PanelLight_60x120.SM_PanelLight_60x120",
+    "casts_shadow": false,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [
+      {
+        "key": 1,
+        "value": {
+          "materials": [
+            "/Game/Furniture/SCPOffice/Materials/MI_PrismGlass_Warm.MI_PrismGlass_Warm"
+          ]
+        }
+      },
+      {
+        "key": 3,
+        "value": {
+          "materials": [
+            "/Game/Furniture/SCPOffice/Materials/MI_Light_Tube_Warm.MI_Light_Tube_Warm"
+          ]
+        }
+      }
+    ],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 10000,
+    "gameplay_tags": [],
+    "display_name": "Panel Light"
+  }
+}

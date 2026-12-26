@@ -101,7 +101,7 @@
                 "skill": "SKL_DestroyEntity",
                 "params": {
                   "Entity": "$Path.BlockingEntity",
-                  "Ability": "AI.BoneHead.Attack.Melee"
+                  "Ability": "AI.Brawl.Combo1"
                 }
               }
             ],
@@ -161,7 +161,7 @@
             "skill": "SKL_DestroyEntity",
             "params": {
               "Entity": "$Perception.Nuisance",
-              "Ability": "AI.BoneHead.Attack.Melee"
+              "Ability": "AI.Brawl.Combo1"
             }
           }
         ]

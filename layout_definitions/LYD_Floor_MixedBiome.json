@@ -35,7 +35,25 @@
                 "Tile.Biome.SCPBasePower",
                 "Tile.Biome.StaffRoom",
                 "Tile.Biome.WaterCooler",
-                "Tile.Biome.Warehouse"
+                "Tile.Biome.Warehouse",
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.BathroomEntrance",
+                "Tile.Biome.CarParkEntrance",
+                "Tile.Biome.GardeningEntrance",
+                "Tile.Biome.GardeningExit",
+                "Tile.Biome.KidsEntrance",
+                "Tile.Biome.KidsExit",
+                "Tile.Biome.RestaurantEntrance",
+                "Tile.Biome.RestaurantExit",
+                "Tile.Biome.StaffRoomEntrance",
+                "Tile.Biome.StaffRoomExit",
+                "Tile.Biome.WarehouseEntrance",
+                "Tile.Biome.WarehouseExit",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
               ],
               "b_not": true
             }
@@ -80,7 +98,8 @@
               },
               "tags": [
                 "Tile.Biome.CarPark",
-                "Tile.Biome.CarParkExit"
+                "Tile.Biome.CarParkExit",
+                "Tile.Biome.CarParkEntrance"
               ],
               "b_not": false
             }
@@ -124,7 +143,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Gardening"
+                "Tile.Biome.Gardening",
+                "Tile.Biome.GardeningEntrance",
+                "Tile.Biome.GardeningExit"
               ],
               "b_not": false
             }
@@ -168,7 +189,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Restaurant"
+                "Tile.Biome.Restaurant",
+                "Tile.Biome.RestaurantEntrance",
+                "Tile.Biome.RestaurantExit"
               ],
               "b_not": false
             }
@@ -212,7 +235,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Kids"
+                "Tile.Biome.Kids",
+                "Tile.Biome.KidsEntrance",
+                "Tile.Biome.KidsExit"
               ],
               "b_not": false
             }
@@ -304,7 +329,8 @@
               },
               "tags": [
                 "Tile.Biome.Bathroom",
-                "Tile.Biome.BathroomExit"
+                "Tile.Biome.BathroomExit",
+                "Tile.Biome.BathroomEntrance"
               ],
               "b_not": false
             }
@@ -348,7 +374,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Warehouse"
+                "Tile.Biome.Warehouse",
+                "Tile.Biome.WarehouseEntrance",
+                "Tile.Biome.WarehouseExit"
               ],
               "b_not": false
             }
@@ -393,7 +421,9 @@
               },
               "tags": [
                 "Tile.Biome.StaffRoom",
-                "Tile.Biome.WaterCooler"
+                "Tile.Biome.WaterCooler",
+                "Tile.Biome.StaffRoomEntrance",
+                "Tile.Biome.StaffRoomExit"
               ],
               "b_not": false
             }
@@ -446,6 +476,98 @@
           "spawn_chance_under": 1.0
         },
         "furniture_definition": "FD_Floor_Pit",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPOffice",
+                "Tile.Biome.SCPOfficeEntrance",
+                "Tile.Biome.SCPOfficeExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_SCPOffice_Floor",
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      {
+        "layout_actor_type": {
+          "name": "PROXY_ACTOR",
+          "value": 0
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": -1,
+          "search_queries": [],
+          "tile_requirements": [
+            {
+              "search_query": {
+                "name": "HAS_ANY_EXACT",
+                "value": 2
+              },
+              "tags": [
+                "Tile.Biome.SCPLab",
+                "Tile.Biome.SCPLabEntrance",
+                "Tile.Biome.SCPLabExit"
+              ],
+              "b_not": false
+            }
+          ],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "furniture_definition": "FD_SCPLab_Floor",
         "transform": {
           "rotation": {
             "x": 0.0,

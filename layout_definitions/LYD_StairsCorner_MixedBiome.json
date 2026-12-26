@@ -34,7 +34,19 @@
                 "Tile.Biome.SCPBasePower",
                 "Tile.Biome.StaffRoom",
                 "Tile.Biome.WaterCooler",
-                "Tile.Biome.Warehouse"
+                "Tile.Biome.Warehouse",
+                "Tile.Biome.BathroomEntrance",
+                "Tile.Biome.CarParkEntrance",
+                "Tile.Biome.GardeningEntrance",
+                "Tile.Biome.GardeningExit",
+                "Tile.Biome.KidsEntrance",
+                "Tile.Biome.KidsExit",
+                "Tile.Biome.RestaurantEntrance",
+                "Tile.Biome.RestaurantExit",
+                "Tile.Biome.StaffRoomEntrance",
+                "Tile.Biome.StaffRoomExit",
+                "Tile.Biome.WarehouseEntrance",
+                "Tile.Biome.WarehouseExit"
               ],
               "b_not": true
             }
@@ -79,7 +91,8 @@
               },
               "tags": [
                 "Tile.Biome.CarPark",
-                "Tile.Biome.CarParkExit"
+                "Tile.Biome.CarParkExit",
+                "Tile.Biome.CarParkEntrance"
               ],
               "b_not": false
             }
@@ -123,7 +136,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Gardening"
+                "Tile.Biome.Gardening",
+                "Tile.Biome.GardeningEntrance",
+                "Tile.Biome.GardeningExit"
               ],
               "b_not": false
             }
@@ -167,7 +182,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Restaurant"
+                "Tile.Biome.Restaurant",
+                "Tile.Biome.RestaurantEntrance",
+                "Tile.Biome.RestaurantExit"
               ],
               "b_not": false
             }
@@ -211,7 +228,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Kids"
+                "Tile.Biome.Kids",
+                "Tile.Biome.KidsEntrance",
+                "Tile.Biome.KidsExit"
               ],
               "b_not": false
             }
@@ -303,7 +322,8 @@
               },
               "tags": [
                 "Tile.Biome.Bathroom",
-                "Tile.Biome.BathroomExit"
+                "Tile.Biome.BathroomExit",
+                "Tile.Biome.BathroomEntrance"
               ],
               "b_not": false
             }
@@ -347,7 +367,9 @@
                 "value": 2
               },
               "tags": [
-                "Tile.Biome.Warehouse"
+                "Tile.Biome.Warehouse",
+                "Tile.Biome.WarehouseEntrance",
+                "Tile.Biome.WarehouseExit"
               ],
               "b_not": false
             }
@@ -392,7 +414,9 @@
               },
               "tags": [
                 "Tile.Biome.StaffRoom",
-                "Tile.Biome.WaterCooler"
+                "Tile.Biome.WaterCooler",
+                "Tile.Biome.StaffRoomEntrance",
+                "Tile.Biome.StaffRoomExit"
               ],
               "b_not": false
             }

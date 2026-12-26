@@ -22,6 +22,148 @@
     ],
     "weighted_chance": 1000,
     "world_gen_priority": 1000,
+    "deaths": [
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Light_Back.AN_Death_Fab_Light_Back",
+        "hit_from": "Back",
+        "start_at": 0.23,
+        "ragdoll_at": 1.5,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Light_Front.AN_Death_Fab_Light_Front",
+        "hit_from": "Front",
+        "start_at": 0.2,
+        "ragdoll_at": 1.87,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Light_Left.AN_Death_Fab_Light_Left",
+        "hit_from": "Left",
+        "start_at": 0.2,
+        "ragdoll_at": 1.37,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Light_Right.AN_Death_Fab_Light_Right",
+        "hit_from": "Right",
+        "start_at": 0.23,
+        "ragdoll_at": 1.67,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Medium_Back.AN_Death_Fab_Medium_Back",
+        "hit_from": "Back",
+        "start_at": 0.53,
+        "ragdoll_at": 1.47,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Medium_Front.AN_Death_Fab_Medium_Front",
+        "hit_from": "Front",
+        "start_at": 0.53,
+        "ragdoll_at": 1.6,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Medium_Left.AN_Death_Fab_Medium_Left",
+        "hit_from": "Left",
+        "start_at": 0.53,
+        "ragdoll_at": 1.63,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Medium_Right.AN_Death_Fab_Medium_Right",
+        "hit_from": "Right",
+        "start_at": 0.57,
+        "ragdoll_at": 1.9,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Heavy_Back.AN_Death_Fab_Heavy_Back",
+        "hit_from": "Back",
+        "start_at": 0.9,
+        "ragdoll_at": 1.4,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Heavy_Front.AN_Death_Fab_Heavy_Front",
+        "hit_from": "Front",
+        "start_at": 0.83,
+        "ragdoll_at": 1.27,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Heavy_Left.AN_Death_Fab_Heavy_Left",
+        "hit_from": "Left",
+        "start_at": 0.87,
+        "ragdoll_at": 1.4,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Fab_Heavy_Right.AN_Death_Fab_Heavy_Right",
+        "hit_from": "Right",
+        "start_at": 0.87,
+        "ragdoll_at": 1.43,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Epic_Back_01.AN_Death_Epic_Back_01",
+        "hit_from": "Back",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Epic_Front_01.AN_Death_Epic_Front_01",
+        "hit_from": "Front",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Epic_Front_02.AN_Death_Epic_Front_02",
+        "hit_from": "Left",
+        "start_at": 0.0,
+        "ragdoll_at": 1.05,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Epic_Front_03.AN_Death_Epic_Front_03",
+        "hit_from": "Right",
+        "start_at": 0.0,
+        "ragdoll_at": 0.85,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Epic_Left_01.AN_Death_Epic_Left_01",
+        "hit_from": "Left",
+        "start_at": 0.0,
+        "ragdoll_at": 0.89,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Epic_Right_01.AN_Death_Epic_Right_01",
+        "hit_from": "Right",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Golem_01.AN_Death_Golem_01",
+        "hit_from": "Back",
+        "start_at": 0.0,
+        "ragdoll_at": 2.3,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/TVHead/Animations/Deaths/AN_Death_Golem_02.AN_Death_Golem_02",
+        "hit_from": "Front",
+        "start_at": 0.0,
+        "ragdoll_at": 1.37,
+        "weight": 1.0
+      }
+    ],
     "ai_stack": "v2",
     "behavior": "BHV_TVHead",
     "wounded_tag": {
@@ -50,91 +192,89 @@
     },
     "attacks": [
       {
-        "id": "single",
-        "ability": "AI.TVHead.Attack.Melee",
-        "approach": "Standing",
-        "range": {
-          "min": 0,
-          "optimal_min": 0,
-          "optimal_max": 60,
-          "max": 75
-        },
-        "token_cost": 2,
+        "id": "combo1",
+        "ability": "AI.Brawl.Combo1",
         "smashes_furniture": true,
-        "combat": {
-          "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
-          "parry_window": 0.2,
-          "heavy": false,
-          "hyper_armor": false,
-          "timing": {
-            "windup_rate": 1.0,
-            "swing_rate": 1.0,
-            "recovery_rate": 1.0
-          }
-        },
-        "weight": 1,
-        "montage": "/Game/Characters/Enemies/TVHead/Animations/AS_Attack_02_Montage.AS_Attack_02_Montage",
-        "max_angle": 40
-      },
-      {
-        "id": "swipe",
-        "ability": "AI.TVHead.Attack.Melee",
         "approach": "Standing",
         "range": {
           "min": 0,
-          "optimal_min": 80,
-          "optimal_max": 300,
-          "max": 340
+          "optimal_min": 20,
+          "optimal_max": 205,
+          "max": 230
         },
+        "max_angle": 35,
+        "weight": 1.0,
         "token_cost": 2,
+        "cooldown": 1.5,
         "combat": {
           "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
-          "parry_window": 0.2,
-          "heavy": false,
+          "guard_cost": 30,
+          "posture_damage": 25,
+          "parry_window": 0.22,
+          "heavy": true,
           "hyper_armor": false,
           "timing": {
             "windup_rate": 1.0,
             "swing_rate": 1.0,
             "recovery_rate": 1.0
           }
-        },
-        "weight": 0.7,
-        "montage": "/Game/Characters/Enemies/TVHead/Animations/AS_Attack_01_Montage.AS_Attack_01_Montage",
-        "max_angle": 30,
-        "cooldown": 3
+        }
       },
       {
-        "id": "sweep",
-        "ability": "AI.TVHead.Attack.Melee",
-        "approach": "Standing",
+        "id": "combo2",
+        "ability": "AI.Brawl.Combo2",
+        "approach": "Advancing",
         "range": {
-          "min": 220,
-          "optimal_min": 260,
-          "optimal_max": 520,
-          "max": 580
+          "min": 30,
+          "optimal_min": 200,
+          "optimal_max": 228,
+          "max": 255
         },
+        "max_angle": 35,
+        "weight": 0.6,
         "token_cost": 2,
+        "cooldown": 3,
         "combat": {
           "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
-          "parry_window": 0.2,
-          "heavy": false,
+          "guard_cost": 30,
+          "posture_damage": 25,
+          "parry_window": 0.22,
+          "heavy": true,
           "hyper_armor": false,
           "timing": {
             "windup_rate": 1.0,
             "swing_rate": 1.0,
             "recovery_rate": 1.0
           }
+        }
+      },
+      {
+        "id": "combo3",
+        "ability": "AI.Brawl.Combo3",
+        "approach": "Advancing",
+        "range": {
+          "min": 40,
+          "optimal_min": 200,
+          "optimal_max": 228,
+          "max": 255
         },
-        "weight": 0.5,
-        "montage": "/Game/Characters/Enemies/TVHead/Animations/AS_Attack_03_Montage.AS_Attack_03_Montage",
-        "max_angle": 25,
-        "cooldown": 6
+        "max_angle": 35,
+        "weight": 0.45,
+        "token_cost": 2,
+        "cooldown": 5,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 40,
+          "posture_damage": 35,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
       },
       {
         "id": "spotlight",
@@ -291,6 +431,410 @@
     "combat_ai": {
       "priority": 2,
       "recovery_seconds": 1.0
+    },
+    "brawl": {
+      "enabled": true,
+      "damage_scale": 0.9,
+      "knock_scale": 1.2,
+      "close": 1.85,
+      "torso_half_width": 0.17,
+      "torso_half_depth": 0.13,
+      "torso_bands": [],
+      "off_pose": {
+        "elev": 44,
+        "azim": 34,
+        "roll": -35,
+        "flex": 78,
+        "twist": 0,
+        "lean": 0,
+        "crouch": 0,
+        "grip": 0.4,
+        "wrist": 6
+      },
+      "off_weight": 0.85,
+      "combos": [
+        {
+          "name": "One_Slam",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 1.08,
+          "fist": 1,
+          "settle_time": 1.2,
+          "range": 5.2,
+          "swings": [
+            {
+              "arm": "Both",
+              "wind_time": 0.564,
+              "hold_time": 0.5,
+              "swing_time": 0.159,
+              "follow_time": 0.379,
+              "knock": 1.95,
+              "damage": 39,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
+              "clip_start": 0.35,
+              "clip_peak": 0.84,
+              "clip_hit": 1.07,
+              "clip_end": 1.4,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 22
+            }
+          ]
+        },
+        {
+          "name": "One_GolemBack",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 1.08,
+          "fist": 1,
+          "settle_time": 1.1,
+          "range": 5.2,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.69,
+              "hold_time": 0.5,
+              "swing_time": 0.172,
+              "follow_time": 0.403,
+              "knock": 1.69,
+              "damage": 34,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack01.AN_Atk_Gol_attack01",
+              "clip_start": 1.0,
+              "clip_peak": 1.6,
+              "clip_hit": 1.85,
+              "clip_end": 2.2,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 22
+            }
+          ]
+        },
+        {
+          "name": "One_ZombieLeft",
+          "kind": 1,
+          "weight": 1.0,
+          "walk_speed": 1.08,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 5.2,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.5,
+              "hold_time": 0.5,
+              "swing_time": 0.103,
+              "follow_time": 0.368,
+              "knock": 1.43,
+              "damage": 29,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.45,
+              "clip_hit": 0.6,
+              "clip_end": 0.92,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 45
+            }
+          ]
+        },
+        {
+          "name": "Two_GolemSweep",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 1.14,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 5.45,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.41,
+              "hold_time": 0.3,
+              "swing_time": 0.236,
+              "follow_time": 0.252,
+              "knock": 0.36,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
+              "clip_start": 0.25,
+              "clip_peak": 0.66,
+              "clip_hit": 0.92,
+              "clip_end": 1.2,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 22
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.51,
+              "hold_time": 0,
+              "swing_time": 0.29,
+              "follow_time": 0.35,
+              "knock": 0.36,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
+              "clip_start": 1.2,
+              "clip_peak": 1.71,
+              "clip_hit": 2.0,
+              "clip_end": 2.35,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 22
+            }
+          ]
+        },
+        {
+          "name": "Two_BackSlam",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 1.14,
+          "fist": 1,
+          "settle_time": 1.1,
+          "range": 5.45,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.69,
+              "hold_time": 0.5,
+              "swing_time": 0.172,
+              "follow_time": 0.403,
+              "knock": 1.69,
+              "damage": 34,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack01.AN_Atk_Gol_attack01",
+              "clip_start": 1.0,
+              "clip_peak": 1.6,
+              "clip_hit": 1.85,
+              "clip_end": 2.2,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 22
+            },
+            {
+              "arm": "Both",
+              "wind_time": 0.49,
+              "hold_time": 0,
+              "swing_time": 0.23,
+              "follow_time": 0.33,
+              "knock": 1.95,
+              "damage": 25,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
+              "clip_start": 0.35,
+              "clip_peak": 0.84,
+              "clip_hit": 1.07,
+              "clip_end": 1.4,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 22
+            }
+          ]
+        },
+        {
+          "name": "Two_StoopSlam",
+          "kind": 2,
+          "weight": 1.0,
+          "walk_speed": 1.14,
+          "fist": 0.5,
+          "settle_time": 0.8,
+          "range": 5.45,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.5,
+              "hold_time": 0.5,
+              "swing_time": 0.103,
+              "follow_time": 0.368,
+              "knock": 1.43,
+              "damage": 29,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
+              "clip_start": 0.02,
+              "clip_peak": 0.45,
+              "clip_hit": 0.6,
+              "clip_end": 0.92,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 45
+            },
+            {
+              "arm": "Both",
+              "wind_time": 0.49,
+              "hold_time": 0,
+              "swing_time": 0.23,
+              "follow_time": 0.33,
+              "knock": 1.95,
+              "damage": 25,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
+              "clip_start": 0.35,
+              "clip_peak": 0.84,
+              "clip_hit": 1.07,
+              "clip_end": 1.4,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 22
+            }
+          ]
+        },
+        {
+          "name": "Three_SweepsSlam",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.38,
+          "fist": 1,
+          "settle_time": 0.8,
+          "range": 5.85,
+          "swings": [
+            {
+              "arm": "Main",
+              "wind_time": 0.41,
+              "hold_time": 0.3,
+              "swing_time": 0.236,
+              "follow_time": 0.252,
+              "knock": 0.36,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
+              "clip_start": 0.25,
+              "clip_peak": 0.66,
+              "clip_hit": 0.92,
+              "clip_end": 1.2,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 22
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.51,
+              "hold_time": 0,
+              "swing_time": 0.29,
+              "follow_time": 0.35,
+              "knock": 0.36,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
+              "clip_start": 1.2,
+              "clip_peak": 1.71,
+              "clip_hit": 2.0,
+              "clip_end": 2.35,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 22
+            },
+            {
+              "arm": "Both",
+              "wind_time": 0.49,
+              "hold_time": 0,
+              "swing_time": 0.23,
+              "follow_time": 0.33,
+              "knock": 1.95,
+              "damage": 25,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
+              "clip_start": 0.35,
+              "clip_peak": 0.84,
+              "clip_hit": 1.07,
+              "clip_end": 1.4,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 22
+            }
+          ]
+        },
+        {
+          "name": "Three_BackSweepSlam",
+          "kind": 3,
+          "weight": 1.0,
+          "walk_speed": 1.38,
+          "fist": 1,
+          "settle_time": 1.1,
+          "range": 5.85,
+          "swings": [
+            {
+              "arm": "Off",
+              "wind_time": 0.69,
+              "hold_time": 0.5,
+              "swing_time": 0.172,
+              "follow_time": 0.403,
+              "knock": 1.69,
+              "damage": 34,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack01.AN_Atk_Gol_attack01",
+              "clip_start": 1.0,
+              "clip_peak": 1.6,
+              "clip_hit": 1.85,
+              "clip_end": 2.2,
+              "peak_speed": 0.07,
+              "body_twist": 0,
+              "body_lean": 22
+            },
+            {
+              "arm": "Off",
+              "wind_time": 0.51,
+              "hold_time": 0,
+              "swing_time": 0.29,
+              "follow_time": 0.35,
+              "knock": 0.36,
+              "damage": 13,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
+              "clip_start": 1.2,
+              "clip_peak": 1.71,
+              "clip_hit": 2.0,
+              "clip_end": 2.35,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 22
+            },
+            {
+              "arm": "Both",
+              "wind_time": 0.49,
+              "hold_time": 0,
+              "swing_time": 0.23,
+              "follow_time": 0.33,
+              "knock": 1.95,
+              "damage": 25,
+              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
+              "clip_start": 0.35,
+              "clip_peak": 0.84,
+              "clip_hit": 1.07,
+              "clip_end": 1.4,
+              "peak_speed": 0.8,
+              "body_twist": 0,
+              "body_lean": 22
+            }
+          ]
+        }
+      ],
+      "fist_clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Fist_idle_pose.AN_Atk_Fist_idle_pose",
+      "strike_distance": 3.4,
+      "fist_radius": 0.95,
+      "move_curve": [
+        {
+          "phase": 0,
+          "speed": 1.0
+        },
+        {
+          "phase": 1,
+          "speed": 0.95
+        },
+        {
+          "phase": 1.55,
+          "speed": 0.95
+        },
+        {
+          "phase": 2,
+          "speed": 1.6
+        },
+        {
+          "phase": 2.35,
+          "speed": 1.6
+        },
+        {
+          "phase": 2.8,
+          "speed": 0.5
+        },
+        {
+          "phase": 3.35,
+          "speed": 0.5
+        },
+        {
+          "phase": 4,
+          "speed": 1.05
+        }
+      ],
+      "body_radius": 0.4
     }
   }
 }

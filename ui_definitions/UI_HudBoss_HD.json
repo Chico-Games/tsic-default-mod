@@ -50,16 +50,6 @@
               "bind": {
                 "progress": "UI.Combat.Boss.Health"
               }
-            },
-            {
-              "id": "boss-posture",
-              "widget": "progressbar",
-              "style": "hud.combat.posture",
-              "width": 720,
-              "bind": {
-                "progress": "UI.Combat.Boss.Posture",
-                "style": "UI.Combat.Boss.bBroken ? 'hud.combat.posture.broken' : 'hud.combat.posture'"
-              }
             }
           ]
         }

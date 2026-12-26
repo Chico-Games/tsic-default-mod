@@ -1,0 +1,60 @@
+{
+  "id": "BD_ShowFloorEntrance",
+  "asset_path": "/Game/WorldGeneration/Biomes/ShowFloorEntrance/BD_ShowFloorEntrance",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.ShowFloorEntrance",
+    "biome_tag": "Tile.Biome.ShowFloorEntrance",
+    "elevator_style": "FD_Elevator_ShowFloor_EV",
+    "display_name": "Show Floor Entrance",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 1.0,
+      "g": 0.681,
+      "b": 0.681,
+      "a": 1
+    },
+    "map_pattern": "Planks",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.ShowFloorEntrance.Up",
+        "Tile.Offset.Biome.ShowFloorEntrance.Right",
+        "Tile.Offset.Biome.ShowFloorEntrance.Down",
+        "Tile.Offset.Biome.ShowFloorEntrance.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.ShowFloorEntrance.Above",
+        "Tile.Offset.Biome.ShowFloorEntrance.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_ShowFloor_Floor",
+    "furniture_lsp": "LSP_ShowFloor_Furniture",
+    "container_loot_table": "LSP_ShowFloor_Container",
+    "layouts": [
+      "LYD_ShowFloorEntrance_All",
+      "LYD_ShowFloorEntrance_All_2",
+      "LYD_ShowFloorEntrance_All_3",
+      "LYD_ShowFloorEntrance_All_4",
+      "LYD_ShowFloorEntrance_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.StoreTone",
+      "volume": 0.3,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

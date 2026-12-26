@@ -1,0 +1,58 @@
+{
+  "id": "BD_RestaurantExit",
+  "asset_path": "/Game/WorldGeneration/Biomes/RestaurantExit/BD_RestaurantExit",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.RestaurantExit",
+    "biome_tag": "Tile.Biome.RestaurantExit",
+    "elevator_style": "FD_Elevator_Restaurant_EV",
+    "display_name": "Restaurant Exit",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 0.5329,
+      "g": 0.4746,
+      "b": 0.2393,
+      "a": 1
+    },
+    "map_pattern": "Checker",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.RestaurantExit.Up",
+        "Tile.Offset.Biome.RestaurantExit.Right",
+        "Tile.Offset.Biome.RestaurantExit.Down",
+        "Tile.Offset.Biome.RestaurantExit.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.RestaurantExit.Above",
+        "Tile.Offset.Biome.RestaurantExit.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_Restaurant_Floor",
+    "furniture_lsp": "LSP_Restaurant_Furniture",
+    "container_loot_table": "LSP_Restaurant_Container",
+    "layouts": [
+      "LYD_RestaurantExit_All",
+      "LYD_RestaurantExit_All_2",
+      "LYD_RestaurantExit_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.StoreTone",
+      "volume": 0.3,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

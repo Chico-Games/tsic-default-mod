@@ -1,0 +1,58 @@
+{
+  "id": "ID_SCP_ControlCorner_CI",
+  "asset_path": "/Game/Furniture/SCPLab/Item/ID_SCP_ControlCorner_CI",
+  "class": "UConstructableItemDefinition",
+  "schema_version": 2,
+  "properties": {
+    "thumbnail": "mod:icons/id_scp_controlcorner_ci",
+    "furniture_to_construct": "FD_SCP_ControlCorner_DF",
+    "display_name": "Control Corner Desk",
+    "description": "Placeable furniture. Decorative. Dismantle with a Basic Screwdriver Tool.\nThe corner of an instrument desk, for turning instruments around.",
+    "stackable": true,
+    "weight": 0.10000000149011612,
+    "static_item_definition": "FD_SCP_ControlCorner_SI",
+    "max_stack_size": 3,
+    "inventory_layout": {
+      "cells": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 0
+        },
+        {
+          "x": 2,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": 1
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 2
+        },
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "x": 2,
+          "y": 2
+        }
+      ]
+    },
+    "storage_class": "general",
+    "material_class": "electronic"
+  }
+}

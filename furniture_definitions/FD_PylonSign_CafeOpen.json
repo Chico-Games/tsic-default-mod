@@ -1,0 +1,52 @@
+{
+  "id": "FD_PylonSign_CafeOpen",
+  "asset_path": "/Game/Furniture/Signs/Furniture/FD_PylonSign_CafeOpen",
+  "class": "UFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "display_name": "Cafe Open All Day Pylon",
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "is_pingable": false,
+    "static_mesh": "/Game/Furniture/Signs/Durham/Meshes/SM_DurhamSign_Pylon.SM_DurhamSign_Pylon",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "NoCollision"
+    },
+    "random_material_overrides": [
+      {
+        "key": 2,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamPylon_Cafe.MI_DurhamPylon_Cafe"
+          ]
+        }
+      },
+      {
+        "key": 3,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamPylon_Cafe.MI_DurhamPylon_Cafe"
+          ]
+        }
+      },
+      {
+        "key": 4,
+        "value": {
+          "materials": [
+            "/Game/Furniture/Signs/Durham/Materials/MI_DurhamPylon_Cafe.MI_DurhamPylon_Cafe"
+          ]
+        }
+      }
+    ],
+    "loot_positions": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 6000,
+    "gameplay_tags": [
+      "Entity.RandomGeneration.CanBeRandom",
+      "Entity.PylonSign",
+      "Entity.PylonSign.Cafe"
+    ]
+  }
+}

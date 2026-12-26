@@ -1,0 +1,58 @@
+{
+  "id": "BD_LostAndFoundEntrance",
+  "asset_path": "/Game/WorldGeneration/Biomes/LostAndFoundEntrance/BD_LostAndFoundEntrance",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.LostAndFoundEntrance",
+    "biome_tag": "Tile.Biome.LostAndFoundEntrance",
+    "elevator_style": "FD_Elevator_LostAndFound_EV",
+    "display_name": "Lost And Found Entrance",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 0.7668,
+      "g": 0.6915,
+      "b": 0.9225,
+      "a": 1
+    },
+    "map_pattern": "Bricks",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.LostAndFoundEntrance.Up",
+        "Tile.Offset.Biome.LostAndFoundEntrance.Right",
+        "Tile.Offset.Biome.LostAndFoundEntrance.Down",
+        "Tile.Offset.Biome.LostAndFoundEntrance.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.LostAndFoundEntrance.Above",
+        "Tile.Offset.Biome.LostAndFoundEntrance.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_LostAndFound_Floor",
+    "furniture_lsp": "LSP_LostAndFound_Furniture",
+    "container_loot_table": "LSP_LostAndFound_Container",
+    "layouts": [
+      "LYD_LostAndFoundEntrance_All",
+      "LYD_LostAndFoundEntrance_All_2",
+      "LYD_LostAndFoundEntrance_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.StoreTone",
+      "volume": 0.3,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

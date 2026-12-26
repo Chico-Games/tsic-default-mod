@@ -1,0 +1,58 @@
+{
+  "id": "BD_SCPOfficeExit",
+  "asset_path": "/Game/WorldGeneration/Biomes/SCPOfficeExit/BD_SCPOfficeExit",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.SCPOfficeExit",
+    "biome_tag": "Tile.Biome.SCPOfficeExit",
+    "elevator_style": "FD_Elevator_SCP_EV",
+    "display_name": "SCP Office Exit",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 0.0669,
+      "g": 0.2631,
+      "b": 0.302,
+      "a": 1
+    },
+    "map_pattern": "CeilingGrid",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.SCPOfficeExit.Up",
+        "Tile.Offset.Biome.SCPOfficeExit.Right",
+        "Tile.Offset.Biome.SCPOfficeExit.Down",
+        "Tile.Offset.Biome.SCPOfficeExit.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.SCPOfficeExit.Above",
+        "Tile.Offset.Biome.SCPOfficeExit.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_SCPBase_Floor",
+    "furniture_lsp": "LSP_SCPBase_Furniture",
+    "container_loot_table": "LSP_SCPBase_Container",
+    "layouts": [
+      "LYD_SCPOfficeExit_All",
+      "LYD_SCPOfficeExit_All_2",
+      "LYD_SCPOfficeExit_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.SCPBase",
+      "volume": 0.4,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}

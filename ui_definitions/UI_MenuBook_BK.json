@@ -19,7 +19,8 @@
           "accessibility",
           "kbm",
           "pad",
-          "credits"
+          "credits",
+          "overwrite"
         ]
       },
       {
@@ -162,7 +163,7 @@
           },
           {
             "kind": "text",
-            "label": "The same seed always builds the same store. Share it to play someone else’s."
+            "label": "The same seed always builds the same store."
           },
           {
             "kind": "heading",
@@ -181,78 +182,111 @@
             }
           },
           {
-            "kind": "heading",
-            "label": ""
-          },
-          {
-            "kind": "text",
-            "label": "Every save slot is taken. Throw one away on the Saves page first.",
-            "when": "slots_full"
+            "kind": "action",
+            "label": "Start Game",
+            "goto": "overwrite",
+            "primary": true,
+            "when": "slots_full",
+            "disabled_when": "shaders|!field:layout|!field:mode"
           },
           {
             "kind": "action",
-            "label": "Open the store",
+            "label": "Start Game",
             "cmd": "UI.Cmd.Menu.StartGame",
-            "disabled_when": "shaders|slots_full|!field:layout|!field:mode"
+            "primary": true,
+            "when": "!slots_full",
+            "disabled_when": "shaders|!field:layout|!field:mode"
           }
         ]
       },
       {
         "id": "pause",
-        "title": "Contents",
+        "title": "Paused",
         "note_label": "Paused",
-        "kicker": "Shift notes",
+        "kicker": "Durham staff shift card",
         "contents": true,
         "note_colour": "#FFE45C",
         "rows": [
           {
+            "kind": "shift"
+          },
+          {
             "kind": "action",
             "label": "Resume",
-            "cmd": "UI.Cmd.Pause.Resume"
+            "cmd": "UI.Cmd.Pause.Resume",
+            "style": "hero",
+            "icon": "play"
           },
           {
             "kind": "action",
             "label": "Settings",
-            "goto": "audio"
+            "goto": "audio",
+            "hint": "Sound, picture, keys",
+            "style": "tile",
+            "icon": "settings",
+            "colour": "#C8551B"
           },
           {
             "kind": "action",
-            "label": "Players & invites",
-            "goto": "players"
+            "label": "Players",
+            "goto": "players",
+            "hint": "Who is on shift",
+            "style": "tile",
+            "icon": "players",
+            "colour": "#227068"
           },
           {
             "kind": "action",
-            "label": "Report a Bug",
+            "label": "Report a bug",
             "cmd": "UI.Cmd.Pause.BugReport",
             "args": {
               "Category": ""
-            }
+            },
+            "hint": "Tell head office",
+            "style": "tile",
+            "icon": "bug",
+            "colour": "#8E2F45"
           },
           {
             "kind": "action",
-            "label": "I’m stuck (teleport to spawn)",
+            "label": "I’m stuck",
             "cmd": "UI.Cmd.Pause.TeleportToSpawn",
-            "confirm": true
+            "confirm": true,
+            "hint": "Teleport to spawn",
+            "style": "tile",
+            "icon": "stuck",
+            "colour": "#B97F12"
+          },
+          {
+            "kind": "heading",
+            "label": "Clock off"
           },
           {
             "kind": "action",
             "label": "Save and return to main menu",
             "cmd": "UI.Cmd.Pause.QuitToMenu",
-            "confirm": true
+            "confirm": true,
+            "style": "pill",
+            "icon": "door"
           },
           {
             "kind": "action",
             "label": "Save and quit",
             "cmd": "UI.Cmd.Menu.Exit",
-            "confirm": true
+            "confirm": true,
+            "style": "pill",
+            "icon": "power"
           },
           {
             "kind": "action",
             "label": "Cheat menu",
             "cmd": "UI.Cmd.Pause.CheatMenu",
-            "when": "dev"
+            "when": "dev",
+            "style": "pill",
+            "icon": "settings"
           }
-        ]
+        ],
+        "icon": "pause"
       },
       {
         "id": "players",
@@ -420,7 +454,8 @@
             },
             "confirm": true
           }
-        ]
+        ],
+        "group": "settings"
       },
       {
         "id": "video",
@@ -848,7 +883,8 @@
             },
             "confirm": true
           }
-        ]
+        ],
+        "group": "settings"
       },
       {
         "id": "gameplay",
@@ -894,7 +930,8 @@
             },
             "confirm": true
           }
-        ]
+        ],
+        "group": "settings"
       },
       {
         "id": "accessibility",
@@ -991,7 +1028,8 @@
             },
             "confirm": true
           }
-        ]
+        ],
+        "group": "settings"
       },
       {
         "id": "kbm",
@@ -1019,10 +1057,6 @@
             "key": "invert_mouse_y"
           },
           {
-            "kind": "heading",
-            "label": "Bindings"
-          },
-          {
             "kind": "bindings",
             "gamepad": false
           },
@@ -1035,7 +1069,8 @@
             },
             "confirm": true
           }
-        ]
+        ],
+        "group": "settings"
       },
       {
         "id": "pad",
@@ -1091,10 +1126,6 @@
             "key": "gamepad_aim_assist"
           },
           {
-            "kind": "heading",
-            "label": "Bindings"
-          },
-          {
             "kind": "bindings",
             "gamepad": true
           },
@@ -1106,6 +1137,22 @@
               "bGamepad": true
             },
             "confirm": true
+          }
+        ],
+        "group": "settings"
+      },
+      {
+        "id": "overwrite",
+        "title": "Overwrite a save",
+        "kicker": "Every save slot is full",
+        "note": false,
+        "rows": [
+          {
+            "kind": "text",
+            "label": "Choose a save to overwrite with your new store."
+          },
+          {
+            "kind": "overwrite"
           }
         ]
       }

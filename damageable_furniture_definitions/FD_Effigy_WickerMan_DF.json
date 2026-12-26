@@ -1,0 +1,196 @@
+{
+  "id": "FD_Effigy_WickerMan_DF",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_WickerMan_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_WickerMan.SM_Effigy_WickerMan",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 420,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_WoodenChairLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "The Seating Department",
+    "description": "Five metres of dining chairs in the shape of a man. Every one of them was somebody's favourite.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.04,
+          "y": -3.02,
+          "z": 49.81
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 80.07,
+          "y": 31.77,
+          "z": 50.2
+        }
+      },
+      {
+        "offset": {
+          "x": -0.09,
+          "y": 0.93,
+          "z": 150.21
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 70.85,
+          "y": 52.48,
+          "z": 50.2
+        }
+      },
+      {
+        "offset": {
+          "x": -0.66,
+          "y": -3.52,
+          "z": 250.6
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 219.54,
+          "y": 59.38,
+          "z": 50.2
+        }
+      },
+      {
+        "offset": {
+          "x": -0.0,
+          "y": 2.17,
+          "z": 351.0
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 234.95,
+          "y": 49.04,
+          "z": 50.2
+        }
+      },
+      {
+        "offset": {
+          "x": -0.0,
+          "y": 3.48,
+          "z": 451.39
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 54.16,
+          "y": 24.41,
+          "z": 50.2
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.01,
+          "y": -0.95,
+          "z": 49.81
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 71.37,
+          "y": 25.54,
+          "z": 46.2
+        }
+      },
+      {
+        "offset": {
+          "x": 0.01,
+          "y": -1.55,
+          "z": 150.21
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 61.71,
+          "y": 43.64,
+          "z": 46.2
+        }
+      },
+      {
+        "offset": {
+          "x": 3.17,
+          "y": -0.71,
+          "z": 250.6
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 63.86,
+          "y": 46.17,
+          "z": 46.2
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_WickerMan.GCS_Effigy_WickerMan"
+  }
+}

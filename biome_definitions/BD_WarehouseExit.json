@@ -1,0 +1,73 @@
+{
+  "id": "BD_WarehouseExit",
+  "asset_path": "/Game/WorldGeneration/Biomes/WarehouseExit/BD_WarehouseExit",
+  "class": "UBiomeDefinition",
+  "schema_version": 2,
+  "properties": {
+    "biome_tag_name": "Tile.Biome.WarehouseExit",
+    "biome_tag": "Tile.Biome.WarehouseExit",
+    "elevator_style": "FD_Elevator_Warehouse_EV",
+    "display_name": "Warehouse Exit",
+    "role": {
+      "name": "POI",
+      "value": 2
+    },
+    "map_color": {
+      "r": 0.1683,
+      "g": 0.4422,
+      "b": 0.4229,
+      "a": 1
+    },
+    "fog": {
+      "density": 0.06,
+      "albedo": {
+        "r": 0.78,
+        "g": 0.72,
+        "b": 0.62,
+        "a": 1.0
+      },
+      "emissive": {
+        "r": 0,
+        "g": 0,
+        "b": 0,
+        "a": 1.0
+      }
+    },
+    "map_pattern": "DiamondPlate",
+    "maze_openness": 0.5,
+    "is_maze_border": false,
+    "direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.WarehouseExit.Up",
+        "Tile.Offset.Biome.WarehouseExit.Right",
+        "Tile.Offset.Biome.WarehouseExit.Down",
+        "Tile.Offset.Biome.WarehouseExit.Left"
+      ]
+    },
+    "vertical_direction_tags": {
+      "gameplay_tags": [
+        "Tile.Offset.Biome.WarehouseExit.Above",
+        "Tile.Offset.Biome.WarehouseExit.Below"
+      ]
+    },
+    "loot_rarity": {
+      "search_loot_rarity": [],
+      "hold_loot_rarity": []
+    },
+    "loot_multiplier": 1,
+    "floor_lsp": "LSP_Warehouse_Floor",
+    "furniture_lsp": "LSP_Warehouse_Furniture",
+    "container_loot_table": "LSP_Warehouse_Container",
+    "layouts": [
+      "LYD_WarehouseExit_All",
+      "LYD_WarehouseExit_All_2",
+      "LYD_WarehouseExit_All_Decrease"
+    ],
+    "ambient_audio": {
+      "sound": "Ambience.BackOfHouse",
+      "volume": 0.4,
+      "fade_in_duration": 3,
+      "fade_out_duration": 3
+    }
+  }
+}
