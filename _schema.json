@@ -8236,6 +8236,15 @@
         "event_chance": {
           "kind": "float"
         },
+        "sprinkler_roll_interval": {
+          "kind": "float"
+        },
+        "sprinkler_chance": {
+          "kind": "float"
+        },
+        "sprinkler_duration": {
+          "kind": "float"
+        },
         "loot_multipliers": {
           "kind": "struct",
           "name": "LootMultiplierSettings"

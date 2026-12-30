@@ -101,8 +101,11 @@
     "max_tombstones_per_player": 3,
     "respawn_protection_duration": 10,
     "player_spawn_enemy_free_radius": 6000,
-    "event_roll_interval": 2760,
+    "event_roll_interval": 2880,
     "event_chance": 0.2,
+    "sprinkler_roll_interval": 2880,
+    "sprinkler_chance": 0.2,
+    "sprinkler_duration": 240,
     "loot_multipliers": {
       "random_loot_global_mul": 1,
       "enemy_drop_global_mul": 1,
