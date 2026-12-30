@@ -4,11 +4,11 @@
   "schema_version": 2,
   "properties": {
     "creature": "/Script/TSIC.ChairCreature",
-    "interval": 120.0,
+    "interval": 300.0,
     "chance": 0.6,
     "ahead_min": 1500.0,
     "ahead_max": 2800.0,
-    "max_alive": 3,
+    "max_alive": 2,
     "hidden_share": 0.3,
     "despawn_distance": 7000.0,
     "death_drop_table": [

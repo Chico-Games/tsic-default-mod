@@ -1,0 +1,16 @@
+{
+  "id": "World.Splash",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/World/SW_Water_Splash_01.SW_Water_Splash_01",
+      "/Game/Shared/Audio/SFX/World/SW_Water_Splash_02.SW_Water_Splash_02",
+      "/Game/Shared/Audio/SFX/World/SW_Water_Splash_03.SW_Water_Splash_03",
+      "/Game/Shared/Audio/SFX/World/SW_Water_Splash_04.SW_Water_Splash_04"
+    ],
+    "volume": 0.692,
+    "pitch_variance": 0.07,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 3
+  }
+}

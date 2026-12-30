@@ -1,0 +1,15 @@
+{
+  "id": "Enemy.Attack.Slam",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Slam_01.SW_Enemy_Slam_01",
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Slam_02.SW_Enemy_Slam_02",
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Slam_03.SW_Enemy_Slam_03",
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Slam_04.SW_Enemy_Slam_04"
+    ],
+    "volume": 1.95,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Heavy.SAT_SFX_Heavy"
+  }
+}

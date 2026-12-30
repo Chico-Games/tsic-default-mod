@@ -1,0 +1,16 @@
+{
+  "id": "Weapon.Crossbow.Fire",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/PoweredAndRangedWeapons/SW_Crossbow_Fire_01.SW_Crossbow_Fire_01",
+      "/Game/Shared/Audio/SFX/PoweredAndRangedWeapons/SW_Crossbow_Fire_02.SW_Crossbow_Fire_02",
+      "/Game/Shared/Audio/SFX/PoweredAndRangedWeapons/SW_Crossbow_Fire_03.SW_Crossbow_Fire_03",
+      "/Game/Shared/Audio/SFX/PoweredAndRangedWeapons/SW_Crossbow_Fire_04.SW_Crossbow_Fire_04"
+    ],
+    "volume": 1.995,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Combat.SCC_SFX_Combat"
+  }
+}

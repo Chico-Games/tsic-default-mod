@@ -3,10 +3,38 @@
   "class": "UInteractableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "static_audio": {
+      "sound": "Furniture.Loop.Hum",
+      "volume_multiplier": 0.12,
+      "pitch_multiplier": 1.0,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "audio_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 60.0
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "fade_out_time": 0.3
+    },
+    "impact_sound_slot": "Furniture.Land.Appliance",
+    "material_class": "metal",
     "abstract": true,
     "interaction_hold_time": 0.0,
     "interaction_prompt_text": "Buy from",
-    "has_static_audio": false,
+    "has_static_audio": true,
     "has_toggled_on_audio": false,
     "has_toggled_off_audio": false,
     "has_static_lights": false,

@@ -1,0 +1,214 @@
+{
+  "id": "FD_Effigy_HeadCart_DF",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_HeadCart_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "wood",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_HeadCart.SM_Effigy_HeadCart",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Trolley of Heads",
+    "description": "A shopping trolley full of mannequin heads.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -3.15,
+          "y": 0.04,
+          "z": 10.29
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 49.52,
+          "y": 32.45,
+          "z": 10.29
+        }
+      },
+      {
+        "offset": {
+          "x": 21.22,
+          "y": 0.0,
+          "z": 30.88
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 17.49,
+          "y": 31.71,
+          "z": 10.29
+        }
+      },
+      {
+        "offset": {
+          "x": -11.25,
+          "y": -0.01,
+          "z": 51.47
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 44.5,
+          "y": 30.35,
+          "z": 10.29
+        }
+      },
+      {
+        "offset": {
+          "x": 7.51,
+          "y": 0.21,
+          "z": 72.05
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 61.1,
+          "y": 21.88,
+          "z": 10.29
+        }
+      },
+      {
+        "offset": {
+          "x": 6.93,
+          "y": 0.0,
+          "z": 92.64
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 64.88,
+          "y": 25.5,
+          "z": 10.29
+        }
+      },
+      {
+        "offset": {
+          "x": 10.47,
+          "y": -0.12,
+          "z": 113.23
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 53.8,
+          "y": 31.61,
+          "z": 10.29
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.11,
+          "y": 0.01,
+          "z": 12.35
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 42.57,
+          "y": 31.28,
+          "z": 8.35
+        }
+      },
+      {
+        "offset": {
+          "x": -0.22,
+          "y": 0.0,
+          "z": 37.06
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.89,
+          "y": 29.39,
+          "z": 8.35
+        }
+      },
+      {
+        "offset": {
+          "x": -9.49,
+          "y": 0.03,
+          "z": 61.76
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 36.2,
+          "y": 24.61,
+          "z": 8.35
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Medium"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_HeadCart.GCS_Effigy_HeadCart"
+  }
+}

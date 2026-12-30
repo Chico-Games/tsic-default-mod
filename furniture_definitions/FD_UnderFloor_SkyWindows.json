@@ -4,6 +4,7 @@
   "class": "UFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "material_class": "ceramic",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
@@ -18,7 +19,7 @@
         "key": 0,
         "value": {
           "materials": [
-            "/Game/Furniture/FakeInteriors/Materials/MI_BlockConcrete_SkyWindows.MI_BlockConcrete_SkyWindows"
+            "/Game/Furniture/FakeInteriors/Materials/MI_SkyWindowWall.MI_SkyWindowWall"
           ]
         }
       },
@@ -26,7 +27,7 @@
         "key": 1,
         "value": {
           "materials": [
-            "/Game/Furniture/FakeInteriors/Materials/MI_BlockConcrete_SkyWindows.MI_BlockConcrete_SkyWindows"
+            "/Game/Furniture/FakeInteriors/Materials/MI_SkyWindowWall.MI_SkyWindowWall"
           ]
         }
       }

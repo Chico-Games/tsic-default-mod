@@ -3,8 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Stations/SW_Loop_Sawing.SW_Loop_Sawing"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Saw_Loop.SW_Station_Saw_Loop"
     ],
-    "max_concurrent": 8
+    "volume": 0.569,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 6
   }
 }

@@ -4,6 +4,20 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.SinkDrip",
+      "hear_within": 450.0,
+      "every_seconds": {
+        "x": 12.0,
+        "y": 45.0
+      },
+      "offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 80.0
+      }
+    },
+    "material_class": "ceramic",
     "extends": "FD_WashBasin_DF",
     "starting_health": 560,
     "furniture_armour": 4,

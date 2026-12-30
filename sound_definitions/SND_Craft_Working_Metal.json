@@ -1,0 +1,16 @@
+{
+  "id": "Craft.Working.Metal",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Metal_01.SW_Craft_Metal_01",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Metal_02.SW_Craft_Metal_02",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Metal_03.SW_Craft_Metal_03",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Metal_04.SW_Craft_Metal_04"
+    ],
+    "volume": 0.618,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 2
+  }
+}

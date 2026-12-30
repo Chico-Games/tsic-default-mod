@@ -1,0 +1,16 @@
+{
+  "id": "Status.OnFire.Out",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/Burning/SW_Fire_Out_01.SW_Fire_Out_01",
+      "/Game/Shared/Audio/SFX/Burning/SW_Fire_Out_02.SW_Fire_Out_02",
+      "/Game/Shared/Audio/SFX/Burning/SW_Fire_Out_03.SW_Fire_Out_03"
+    ],
+    "volume": 0.442,
+    "pitch_variance": 0.05,
+    "max_concurrent": 3,
+    "min_interval": 0.12,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat"
+  }
+}

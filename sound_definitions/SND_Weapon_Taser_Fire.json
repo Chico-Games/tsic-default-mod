@@ -1,0 +1,13 @@
+{
+  "id": "Weapon.Taser.Fire",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/PoweredAndRangedWeapons/SW_Taser_Fire.SW_Taser_Fire"
+    ],
+    "volume": 1.59,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Combat.SCC_SFX_Combat"
+  }
+}

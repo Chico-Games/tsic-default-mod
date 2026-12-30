@@ -3,7 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Subtle/SW_UI_Click.SW_UI_Click"
-    ]
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Hotbar_01.SW_UI_Hotbar_01",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Hotbar_02.SW_UI_Hotbar_02",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Hotbar_03.SW_UI_Hotbar_03"
+    ],
+    "volume": 0.55,
+    "pitch_variance": 0.05,
+    "max_concurrent": 1,
+    "min_interval": 0.05
   }
 }

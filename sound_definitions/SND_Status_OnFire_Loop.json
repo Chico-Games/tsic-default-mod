@@ -3,11 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Fireplace_loop.Fireplace_loop",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Fireplace_loop_2.Fireplace_loop_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Fireplace_loop_3.Fireplace_loop_3",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Fireplace_loop_4.Fireplace_loop_4"
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Status_OnFire_Loop.SW_Status_OnFire_Loop"
     ],
-    "max_concurrent": 6
+    "volume": 0.936,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "max_concurrent": 5
   }
 }

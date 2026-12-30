@@ -1,0 +1,18 @@
+{
+  "id": "Enemy.Step.MaleStaff",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_MaleStaff_01.SW_EnemyStep_MaleStaff_01",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_MaleStaff_02.SW_EnemyStep_MaleStaff_02",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_MaleStaff_03.SW_EnemyStep_MaleStaff_03",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_MaleStaff_04.SW_EnemyStep_MaleStaff_04",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_MaleStaff_05.SW_EnemyStep_MaleStaff_05",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_MaleStaff_06.SW_EnemyStep_MaleStaff_06"
+    ],
+    "volume": 1.776,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_EnemyStep.SAT_SFX_EnemyStep",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

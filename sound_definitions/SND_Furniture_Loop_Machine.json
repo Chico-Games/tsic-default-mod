@@ -3,8 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Hums/SW_Hum_Machine.SW_Hum_Machine"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Machine_Loop.SW_Station_Machine_Loop"
     ],
-    "max_concurrent": 8
+    "volume": 0.271,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 6
   }
 }

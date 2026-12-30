@@ -1,0 +1,214 @@
+{
+  "id": "FD_Effigy_ChairCage_DF",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_ChairCage_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "wood",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_ChairCage.SM_Effigy_ChairCage",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Chair Cage",
+    "description": "A mannequin inside a cage of chairs and stools.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -7.56,
+          "y": -26.61,
+          "z": 13.76
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 96.76,
+          "y": 88.53,
+          "z": 13.76
+        }
+      },
+      {
+        "offset": {
+          "x": 10.48,
+          "y": -28.3,
+          "z": 41.29
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 96.97,
+          "y": 84.01,
+          "z": 13.76
+        }
+      },
+      {
+        "offset": {
+          "x": -3.1,
+          "y": -10.99,
+          "z": 68.82
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 94.74,
+          "y": 73.62,
+          "z": 13.76
+        }
+      },
+      {
+        "offset": {
+          "x": -0.14,
+          "y": -21.94,
+          "z": 96.34
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 93.31,
+          "y": 84.33,
+          "z": 13.76
+        }
+      },
+      {
+        "offset": {
+          "x": -16.25,
+          "y": -6.44,
+          "z": 123.87
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 73.22,
+          "y": 67.37,
+          "z": 13.76
+        }
+      },
+      {
+        "offset": {
+          "x": -2.6,
+          "y": 5.16,
+          "z": 151.4
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 60.35,
+          "y": 56.72,
+          "z": 13.76
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -18.45,
+          "y": -18.01,
+          "z": 16.52
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 42.66,
+          "y": 36.38,
+          "z": 12.52
+        }
+      },
+      {
+        "offset": {
+          "x": -16.52,
+          "y": -40.18,
+          "z": 49.55
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 56.76,
+          "y": 62.42,
+          "z": 12.52
+        }
+      },
+      {
+        "offset": {
+          "x": -1.66,
+          "y": 2.26,
+          "z": 82.58
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 78.66,
+          "y": 54.15,
+          "z": 12.52
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_ChairCage.GCS_Effigy_ChairCage"
+  }
+}

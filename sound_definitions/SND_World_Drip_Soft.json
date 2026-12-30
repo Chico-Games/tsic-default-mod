@@ -1,0 +1,16 @@
+{
+  "id": "World.Drip.Soft",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/World/SW_Water_Drip_Soft_01.SW_Water_Drip_Soft_01",
+      "/Game/Shared/Audio/SFX/World/SW_Water_Drip_Soft_02.SW_Water_Drip_Soft_02",
+      "/Game/Shared/Audio/SFX/World/SW_Water_Drip_Soft_03.SW_Water_Drip_Soft_03",
+      "/Game/Shared/Audio/SFX/World/SW_Water_Drip_Soft_04.SW_Water_Drip_Soft_04"
+    ],
+    "volume": 0.638,
+    "pitch_variance": 0.1,
+    "max_concurrent": 3,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop"
+  }
+}

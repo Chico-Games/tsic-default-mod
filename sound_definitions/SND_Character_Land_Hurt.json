@@ -3,10 +3,15 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Male_Jump_2.Male_Jump_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Male_Jump_3.Male_Jump_3",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Male_Jump_4.Male_Jump_4"
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Player_Land_Hurt_01.SW_Player_Land_Hurt_01",
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Player_Land_Hurt_02.SW_Player_Land_Hurt_02",
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Player_Land_Hurt_03.SW_Player_Land_Hurt_03",
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Player_Land_Hurt_04.SW_Player_Land_Hurt_04",
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Player_Land_Hurt_05.SW_Player_Land_Hurt_05"
     ],
-    "pitch_variance": 0.05
+    "volume": 0.734,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "max_concurrent": 1
   }
 }

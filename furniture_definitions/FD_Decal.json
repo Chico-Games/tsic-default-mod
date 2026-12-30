@@ -4,6 +4,7 @@
   "class": "UFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "material_class": "ceramic",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
@@ -11,7 +12,7 @@
     "static_mesh": "/Game/Furniture/Decals/Meshes/SM_MERGED_Plane_2.SM_MERGED_Plane_2",
     "casts_shadow": true,
     "collision_profile_name": {
-      "name": "Furniture"
+      "name": "NoCollision"
     },
     "random_material_overrides": [],
     "loot_positions": [],

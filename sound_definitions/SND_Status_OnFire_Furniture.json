@@ -1,0 +1,12 @@
+{
+  "id": "Status.OnFire.Furniture",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/Burning/SW_Fire_Furniture_Loop.SW_Fire_Furniture_Loop"
+    ],
+    "volume": 2.0,
+    "max_concurrent": 4,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat"
+  }
+}

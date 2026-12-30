@@ -3,7 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Subtle/SW_UI_Equip.SW_UI_Equip"
-    ]
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Item_Unequip_01.SW_Item_Unequip_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Item_Unequip_02.SW_Item_Unequip_02"
+    ],
+    "volume": 0.227,
+    "pitch_variance": 0.05
   }
 }

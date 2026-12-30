@@ -4,6 +4,9 @@
   "class": "UStorageDefinition",
   "schema_version": 2,
   "properties": {
+    "close_sound": "Container.Close.Drawer",
+    "open_sound": "Container.Open.Drawer",
+    "material_class": "wood",
     "compartments": [
       {
         "id": "screws",

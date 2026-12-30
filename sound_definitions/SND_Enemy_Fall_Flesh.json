@@ -1,0 +1,17 @@
+{
+  "id": "Enemy.Fall.Flesh",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Flesh_01.SW_BodyFall_Flesh_01",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Flesh_02.SW_BodyFall_Flesh_02",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Flesh_03.SW_BodyFall_Flesh_03",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Flesh_04.SW_BodyFall_Flesh_04",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Flesh_05.SW_BodyFall_Flesh_05"
+    ],
+    "volume": 1.995,
+    "pitch_variance": 0.06,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Land.SAT_SFX_Land",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Landing.SCC_SFX_Landing"
+  }
+}

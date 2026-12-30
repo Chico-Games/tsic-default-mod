@@ -1,0 +1,214 @@
+{
+  "id": "FD_Effigy_BedCross_DF",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_BedCross_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "fabric",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_BedCross.SM_Effigy_BedCross",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Upright Bed",
+    "description": "A mannequin tied to a bed stood on end.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -2.02,
+          "y": -23.91,
+          "z": 17.59
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 60.47,
+          "y": 81.14,
+          "z": 17.59
+        }
+      },
+      {
+        "offset": {
+          "x": -1.34,
+          "y": 15.29,
+          "z": 52.77
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 55.19,
+          "y": 44.32,
+          "z": 17.59
+        }
+      },
+      {
+        "offset": {
+          "x": -2.02,
+          "y": 8.22,
+          "z": 87.95
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 60.29,
+          "y": 53.5,
+          "z": 17.59
+        }
+      },
+      {
+        "offset": {
+          "x": 0.89,
+          "y": 10.66,
+          "z": 123.13
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 60.81,
+          "y": 54.53,
+          "z": 17.59
+        }
+      },
+      {
+        "offset": {
+          "x": 0.04,
+          "y": 16.34,
+          "z": 158.31
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 48.27,
+          "y": 49.62,
+          "z": 17.59
+        }
+      },
+      {
+        "offset": {
+          "x": -2.02,
+          "y": 18.01,
+          "z": 193.49
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 60.43,
+          "y": 54.01,
+          "z": 17.59
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -1.38,
+          "y": 8.81,
+          "z": 21.11
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 52.56,
+          "y": 44.81,
+          "z": 17.11
+        }
+      },
+      {
+        "offset": {
+          "x": 3.28,
+          "y": 13.95,
+          "z": 63.32
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 33.94,
+          "y": 41.29,
+          "z": 17.11
+        }
+      },
+      {
+        "offset": {
+          "x": 0.21,
+          "y": 0.49,
+          "z": 105.54
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 56.12,
+          "y": 41.74,
+          "z": 17.11
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_BedCross.GCS_Effigy_BedCross"
+  }
+}

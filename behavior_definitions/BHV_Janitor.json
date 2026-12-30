@@ -84,7 +84,7 @@
                 "skill": "SKL_DestroyEntity",
                 "params": {
                   "Entity": "$Path.BlockingEntity",
-                  "Ability": "AI.Janitor.Attack.MopSlash"
+                  "Ability": "AI.Move.Four"
                 }
               }
             ],
@@ -144,7 +144,7 @@
             "skill": "SKL_DestroyEntity",
             "params": {
               "Entity": "$Perception.Nuisance",
-              "Ability": "AI.Janitor.Attack.MopSlash"
+              "Ability": "AI.Move.Four"
             }
           }
         ]
@@ -181,8 +181,8 @@
             "actions": [
               {
                 "do": "wander",
-                "ring_min": 800,
-                "ring_max": 2500,
+                "ring_min": 100,
+                "ring_max": 750,
                 "speed_profile": "walk",
                 "origin": "$Perception.PatrolAnchor",
                 "legs": 2

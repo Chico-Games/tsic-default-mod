@@ -12,7 +12,7 @@
           },
           {
             "if": "target_within",
-            "distance": 420
+            "distance": 700
           }
         ],
         "hold_seconds": 1.5,
@@ -84,7 +84,7 @@
                 "skill": "SKL_DestroyEntity",
                 "params": {
                   "Entity": "$Path.BlockingEntity",
-                  "Ability": "AI.Brawl.Combo1"
+                  "Ability": "AI.Move.One"
                 }
               }
             ],
@@ -144,7 +144,7 @@
             "skill": "SKL_DestroyEntity",
             "params": {
               "Entity": "$Perception.Nuisance",
-              "Ability": "AI.Brawl.Combo1"
+              "Ability": "AI.Move.One"
             }
           }
         ]
@@ -181,8 +181,8 @@
             "actions": [
               {
                 "do": "wander",
-                "ring_min": 800,
-                "ring_max": 2500,
+                "ring_min": 100,
+                "ring_max": 750,
                 "speed_profile": "walk",
                 "origin": "$Perception.PatrolAnchor"
               }

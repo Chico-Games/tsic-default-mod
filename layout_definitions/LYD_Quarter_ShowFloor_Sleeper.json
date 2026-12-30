@@ -40,8 +40,8 @@
       },
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
@@ -51,7 +51,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StoreWall_Reeds_DF",
+        "layout_definition": "LYD_StoreWall_Reeds_Windows",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -117,7 +117,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_Bed_Large_5_SP",
+        "furniture_definition": "FD_Bed_Large_3_SP",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -161,7 +161,7 @@
           "translation": {
             "x": -16.8772,
             "y": -101.8523,
-            "z": 77.2
+            "z": 52.4
           },
           "scale3_d": {
             "x": 1.0,
@@ -260,7 +260,7 @@
           "translation": {
             "x": -185.0,
             "y": -245.0,
-            "z": 92.0
+            "z": 92.52
           },
           "scale3_d": {
             "x": 1.0,
@@ -293,7 +293,7 @@
           "translation": {
             "x": 165.0,
             "y": -245.0,
-            "z": 92.0
+            "z": 92.52
           },
           "scale3_d": {
             "x": 1.0,

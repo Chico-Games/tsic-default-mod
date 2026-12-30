@@ -3,11 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Flushing_Toilet.Flushing_Toilet",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Flushing_Toilet_2.Flushing_Toilet_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Flushing_Toilet_3.Flushing_Toilet_3"
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Toilet_Close_01.SW_Container_Toilet_Close_01",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Toilet_Close_02.SW_Container_Toilet_Close_02"
     ],
-    "max_duration": 2.0,
+    "volume": 0.495,
+    "pitch_variance": 0.02,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
     "fade_out_duration": 0.4
   }
 }

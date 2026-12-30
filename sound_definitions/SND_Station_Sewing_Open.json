@@ -3,7 +3,9 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Stations/SW_Sewing_Open.SW_Sewing_Open"
-    ]
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Sewing_Open.SW_Station_Sewing_Open"
+    ],
+    "volume": 0.203,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop"
   }
 }

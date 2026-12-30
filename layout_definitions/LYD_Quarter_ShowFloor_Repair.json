@@ -40,8 +40,8 @@
       },
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
@@ -51,7 +51,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StoreWall_OliveCircles_DF",
+        "layout_definition": "LYD_StoreWall_OliveCircles_Windows",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -128,7 +128,7 @@
           "translation": {
             "x": 10.0,
             "y": -55.0,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -194,7 +194,7 @@
           "translation": {
             "x": 135.0,
             "y": -120.0,
-            "z": 0.0
+            "z": 0.53
           },
           "scale3_d": {
             "x": 1.0,
@@ -227,7 +227,7 @@
           "translation": {
             "x": -19.886,
             "y": 166.0362,
-            "z": 0.2036
+            "z": 0.7
           },
           "scale3_d": {
             "x": 1.0,
@@ -260,7 +260,7 @@
           "translation": {
             "x": 55.9334,
             "y": 154.2707,
-            "z": 0.0
+            "z": 0.6
           },
           "scale3_d": {
             "x": 1.0,

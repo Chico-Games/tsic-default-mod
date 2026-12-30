@@ -192,39 +192,6 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": 1,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "layout_definition": "LYD_TableChairs",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": 150.0,
-            "y": -600.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
           "seed_offset": 2,
           "search_queries": [],
           "tile_requirements": [],
@@ -258,39 +225,6 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": 3,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "layout_definition": "LYD_TableChairs",
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 1.0,
-            "w": 6.123233995736766e-17
-          },
-          "translation": {
-            "x": 250.0,
-            "y": -170.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
           "seed_offset": 4,
           "search_queries": [],
           "tile_requirements": [],
@@ -307,7 +241,7 @@
           },
           "translation": {
             "x": -250.0,
-            "y": 190.0,
+            "y": 165.0,
             "z": 0.0
           },
           "scale3_d": {
@@ -538,7 +472,7 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": -250.0,
+            "x": -250.45,
             "y": -600.0,
             "z": 185.0
           },
@@ -769,7 +703,7 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": -250.0,
+            "x": -221.84,
             "y": 600.0,
             "z": 185.0
           },
@@ -824,7 +758,7 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": 487.5,
+            "x": 486.96,
             "y": -600.0,
             "z": 250.0
           },
@@ -1036,7 +970,7 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": 512.5,
+            "x": 513.04,
             "y": -300.0,
             "z": 250.0
           },
@@ -1092,7 +1026,7 @@
           },
           "translation": {
             "x": 362.5,
-            "y": 175.0,
+            "y": 175.54,
             "z": 250.0
           },
           "scale3_d": {
@@ -2402,39 +2336,6 @@
             "z": 1.0
           }
         }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 5,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.707107,
-            "w": -0.707107
-          },
-          "translation": {
-            "x": 560.0,
-            "y": 580.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
       }
     ],
     "weighted_chance": 1000,

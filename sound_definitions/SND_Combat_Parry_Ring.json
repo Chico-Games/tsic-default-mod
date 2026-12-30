@@ -3,9 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Combat/Feedback/SW_Combat_ParryRing.SW_Combat_ParryRing"
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Parry_Ring.SW_Guard_Parry_Ring"
     ],
-    "volume": 0.7,
+    "volume": 0.515,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
     "max_concurrent": 2
   }
 }

@@ -3,7 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Characters/Enemies/Janitor/Animations/Audio/Wavs/Sizzle_Frying_Pan_Fienup_001.Sizzle_Frying_Pan_Fienup_001"
-    ]
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Status_Acid_Loop.SW_Status_Acid_Loop"
+    ],
+    "volume": 0.19,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "max_concurrent": 3
   }
 }

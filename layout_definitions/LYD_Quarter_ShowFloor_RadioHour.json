@@ -7,8 +7,8 @@
     "layout_objects": [
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
@@ -18,7 +18,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StoreWall_TumblingBlocks_DF",
+        "layout_definition": "LYD_StoreWall_TumblingBlocks_Windows",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -194,7 +194,7 @@
           "translation": {
             "x": -160.0,
             "y": 40.0,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -225,9 +225,9 @@
             "w": 0.438371147
           },
           "translation": {
-            "x": -181.1297,
-            "y": 3.2096,
-            "z": 0.0
+            "x": -181.13,
+            "y": 3.21,
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -258,9 +258,9 @@
             "w": 0.342020143
           },
           "translation": {
-            "x": 175.0,
-            "y": -0.0,
-            "z": 0.0001
+            "x": 176.07,
+            "y": 1.27,
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -291,9 +291,9 @@
             "w": 0.342020143
           },
           "translation": {
-            "x": 159.5731,
-            "y": -18.3851,
-            "z": -3.0
+            "x": 159.57,
+            "y": -18.39,
+            "z": -2.6
           },
           "scale3_d": {
             "x": 1.0,
@@ -326,7 +326,7 @@
           "translation": {
             "x": 35.0,
             "y": 160.0,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -359,7 +359,7 @@
           "translation": {
             "x": 35.0,
             "y": 160.0,
-            "z": 0.0
+            "z": 4.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -392,7 +392,7 @@
           "translation": {
             "x": -0.0733,
             "y": -5.2014,
-            "z": 0.3206
+            "z": 0.82
           },
           "scale3_d": {
             "x": 1.0,

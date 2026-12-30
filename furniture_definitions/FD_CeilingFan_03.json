@@ -4,6 +4,12 @@
   "class": "UFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.FanSqueak",
+      "hear_within": 600.0,
+      "hear_from_below": 4000.0
+    },
+    "material_class": "metal",
     "display_name": "Black Three-Blade Ceiling Fan",
     "level": 1,
     "default_world_gen_gameplay_tags": [],

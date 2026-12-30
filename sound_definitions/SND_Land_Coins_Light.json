@@ -1,0 +1,17 @@
+{
+  "id": "Land.Coins.Light",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Coins_Light_01.SW_Land_Coins_Light_01",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Coins_Light_02.SW_Land_Coins_Light_02",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Coins_Light_03.SW_Land_Coins_Light_03",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Coins_Light_04.SW_Land_Coins_Light_04",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Coins_Light_05.SW_Land_Coins_Light_05"
+    ],
+    "volume": 0.523,
+    "pitch_variance": 0.06,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Land.SAT_SFX_Land",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Landing.SCC_SFX_Landing"
+  }
+}

@@ -4,6 +4,8 @@
   "class": "UToggleableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "impact_sound_slot": "Furniture.Land.Lamp",
+    "material_class": "metal",
     "starts_toggled_on": true,
     "toggle_on_cue_tag": "",
     "toggle_off_cue_tag": "",
@@ -125,7 +127,7 @@
               "z": 1
             }
           },
-          "intensity": 1500,
+          "intensity": 3000,
           "attenuation_radius": 921.437,
           "casts_shadows": true,
           "light_color": {

@@ -1,0 +1,344 @@
+{
+  "id": "FD_Effigy_FirePallets_FC",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_FirePallets_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "wood",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_FirePallets.SM_Effigy_FirePallets",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_WoodenTableLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Pallet Fire",
+    "description": "Leaning pallets stuffed with burning furniture.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 55.0
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 75.0,
+          "y": 75.0,
+          "z": 55.0
+        },
+        "gameplay_effects": [
+          {
+            "gameplay_effect_class": "/Script/TSIC.GE_OnFireDebuff",
+            "set_by_caller_magnitudes": [
+              {
+                "data_tag": "SetByCaller.Damage.Amount",
+                "magnitude": 5.0
+              }
+            ]
+          }
+        ],
+        "effect_interval": 1.0,
+        "team_filter": {
+          "name": "ALL_PAWNS",
+          "value": 0
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 2.35,
+          "y": 9.83,
+          "z": 10.26
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 91.11,
+          "y": 109.71,
+          "z": 10.26
+        }
+      },
+      {
+        "offset": {
+          "x": 6.92,
+          "y": -6.09,
+          "z": 30.78
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 97.94,
+          "y": 97.37,
+          "z": 10.26
+        }
+      },
+      {
+        "offset": {
+          "x": 11.27,
+          "y": -7.37,
+          "z": 51.3
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 106.95,
+          "y": 104.02,
+          "z": 10.26
+        }
+      },
+      {
+        "offset": {
+          "x": 11.55,
+          "y": 2.42,
+          "z": 71.82
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 115.22,
+          "y": 93.51,
+          "z": 10.26
+        }
+      },
+      {
+        "offset": {
+          "x": 15.62,
+          "y": -17.13,
+          "z": 92.34
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 64.29,
+          "y": 61.73,
+          "z": 10.26
+        }
+      },
+      {
+        "offset": {
+          "x": 4.29,
+          "y": -9.31,
+          "z": 112.85
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 45.39,
+          "y": 44.19,
+          "z": 10.26
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -9.51,
+          "y": 13.81,
+          "z": 12.31
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 56.62,
+          "y": 94.93,
+          "z": 8.31
+        }
+      },
+      {
+        "offset": {
+          "x": -1.8,
+          "y": -8.86,
+          "z": 36.93
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 59.95,
+          "y": 70.46,
+          "z": 8.31
+        }
+      },
+      {
+        "offset": {
+          "x": 0.37,
+          "y": 11.44,
+          "z": 61.56
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 66.1,
+          "y": 61.34,
+          "z": 8.31
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "has_static_v_f_x": true,
+    "static_v_f_x": {
+      "v_f_x_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 90.0
+        },
+        "scale3_d": {
+          "x": 1.7,
+          "y": 1.7,
+          "z": 1.7
+        }
+      },
+      "b_attach_to_entity": true,
+      "attach_socket_name": "None",
+      "niagara_system": "/Game/Furniture/Effigies/Effects/NS_Fire_Pile.NS_Fire_Pile"
+    },
+    "additional_static_v_f_x": [],
+    "has_static_lights": true,
+    "static_light": {
+      "light_datas": [
+        {
+          "light_type": {
+            "name": "POINT_LIGHT",
+            "value": 0
+          },
+          "relative_transform": {
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "translation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 95.0
+            },
+            "scale3_d": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "intensity": 900.0,
+          "attenuation_radius": 950.0,
+          "casts_shadows": false,
+          "light_color": {
+            "r": 255,
+            "g": 176,
+            "b": 105,
+            "a": 255
+          },
+          "source_radius": 30.0,
+          "soft_source_radius": 30.0,
+          "volumetric_scattering_intensity": 1.0,
+          "flickers_like_fire": true
+        }
+      ]
+    },
+    "has_static_audio": true,
+    "static_audio": {
+      "sound": "Furniture.Loop.FireSmall",
+      "volume_multiplier": 2.2,
+      "pitch_multiplier": 1.0,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "audio_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 35.0
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "attenuation_distance": 1100,
+      "fade_in_time": 0,
+      "fade_out_time": 0.3
+    },
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_FirePallets.GCS_Effigy_FirePallets"
+  }
+}

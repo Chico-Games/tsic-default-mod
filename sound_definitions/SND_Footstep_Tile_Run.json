@@ -1,0 +1,18 @@
+{
+  "id": "Footstep.Tile.Run",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Tile_Run_01.SW_Step_Tile_Run_01",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Tile_Run_02.SW_Step_Tile_Run_02",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Tile_Run_03.SW_Step_Tile_Run_03",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Tile_Run_04.SW_Step_Tile_Run_04",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Tile_Run_05.SW_Step_Tile_Run_05",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Tile_Run_06.SW_Step_Tile_Run_06"
+    ],
+    "volume": 1.441,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Step.SAT_SFX_Step",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

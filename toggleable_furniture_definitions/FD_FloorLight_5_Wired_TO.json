@@ -4,6 +4,18 @@
   "class": "UToggleableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.LampBuzz",
+      "hear_within": 220.0,
+      "hear_from_below": 320.0,
+      "offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0
+      }
+    },
+    "impact_sound_slot": "Furniture.Land.Lamp",
+    "material_class": "metal",
     "harvest": {
       "yield": [
         {
@@ -137,9 +149,9 @@
               "z": 1
             }
           },
-          "intensity": 500,
+          "intensity": 1000,
           "attenuation_radius": 800,
-          "casts_shadows": false,
+          "casts_shadows": true,
           "light_color": {
             "b": 107,
             "g": 180,
@@ -346,7 +358,7 @@
     "meta_tags": [],
     "is_pingable": false,
     "static_mesh": "/Game/Furniture/Lights/Meshes/SM_FloorLight_002_a_Wired.SM_FloorLight_002_a_Wired",
-    "casts_shadow": true,
+    "casts_shadow": false,
     "collision_profile_name": {
       "name": "Furniture"
     },

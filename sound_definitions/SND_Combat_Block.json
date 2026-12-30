@@ -3,11 +3,17 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Impacts/SW_Impact_MetalBlock_01.SW_Impact_MetalBlock_01",
-      "/Game/Shared/Audio/Impacts/SW_Impact_MetalBlock_02.SW_Impact_MetalBlock_02",
-      "/Game/Shared/Audio/Impacts/SW_Impact_MetalBlock_03.SW_Impact_MetalBlock_03"
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Block_01.SW_Guard_Block_01",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Block_02.SW_Guard_Block_02",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Block_03.SW_Guard_Block_03",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Block_04.SW_Guard_Block_04",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Block_05.SW_Guard_Block_05",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Block_06.SW_Guard_Block_06",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Block_07.SW_Guard_Block_07"
     ],
-    "pitch_variance": 0.06,
-    "max_concurrent": 4
+    "volume": 1.995,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "max_concurrent": 3
   }
 }

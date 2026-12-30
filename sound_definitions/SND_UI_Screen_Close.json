@@ -3,7 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Takes/Simple_Click_Sound_8.Simple_Click_Sound_8"
-    ]
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Book_Close_01.SW_UI_Book_Close_01",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Book_Close_02.SW_UI_Book_Close_02"
+    ],
+    "volume": 0.83,
+    "pitch_variance": 0.03,
+    "max_concurrent": 1
   }
 }

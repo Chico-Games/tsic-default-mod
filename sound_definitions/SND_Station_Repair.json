@@ -3,9 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Reparing_item_2.Reparing_item_2"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Repair.SW_Station_Repair"
     ],
-    "max_duration": 1.5,
+    "volume": 0.9,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
     "fade_out_duration": 0.3
   }
 }

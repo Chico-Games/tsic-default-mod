@@ -40,8 +40,8 @@
       },
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
@@ -51,7 +51,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StoreWall_NavyPebbles_DF",
+        "layout_definition": "LYD_StoreWall_NavyPebbles_Windows",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -128,7 +128,7 @@
           "translation": {
             "x": 0.0,
             "y": 0.0,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -161,7 +161,7 @@
           "translation": {
             "x": 104.0174,
             "y": 81.2673,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -227,7 +227,7 @@
           "translation": {
             "x": 109.433,
             "y": -73.8135,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -293,7 +293,7 @@
           "translation": {
             "x": -36.3841,
             "y": -126.8865,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -326,7 +326,7 @@
           "translation": {
             "x": -131.9196,
             "y": -4.6067,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -392,7 +392,7 @@
           "translation": {
             "x": -49.4481,
             "y": 122.3883,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -456,9 +456,9 @@
             "w": 1.0
           },
           "translation": {
-            "x": -90.0,
+            "x": -94.03,
             "y": -240.0,
-            "z": -0.0
+            "z": 0.1
           },
           "scale3_d": {
             "x": 1.0,

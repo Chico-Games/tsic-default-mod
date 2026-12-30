@@ -3,12 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Impacts/Water/SW_Impact_Water_01.SW_Impact_Water_01",
-      "/Game/Shared/Audio/Impacts/Water/SW_Impact_Water_02.SW_Impact_Water_02",
-      "/Game/Shared/Audio/Impacts/Water/SW_Impact_Water_03.SW_Impact_Water_03"
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Liquid_01.SW_Handle_Liquid_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Liquid_02.SW_Handle_Liquid_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Liquid_03.SW_Handle_Liquid_03"
     ],
-    "volume": 0.25,
-    "max_duration": 0.4,
+    "volume": 0.333,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2,
     "fade_out_duration": 0.15
   }
 }

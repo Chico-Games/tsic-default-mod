@@ -3,10 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Combat/Feedback/SW_Combat_Telegraph_Heavy.SW_Combat_Telegraph_Heavy"
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Warn_Heavy_01.SW_Warn_Heavy_01",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Warn_Heavy_02.SW_Warn_Heavy_02",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Warn_Heavy_03.SW_Warn_Heavy_03"
     ],
-    "volume": 0.6,
-    "pitch_variance": 0.05,
-    "max_concurrent": 3
+    "volume": 0.433,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "max_concurrent": 2
   }
 }

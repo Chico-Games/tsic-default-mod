@@ -7,8 +7,8 @@
     "layout_objects": [
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
@@ -18,7 +18,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StoreWall_CreamFibre_DF",
+        "layout_definition": "LYD_StoreWall_CreamFibre_Windows",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -227,7 +227,7 @@
           "translation": {
             "x": 75.093,
             "y": -212.6623,
-            "z": 0.006
+            "z": 0.51
           },
           "scale3_d": {
             "x": 1.0,
@@ -258,9 +258,9 @@
             "w": -0.052335956
           },
           "translation": {
-            "x": 164.7215,
-            "y": -207.6493,
-            "z": 0.006
+            "x": 164.72,
+            "y": -207.65,
+            "z": 0.01
           },
           "scale3_d": {
             "x": 1.0,
@@ -291,8 +291,8 @@
             "w": -0.052335956
           },
           "translation": {
-            "x": 165.4181,
-            "y": -201.0219,
+            "x": 165.42,
+            "y": -201.02,
             "z": 0.0
           },
           "scale3_d": {
@@ -357,9 +357,9 @@
             "w": 0.438371147
           },
           "translation": {
-            "x": 155.0,
-            "y": 70.0,
-            "z": 0.0
+            "x": 153.55,
+            "y": 71.86,
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -390,9 +390,9 @@
             "w": 0.984807753
           },
           "translation": {
-            "x": 9.9116,
-            "y": 10.0322,
-            "z": 0.0
+            "x": 9.03,
+            "y": 11.56,
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,

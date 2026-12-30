@@ -3,7 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Character/SW_Throw_Release.SW_Throw_Release"
-    ]
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Throw_01.SW_Player_Throw_01",
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Throw_02.SW_Player_Throw_02",
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Throw_03.SW_Player_Throw_03",
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Throw_04.SW_Player_Throw_04"
+    ],
+    "volume": 1.014,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

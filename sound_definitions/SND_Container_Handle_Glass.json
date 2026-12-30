@@ -3,11 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Impacts/Glass/SW_Impact_Glass_01.SW_Impact_Glass_01",
-      "/Game/Shared/Audio/Impacts/Glass/SW_Impact_Glass_02.SW_Impact_Glass_02",
-      "/Game/Shared/Audio/Impacts/Glass/SW_Impact_Glass_03.SW_Impact_Glass_03"
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Glass_01.SW_Handle_Glass_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Glass_02.SW_Handle_Glass_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Glass_03.SW_Handle_Glass_03"
     ],
-    "volume": 0.25,
-    "pitch_variance": 0.06
+    "volume": 0.294,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2
   }
 }

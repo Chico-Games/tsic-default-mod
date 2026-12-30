@@ -1,0 +1,214 @@
+{
+  "id": "FD_Effigy_Climb_DF",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_Climb_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "wood",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_Climb.SM_Effigy_Climb",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Climbing Legs",
+    "description": "Mannequin legs climbing garden steps.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.57,
+          "y": 26.19,
+          "z": 17.35
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 60.82,
+          "y": 118.24,
+          "z": 17.35
+        }
+      },
+      {
+        "offset": {
+          "x": 2.49,
+          "y": 99.21,
+          "z": 52.04
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 18.63,
+          "y": 43.2,
+          "z": 17.35
+        }
+      },
+      {
+        "offset": {
+          "x": -2.24,
+          "y": 68.54,
+          "z": 86.73
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 18.92,
+          "y": 34.13,
+          "z": 17.35
+        }
+      },
+      {
+        "offset": {
+          "x": -0.7,
+          "y": 28.01,
+          "z": 121.43
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 59.03,
+          "y": 52.45,
+          "z": 17.35
+        }
+      },
+      {
+        "offset": {
+          "x": 0.01,
+          "y": -7.44,
+          "z": 156.12
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 20.62,
+          "y": 60.82,
+          "z": 17.35
+        }
+      },
+      {
+        "offset": {
+          "x": -0.0,
+          "y": -18.16,
+          "z": 190.81
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 17.96,
+          "y": 45.56,
+          "z": 17.35
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.86,
+          "y": 111.27,
+          "z": 20.82
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 18.03,
+          "y": 28.71,
+          "z": 16.82
+        }
+      },
+      {
+        "offset": {
+          "x": 2.01,
+          "y": 97.6,
+          "z": 62.45
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 16.15,
+          "y": 37.62,
+          "z": 16.82
+        }
+      },
+      {
+        "offset": {
+          "x": 0.22,
+          "y": 50.78,
+          "z": 104.08
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 17.88,
+          "y": 25.15,
+          "z": 16.82
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_Climb.GCS_Effigy_Climb"
+  }
+}

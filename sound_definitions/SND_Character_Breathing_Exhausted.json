@@ -3,8 +3,9 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Male_running_loop__Breathing_.Male_running_loop__Breathing_"
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Player_Tired_Loop.SW_Player_Tired_Loop"
     ],
-    "volume": 0.55
+    "volume": 0.433,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

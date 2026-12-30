@@ -3,17 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Critters/SW_Critter_Bat_Squeak_01.SW_Critter_Bat_Squeak_01",
-      "/Game/Shared/Audio/Critters/SW_Critter_Bat_Squeak_02.SW_Critter_Bat_Squeak_02",
-      "/Game/Shared/Audio/Critters/SW_Critter_Bat_Squeak_03.SW_Critter_Bat_Squeak_03",
-      "/Game/Shared/Audio/Critters/SW_Critter_Bat_Squeak_04.SW_Critter_Bat_Squeak_04",
-      "/Game/Shared/Audio/Critters/SW_Critter_Bat_Squeak_05.SW_Critter_Bat_Squeak_05",
-      "/Game/Shared/Audio/Critters/SW_Critter_Bat_Squeak_06.SW_Critter_Bat_Squeak_06",
-      "/Game/Shared/Audio/Critters/SW_Critter_Bat_Squeak_07.SW_Critter_Bat_Squeak_07",
-      "/Game/Shared/Audio/Critters/SW_Critter_Bat_Squeak_08.SW_Critter_Bat_Squeak_08"
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Bat_Chitter_01.SW_Animal_Bat_Chitter_01",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Bat_Chitter_02.SW_Animal_Bat_Chitter_02",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Bat_Chitter_03.SW_Animal_Bat_Chitter_03",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Bat_Chitter_04.SW_Animal_Bat_Chitter_04"
     ],
-    "volume": 0.25,
-    "pitch_variance": 0.1,
-    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_Prop_Small.SAT_Prop_Small"
+    "volume": 0.275,
+    "pitch_variance": 0.08,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 2
   }
 }

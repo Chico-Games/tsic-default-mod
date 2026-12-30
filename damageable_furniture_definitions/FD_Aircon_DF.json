@@ -4,6 +4,13 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.VentAir",
+      "hear_within": 500.0,
+      "hear_from_below": 4000.0
+    },
+    "impact_sound_slot": "Furniture.Land.Appliance",
+    "material_class": "metal",
     "starting_health": 146,
     "furniture_armour": 2,
     "destructible_collection": "/Game/Furniture/CarPark/GeometryCollections/GCS_AirConLarge_01a.GCS_AirConLarge_01a",

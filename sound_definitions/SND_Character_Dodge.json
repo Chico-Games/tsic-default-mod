@@ -1,0 +1,16 @@
+{
+  "id": "Character.Dodge",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Dodge_01.SW_Player_Dodge_01",
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Dodge_02.SW_Player_Dodge_02",
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Dodge_03.SW_Player_Dodge_03",
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Dodge_04.SW_Player_Dodge_04",
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Dodge_05.SW_Player_Dodge_05"
+    ],
+    "volume": 0.67,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
+  }
+}

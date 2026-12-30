@@ -3,9 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Combat/Feedback/SW_Combat_Telegraph_Unblockable.SW_Combat_Telegraph_Unblockable"
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Warn_Unblockable.SW_Warn_Unblockable"
     ],
-    "volume": 0.85,
+    "volume": 0.79,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
     "max_concurrent": 2
   }
 }

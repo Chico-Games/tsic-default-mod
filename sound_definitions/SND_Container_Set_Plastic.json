@@ -1,0 +1,15 @@
+{
+  "id": "Container.Set.Plastic",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Plastic_01.SW_Set_Plastic_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Plastic_02.SW_Set_Plastic_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Plastic_03.SW_Set_Plastic_03"
+    ],
+    "volume": 0.479,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2
+  }
+}

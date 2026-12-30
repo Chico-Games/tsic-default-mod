@@ -4,6 +4,8 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "impact_sound_slot": "Furniture.Land.Trolley",
+    "material_class": "metal",
     "starting_health": 80,
     "furniture_armour": 1,
     "destructible_collection": "/Game/Furniture/SCPLab/GeometryCollections/GCS_SCP_GasTrolley.GCS_SCP_GasTrolley",

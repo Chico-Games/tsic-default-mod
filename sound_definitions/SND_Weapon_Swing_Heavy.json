@@ -1,0 +1,17 @@
+{
+  "id": "Weapon.Swing.Heavy",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Heavy_01.SW_Swing_Heavy_01",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Heavy_02.SW_Swing_Heavy_02",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Heavy_03.SW_Swing_Heavy_03",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Heavy_04.SW_Swing_Heavy_04",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Heavy_05.SW_Swing_Heavy_05"
+    ],
+    "volume": 1.271,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Combat.SCC_SFX_Combat"
+  }
+}

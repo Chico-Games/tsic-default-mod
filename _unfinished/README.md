@@ -7,16 +7,15 @@ second pack.
 
 ## enemy_definitions / behavior_definitions / perception_definitions
 
-Four enemies whose behaviour, perception, attacks and drop tables were authored
+Three enemies whose behaviour, perception, attacks and drop tables were authored
 but whose character blueprint was never made. While they sat in the live pack
 the game claimed to have ten enemy types and could spawn five: worldgen picked
 one, the class pointer resolved to nothing, and the pawn silently failed to
-spawn (GH #284). They are parked rather than deleted because three of them are
+spawn (GH #284). They are parked rather than deleted because two of them are
 the head start on open work:
 
 | Definition | Missing asset | Issue |
 |---|---|---|
-| `ED_Chef` + `BHV_Chef` + `PRC_Chef` | `CH_Chef` | #52 Enemy: Cook (Restaurant) |
 | `ED_CarParkAttendant` + `BHV_` + `PRC_` | `CH_CarParkAttendant` | #51 Enemy: Car Park Attendant |
 | `ED_SunPillow` + `BHV_` + `PRC_` | `CH_SunPillow` | #49 Enemy: Kids (Pillow Enemy) |
 | `ED_FlyingDrone` | names no class at all | — |
@@ -44,5 +43,4 @@ crafted or found as a labelled cardboard box that cannot swing, and failed
 
 To finish one: build it per `docs/melee-weapon-setup-guide.md` (mesh under the
 weapon's `Content/` folder, an `AS_<Name>` ability set, montages with hitbox
-notifies), then move its three files back to the pack root. `ID_Crowbar_EQ`
-stays live: it has a mesh (`SM_Crowbar`) but still no ability set.
+notifies), then move its three files back to the pack root.

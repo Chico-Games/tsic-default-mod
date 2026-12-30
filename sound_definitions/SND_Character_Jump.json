@@ -1,0 +1,15 @@
+{
+  "id": "Character.Jump",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Jump_01.SW_Player_Jump_01",
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Jump_02.SW_Player_Jump_02",
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Jump_03.SW_Player_Jump_03",
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Player_Jump_04.SW_Player_Jump_04"
+    ],
+    "volume": 0.535,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
+  }
+}

@@ -4,6 +4,34 @@
   "class": "UFurnitureWithComponentsDefinition",
   "schema_version": 2,
   "properties": {
+    "has_static_audio": true,
+    "static_audio": {
+      "sound": "Furniture.Loop.FirePit",
+      "volume_multiplier": 1.0,
+      "pitch_multiplier": 1.0,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "audio_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 60.0
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "fade_out_time": 0.3
+    },
+    "material_class": "wood",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
@@ -75,7 +103,7 @@
           },
           "source_radius": 40.0,
           "volumetric_scattering_intensity": 2.0,
-          "flicker_chance": 1.0
+          "flickers_like_fire": true
         }
       ]
     },

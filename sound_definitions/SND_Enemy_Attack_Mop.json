@@ -1,0 +1,16 @@
+{
+  "id": "Enemy.Attack.Mop",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Mop_01.SW_Enemy_Mop_01",
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Mop_02.SW_Enemy_Mop_02",
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Mop_03.SW_Enemy_Mop_03",
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Mop_04.SW_Enemy_Mop_04",
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Mop_05.SW_Enemy_Mop_05"
+    ],
+    "volume": 1.995,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Heavy.SAT_SFX_Heavy"
+  }
+}

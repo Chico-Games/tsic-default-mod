@@ -4,6 +4,7 @@
   "class": "UFurnitureWithComponentsDefinition",
   "schema_version": 2,
   "properties": {
+    "material_class": "wood",
     "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_WickerManLit.SM_Effigy_WickerManLit",
     "casts_shadow": true,
     "collision_profile_name": {
@@ -236,160 +237,21 @@
           "w": 1
         },
         "translation": {
-          "x": 0.0,
-          "y": 0.0,
-          "z": 175.0
+          "x": 0,
+          "y": 0,
+          "z": 170
         },
         "scale3_d": {
-          "x": 0.54,
-          "y": 0.54,
-          "z": 0.54
+          "x": 1.6,
+          "y": 1.6,
+          "z": 6
         }
       },
       "b_attach_to_entity": true,
       "attach_socket_name": "None",
-      "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Big.NS_Fire_Big"
+      "niagara_system": "/Game/Furniture/Effigies/Effects/NS_Fire_Pile.NS_Fire_Pile"
     },
-    "additional_static_v_f_x": [
-      {
-        "v_f_x_transform": {
-          "rotation": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "w": 1
-          },
-          "translation": {
-            "x": -45.0,
-            "y": 0.0,
-            "z": 45.0
-          },
-          "scale3_d": {
-            "x": 3.6,
-            "y": 3.6,
-            "z": 3.6
-          }
-        },
-        "b_attach_to_entity": true,
-        "attach_socket_name": "None",
-        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Torch.NS_Fire_Torch"
-      },
-      {
-        "v_f_x_transform": {
-          "rotation": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "w": 1
-          },
-          "translation": {
-            "x": 45.0,
-            "y": 0.0,
-            "z": 45.0
-          },
-          "scale3_d": {
-            "x": 3.6,
-            "y": 3.6,
-            "z": 3.6
-          }
-        },
-        "b_attach_to_entity": true,
-        "attach_socket_name": "None",
-        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Torch.NS_Fire_Torch"
-      },
-      {
-        "v_f_x_transform": {
-          "rotation": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "w": 1
-          },
-          "translation": {
-            "x": -175.0,
-            "y": 0.0,
-            "z": 335.0
-          },
-          "scale3_d": {
-            "x": 2.52,
-            "y": 2.52,
-            "z": 2.52
-          }
-        },
-        "b_attach_to_entity": true,
-        "attach_socket_name": "None",
-        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Torch.NS_Fire_Torch"
-      },
-      {
-        "v_f_x_transform": {
-          "rotation": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "w": 1
-          },
-          "translation": {
-            "x": 170.0,
-            "y": 0.0,
-            "z": 340.0
-          },
-          "scale3_d": {
-            "x": 2.16,
-            "y": 2.16,
-            "z": 2.16
-          }
-        },
-        "b_attach_to_entity": true,
-        "attach_socket_name": "None",
-        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Torch.NS_Fire_Torch"
-      },
-      {
-        "v_f_x_transform": {
-          "rotation": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "w": 1
-          },
-          "translation": {
-            "x": 50.0,
-            "y": 0.0,
-            "z": 290.0
-          },
-          "scale3_d": {
-            "x": 3.0,
-            "y": 3.0,
-            "z": 3.0
-          }
-        },
-        "b_attach_to_entity": true,
-        "attach_socket_name": "None",
-        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Torch.NS_Fire_Torch"
-      },
-      {
-        "v_f_x_transform": {
-          "rotation": {
-            "x": 0,
-            "y": 0,
-            "z": 0,
-            "w": 1
-          },
-          "translation": {
-            "x": -45.0,
-            "y": -10.0,
-            "z": 230.0
-          },
-          "scale3_d": {
-            "x": 3.0,
-            "y": 3.0,
-            "z": 3.0
-          }
-        },
-        "b_attach_to_entity": true,
-        "attach_socket_name": "None",
-        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Torch.NS_Fire_Torch"
-      }
-    ],
+    "additional_static_v_f_x": [],
     "has_static_lights": true,
     "static_light": {
       "light_datas": [
@@ -434,8 +296,8 @@
     },
     "has_static_audio": true,
     "static_audio": {
-      "sound": "Furniture.Loop.Fire",
-      "volume_multiplier": 0.6,
+      "sound": "Furniture.Loop.FirePyre",
+      "volume_multiplier": 1.0,
       "pitch_multiplier": 1.0,
       "b_looping": true,
       "b_attach_to_entity": true,

@@ -62,7 +62,7 @@
           "translation": {
             "x": 620.0,
             "y": 300.0,
-            "z": 0.0
+            "z": 17.4
           },
           "scale3_d": {
             "x": 1.0,
@@ -306,7 +306,7 @@
           },
           "translation": {
             "x": -600.0,
-            "y": -737.5,
+            "y": -737.05,
             "z": 250.0
           },
           "scale3_d": {
@@ -386,7 +386,7 @@
           },
           "translation": {
             "x": -300.0,
-            "y": -737.5,
+            "y": -737.05,
             "z": 250.0
           },
           "scale3_d": {
@@ -441,7 +441,7 @@
           },
           "translation": {
             "x": -580.0,
-            "y": -405.0,
+            "y": -404.46,
             "z": 250.0
           },
           "scale3_d": {
@@ -521,7 +521,7 @@
           },
           "translation": {
             "x": 0.0,
-            "y": -737.5,
+            "y": -737.05,
             "z": 250.0
           },
           "scale3_d": {
@@ -1075,8 +1075,41 @@
             "w": 1.0
           },
           "translation": {
-            "x": -480.0,
-            "y": -340.0,
+            "x": -150.0,
+            "y": -678.5,
+            "z": 0.0
+          },
+          "scale3_d": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        },
+        "layout_definition": "LYD_ScanCase_Spot"
+      },
+      {
+        "layout_actor_type": {
+          "name": "LAYOUT",
+          "value": 1
+        },
+        "b_visual_helper": false,
+        "definition_filter": {
+          "seed_offset": 6,
+          "search_queries": [],
+          "tile_requirements": [],
+          "spawn_chance_over": 0.0,
+          "spawn_chance_under": 1.0
+        },
+        "transform": {
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "translation": {
+            "x": 450.0,
+            "y": -679.5,
             "z": 0.0
           },
           "scale3_d": {

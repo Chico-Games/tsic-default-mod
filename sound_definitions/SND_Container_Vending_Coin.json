@@ -3,8 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Stations/SW_Vending_CoinInsert.SW_Vending_CoinInsert"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Coin_01.SW_Station_Coin_01",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Coin_02.SW_Station_Coin_02"
     ],
-    "volume": 0.7
+    "volume": 0.988,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

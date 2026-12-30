@@ -4,7 +4,7 @@ local LOGS = {
   {
     title = "DURHAM OS v1.0.0 - SYSTEM INITIALIZATION LOG 001",
     body = {
-      "DATE: 14/12/1983    TIME: 08:30 AM",
+      "DATE: 14/12    TIME: 08:30 AM",
       "SYSADMIN: KATIE",
       "",
       "Welcome everyone! This is the very first log of the very",
@@ -24,7 +24,7 @@ local LOGS = {
     title = "DURHAM OS // UNTITLED LOG ENTRY 002",
     body = {
       "USER: GARY",
-      "TIMESTAMP: 18/12/1983 - 10:14 AM",
+      "TIMESTAMP: 18/12 - 10:14 AM",
       "",
       "SEARCH INVENTORY",
       "WHERE ARE THE PINE DROP LEAF TABLES",
@@ -41,7 +41,7 @@ local LOGS = {
     title = "DURHAM OS // SYSADMIN DIARY // LOG 01",
     body = {
       "USER: KATIE_IT",
-      "DATE: 08/01/1984    TIME: 05:30 PM",
+      "DATE: 08/01    TIME: 05:30 PM",
       "",
       "I am officially set up in my own tech room and settled in!",
       "",
@@ -63,7 +63,7 @@ local LOGS = {
     title = "DURHAM OS // SYSADMIN DIARY // LOG 02",
     body = {
       "USER: KATIE_IT",
-      "DATE: 16/01/1984    TIME: 09:48 PM",
+      "DATE: 16/01    TIME: 09:48 PM",
       "",
       "I've decided to start keeping backup floppy disks for all",
       "programs and logs. For some reason, the main server data",
@@ -83,7 +83,7 @@ local LOGS = {
     title = "DURHAM OS // SYSADMIN DIARY // LOG 03",
     body = {
       "USER: KATIE_IT",
-      "DATE: 19/01/1984    TIME: 03:14 AM",
+      "DATE: 19/01    TIME: 03:14 AM",
       "",
       "Who knew the store could be such a maze in the dark? I went",
       "to get a snack from the vending machines and got completely",

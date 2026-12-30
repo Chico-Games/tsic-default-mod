@@ -1,0 +1,17 @@
+{
+  "id": "Land.Wood.Medium",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Wood_Medium_01.SW_Land_Wood_Medium_01",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Wood_Medium_02.SW_Land_Wood_Medium_02",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Wood_Medium_03.SW_Land_Wood_Medium_03",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Wood_Medium_04.SW_Land_Wood_Medium_04",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Wood_Medium_05.SW_Land_Wood_Medium_05"
+    ],
+    "volume": 1.315,
+    "pitch_variance": 0.06,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Land.SAT_SFX_Land",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Landing.SCC_SFX_Landing"
+  }
+}

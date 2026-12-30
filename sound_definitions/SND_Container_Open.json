@@ -3,7 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Takes/Simple_Click_Sound_12.Simple_Click_Sound_12"
-    ]
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Cupboard_Open_01.SW_Container_Cupboard_Open_01",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Cupboard_Open_02.SW_Container_Cupboard_Open_02",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Cupboard_Open_03.SW_Container_Cupboard_Open_03",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Cupboard_Open_04.SW_Container_Cupboard_Open_04"
+    ],
+    "volume": 0.852,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

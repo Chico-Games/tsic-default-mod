@@ -3,7 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/World/SW_Pickup_Start.SW_Pickup_Start"
-    ]
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Pickup_Start_01.SW_Pickup_Start_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Pickup_Start_02.SW_Pickup_Start_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Pickup_Start_03.SW_Pickup_Start_03",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Pickup_Start_04.SW_Pickup_Start_04"
+    ],
+    "volume": 0.368,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2
   }
 }

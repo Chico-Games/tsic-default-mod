@@ -3,7 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/World/Elevator/SW_Elev_CallClick.SW_Elev_CallClick"
-    ]
+      "/Game/Shared/Audio/SFX/World/SW_Lift_Call_01.SW_Lift_Call_01",
+      "/Game/Shared/Audio/SFX/World/SW_Lift_Call_02.SW_Lift_Call_02"
+    ],
+    "volume": 1.094,
+    "pitch_variance": 0.02,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

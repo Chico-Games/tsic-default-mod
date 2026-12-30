@@ -40,8 +40,8 @@
       },
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
@@ -51,7 +51,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StoreWall_RoseSprig_DF",
+        "layout_definition": "LYD_StoreWall_RoseSprig_Windows",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -128,7 +128,7 @@
           "translation": {
             "x": 0.0,
             "y": 5.0,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -161,7 +161,7 @@
           "translation": {
             "x": 45.1467,
             "y": 129.0394,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -194,7 +194,7 @@
           "translation": {
             "x": 44.4626,
             "y": 127.16,
-            "z": 0.0
+            "z": 2.29
           },
           "scale3_d": {
             "x": 1.0,
@@ -227,7 +227,7 @@
           "translation": {
             "x": 129.9946,
             "y": 27.9216,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -260,7 +260,7 @@
           "translation": {
             "x": 84.848,
             "y": -96.1179,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -293,7 +293,7 @@
           "translation": {
             "x": 83.5624,
             "y": -94.5858,
-            "z": 0.0
+            "z": 2.29
           },
           "scale3_d": {
             "x": 1.0,
@@ -326,7 +326,7 @@
           "translation": {
             "x": -45.1467,
             "y": -119.0394,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -359,7 +359,7 @@
           "translation": {
             "x": -130.7154,
             "y": -13.3708,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -425,7 +425,7 @@
           "translation": {
             "x": -88.3252,
             "y": 103.0951,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,

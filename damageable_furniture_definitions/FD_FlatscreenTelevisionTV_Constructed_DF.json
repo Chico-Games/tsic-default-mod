@@ -4,6 +4,8 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "impact_sound_slot": "Furniture.Land.Television",
+    "material_class": "plastic",
     "starting_health": 400,
     "furniture_armour": 3,
     "destructible_collection": "/Game/Furniture/Televisions/GeometryCollections/GCS_TV_CRT.GCS_TV_CRT",
@@ -116,6 +118,24 @@
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
+    },
+    "screen_light": {
+      "colours": "/Game/Furniture/Televisions/Advert/C_DurhamAdverts.C_DurhamAdverts",
+      "loop_seconds": 145.4667,
+      "shapes": "/Game/Furniture/Televisions/Advert/Materials/M_ScreenLightShapes.M_ScreenLightShapes",
+      "glimpses": 12,
+      "material_slot": 4,
+      "centre": {
+        "x": -7.5,
+        "y": 21,
+        "z": 26.2
+      },
+      "size": {
+        "x": 56.5,
+        "y": 41.4
+      },
+      "candelas": 2.0,
+      "radius": 350.0
     },
     "random_material_overrides": [
       {

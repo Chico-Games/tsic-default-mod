@@ -3,11 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Impacts/Rock/SW_Impact_Rock_01.SW_Impact_Rock_01",
-      "/Game/Shared/Audio/Impacts/Rock/SW_Impact_Rock_02.SW_Impact_Rock_02",
-      "/Game/Shared/Audio/Impacts/Rock/SW_Impact_Rock_03.SW_Impact_Rock_03"
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Stone_01.SW_Handle_Stone_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Stone_02.SW_Handle_Stone_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Stone_03.SW_Handle_Stone_03"
     ],
-    "volume": 0.35,
-    "pitch_variance": 0.06
+    "volume": 0.239,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2
   }
 }

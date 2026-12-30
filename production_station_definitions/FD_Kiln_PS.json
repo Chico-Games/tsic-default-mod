@@ -4,9 +4,11 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "impact_sound_slot": "Furniture.Land.Appliance",
+    "material_class": "ceramic",
     "toggled_on_audio": {
-      "sound": "Furniture.Loop.Fire",
-      "volume_multiplier": 0.6,
+      "sound": "Furniture.Loop.FireSmall",
+      "volume_multiplier": 0.9,
       "b_looping": true,
       "b_attach_to_entity": true,
       "attenuation_distance": 1400,

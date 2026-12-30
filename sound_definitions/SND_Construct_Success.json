@@ -3,7 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Takes/Special_Click_Sound_2.Special_Click_Sound_2"
-    ]
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Place_01.SW_Build_Place_01",
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Place_02.SW_Build_Place_02",
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Place_03.SW_Build_Place_03",
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Place_04.SW_Build_Place_04",
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Place_05.SW_Build_Place_05"
+    ],
+    "volume": 1.892,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

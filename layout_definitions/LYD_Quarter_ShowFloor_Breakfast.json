@@ -40,8 +40,8 @@
       },
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
@@ -51,7 +51,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StoreWall_Gingham_DF",
+        "layout_definition": "LYD_StoreWall_Gingham_Windows",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -293,7 +293,7 @@
           "translation": {
             "x": -36.5799,
             "y": -42.747,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -326,7 +326,7 @@
           "translation": {
             "x": -36.3708,
             "y": -40.7579,
-            "z": 0.0
+            "z": 2.29
           },
           "scale3_d": {
             "x": 1.0,
@@ -359,7 +359,7 @@
           "translation": {
             "x": 70.8085,
             "y": -66.5954,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -392,7 +392,7 @@
           "translation": {
             "x": -5.9177,
             "y": 125.5558,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -425,7 +425,7 @@
           "translation": {
             "x": 101.6785,
             "y": 102.6855,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -458,7 +458,7 @@
           "translation": {
             "x": 101.818,
             "y": 104.6807,
-            "z": 5.0
+            "z": 5.5
           },
           "scale3_d": {
             "x": 1.0,

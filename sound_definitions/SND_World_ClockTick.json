@@ -1,0 +1,12 @@
+{
+  "id": "World.ClockTick",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/World/SW_Clock_Tick_Loop.SW_Clock_Tick_Loop"
+    ],
+    "volume": 0.442,
+    "max_concurrent": 4,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
+  }
+}

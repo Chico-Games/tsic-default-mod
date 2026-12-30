@@ -3,7 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Takes/Locked_2.Locked_2"
-    ]
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Refuse_01.SW_Build_Refuse_01",
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Refuse_02.SW_Build_Refuse_02",
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Refuse_03.SW_Build_Refuse_03"
+    ],
+    "volume": 0.613,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 1
   }
 }

@@ -1,0 +1,872 @@
+{
+  "id": "ED_Chef",
+  "asset_path": "/Game/Characters/Enemies/Chef/ED_Chef",
+  "class": "UEnemyDefinition",
+  "schema_version": 2,
+  "properties": {
+    "swing_sound": "Weapon.Swing.Blade",
+    "strike_sound": "Enemy.Chef.Pan",
+    "fall_sound": "Enemy.Fall.Heavy",
+    "step_sound": "Enemy.Step.Chef",
+    "material_class": "flesh",
+    "gameplay_tags": [],
+    "display_name": "Chef",
+    "enemy_class": "/Game/Characters/Enemies/Chef/Blueprints/CH_Chef.CH_Chef_C",
+    "death_drop_table": [
+      {
+        "world_item": "FD_BakedPotato_SI",
+        "count": 1,
+        "weight": 1
+      },
+      {
+        "world_item": "FD_ScrapMetal_SI",
+        "count": 1,
+        "weight": 1
+      }
+    ],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "ai_stack": "v2",
+    "behavior": "BHV_Chef",
+    "wounded_tag": {
+      "tag": "State.Wounded",
+      "below": 0.5
+    },
+    "perception": "PRC_Chef",
+    "attacks": [
+      {
+        "id": "crouch_chop",
+        "ability": "AI.Move.One",
+        "smashes_furniture": true,
+        "approach": "Advancing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 290,
+          "max": 340
+        },
+        "max_angle": 40,
+        "weight": 1.0,
+        "token_cost": 1,
+        "cooldown": 2.5,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 24,
+          "posture_damage": 18,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "flurry",
+        "ability": "AI.Move.Two",
+        "approach": "Advancing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 124,
+          "max": 154
+        },
+        "max_angle": 40,
+        "weight": 0.8,
+        "token_cost": 2,
+        "cooldown": 6,
+        "max_consecutive": 1,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 45,
+          "posture_damage": 39,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "running_cleave",
+        "ability": "AI.Move.Three",
+        "approach": "Running",
+        "range": {
+          "min": 288,
+          "optimal_min": 360,
+          "optimal_max": 778,
+          "max": 887
+        },
+        "max_angle": 40,
+        "weight": 1.0,
+        "token_cost": 2,
+        "cooldown": 6,
+        "max_consecutive": 1,
+        "chain_from": [
+          "back_slash"
+        ],
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 30,
+          "posture_damage": 24,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "held_chop",
+        "ability": "AI.Move.Four",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 125,
+          "max": 156
+        },
+        "max_angle": 40,
+        "weight": 0.7,
+        "token_cost": 1,
+        "cooldown": 5,
+        "max_consecutive": 1,
+        "chain_from": [
+          "gut_stab"
+        ],
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 32,
+          "posture_damage": 26,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "gut_stab",
+        "ability": "AI.Move.Five",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 169,
+          "max": 204
+        },
+        "max_angle": 40,
+        "weight": 0.9,
+        "token_cost": 1,
+        "cooldown": 2.0,
+        "chain_from": [
+          "back_slash"
+        ],
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "back_slash",
+        "ability": "AI.Move.Six",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 84,
+          "max": 109
+        },
+        "max_angle": 40,
+        "weight": 1.4,
+        "token_cost": 1,
+        "cooldown": 4,
+        "max_consecutive": 1,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      }
+    ],
+    "movement_profiles": [
+      {
+        "name": "walk",
+        "max_speed": 100,
+        "accel": 700,
+        "rotation_rate": 150,
+        "braking_deceleration": 260
+      },
+      {
+        "name": "walk_medium",
+        "max_speed": 150,
+        "accel": 850,
+        "rotation_rate": 190,
+        "braking_deceleration": 380
+      },
+      {
+        "name": "hurry",
+        "max_speed": 195,
+        "accel": 1050,
+        "rotation_rate": 230,
+        "braking_deceleration": 500
+      },
+      {
+        "name": "sprint",
+        "max_speed": 265,
+        "accel": 1700,
+        "rotation_rate": 300,
+        "braking_deceleration": 750
+      }
+    ],
+    "shirt_material_slot_index": 2,
+    "variants": [
+      {
+        "key": {
+          "name": "EASY",
+          "value": 1
+        },
+        "value": {
+          "variant_tint": {
+            "r": 1.0,
+            "g": 0.05,
+            "b": 0.05,
+            "a": 1.0
+          },
+          "damage_multiplier": 1.0,
+          "health_multiplier": 1.0,
+          "death_drop_table": [
+            {
+              "world_item": "FD_BakedPotato_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_CookingOil_SI",
+              "count": 1,
+              "weight": 1
+            }
+          ]
+        }
+      },
+      {
+        "key": {
+          "name": "MEDIUM",
+          "value": 2
+        },
+        "value": {
+          "variant_tint": {
+            "r": 0.05,
+            "g": 1.0,
+            "b": 0.05,
+            "a": 1.0
+          },
+          "damage_multiplier": 1.5,
+          "health_multiplier": 2.0,
+          "attack_speed_multiplier": 1.1,
+          "combat_move_speed_multiplier": 1.1,
+          "death_drop_table": [
+            {
+              "world_item": "FD_BakedPotato_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 3,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_CookingOil_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_MashedPotatoes_SI",
+              "count": 1,
+              "weight": 1
+            }
+          ]
+        }
+      },
+      {
+        "key": {
+          "name": "HARD",
+          "value": 3
+        },
+        "value": {
+          "variant_tint": {
+            "r": 0.05,
+            "g": 0.05,
+            "b": 1.0,
+            "a": 1.0
+          },
+          "damage_multiplier": 2.5,
+          "health_multiplier": 4.0,
+          "attack_speed_multiplier": 1.2,
+          "combat_move_speed_multiplier": 1.2,
+          "death_drop_table": [
+            {
+              "world_item": "FD_BakedPotato_SI",
+              "count": 3,
+              "weight": 2
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 3,
+              "weight": 2
+            },
+            {
+              "world_item": "FD_ScrapMetal_SI",
+              "count": 2,
+              "weight": 1
+            },
+            {
+              "world_item": "FD_MashedPotatoes_SI",
+              "count": 2,
+              "weight": 1
+            }
+          ]
+        }
+      }
+    ],
+    "bleeds": true,
+    "deaths": [
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Light_Back.AN_Death_Fab_Light_Back",
+        "hit_from": "Back",
+        "start_at": 0.27,
+        "ragdoll_at": 1.53,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Light_Front.AN_Death_Fab_Light_Front",
+        "hit_from": "Front",
+        "start_at": 0.27,
+        "ragdoll_at": 1.87,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Light_Left.AN_Death_Fab_Light_Left",
+        "hit_from": "Left",
+        "start_at": 0.2,
+        "ragdoll_at": 1.37,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Light_Right.AN_Death_Fab_Light_Right",
+        "hit_from": "Right",
+        "start_at": 0.27,
+        "ragdoll_at": 1.67,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Medium_Back.AN_Death_Fab_Medium_Back",
+        "hit_from": "Back",
+        "start_at": 0.53,
+        "ragdoll_at": 1.5,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Medium_Front.AN_Death_Fab_Medium_Front",
+        "hit_from": "Front",
+        "start_at": 0.57,
+        "ragdoll_at": 1.6,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Medium_Left.AN_Death_Fab_Medium_Left",
+        "hit_from": "Left",
+        "start_at": 0.57,
+        "ragdoll_at": 1.63,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Medium_Right.AN_Death_Fab_Medium_Right",
+        "hit_from": "Right",
+        "start_at": 0.57,
+        "ragdoll_at": 1.9,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Heavy_Back.AN_Death_Fab_Heavy_Back",
+        "hit_from": "Back",
+        "start_at": 0.9,
+        "ragdoll_at": 1.4,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Heavy_Front.AN_Death_Fab_Heavy_Front",
+        "hit_from": "Front",
+        "start_at": 0.83,
+        "ragdoll_at": 1.27,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Heavy_Left.AN_Death_Fab_Heavy_Left",
+        "hit_from": "Left",
+        "start_at": 0.87,
+        "ragdoll_at": 1.4,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Fab_Heavy_Right.AN_Death_Fab_Heavy_Right",
+        "hit_from": "Right",
+        "start_at": 0.9,
+        "ragdoll_at": 1.47,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Epic_Back_01.AN_Death_Epic_Back_01",
+        "hit_from": "Back",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Epic_Front_01.AN_Death_Epic_Front_01",
+        "hit_from": "Front",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Epic_Front_02.AN_Death_Epic_Front_02",
+        "hit_from": "Left",
+        "start_at": 0.0,
+        "ragdoll_at": 1.05,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Epic_Front_03.AN_Death_Epic_Front_03",
+        "hit_from": "Right",
+        "start_at": 0.0,
+        "ragdoll_at": 0.85,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Epic_Left_01.AN_Death_Epic_Left_01",
+        "hit_from": "Left",
+        "start_at": 0.0,
+        "ragdoll_at": 0.89,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Epic_Right_01.AN_Death_Epic_Right_01",
+        "hit_from": "Right",
+        "start_at": 0.0,
+        "ragdoll_at": 1.02,
+        "weight": 0.5
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Golem_01.AN_Death_Golem_01",
+        "hit_from": "Back",
+        "start_at": 0.0,
+        "ragdoll_at": 2.3,
+        "weight": 1.0
+      },
+      {
+        "clip": "/Game/Characters/Enemies/Chef/Animations/Deaths/AN_Death_Golem_02.AN_Death_Golem_02",
+        "hit_from": "Front",
+        "start_at": 0.0,
+        "ragdoll_at": 1.37,
+        "weight": 1.0
+      }
+    ],
+    "attack_layer": {
+      "enabled": true
+    },
+    "combat": {
+      "posture": {
+        "class": "Elite",
+        "max": 130,
+        "decay_delay": 3.0,
+        "decay_per_second": 15.0,
+        "finisher_damage_percent": 0.35,
+        "broken_seconds": 3.0,
+        "broken_immunity_seconds": 6.0,
+        "can_break": true
+      }
+    },
+    "stride": {
+      "step_h_walk": 0.055,
+      "bob_walk": 0.016,
+      "lean_walk": 0.05,
+      "arm_walk": 0.24,
+      "head_lead": 0.2
+    },
+    "moveset": {
+      "damage_scale": 0.75,
+      "knock_scale": 0.55,
+      "limbs": [
+        {
+          "name": "cleaver",
+          "from": "pinky_01_r",
+          "to": "index_01_r",
+          "extend": 32,
+          "radius": 17
+        }
+      ],
+      "moves": [
+        {
+          "name": "Crouch_Chop",
+          "ability": "AI.Move.One",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Crouch_Chop.AN_Crouch_Chop",
+          "hits": [
+            {
+              "start": 0.867,
+              "end": 0.967,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 130,
+              "damage": 24,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Crouch_Chop_B",
+          "ability": "AI.Move.One",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Crouch_Chop_B.AN_Crouch_Chop_B",
+          "hits": [
+            {
+              "start": 1.067,
+              "end": 1.167,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 124,
+              "damage": 24,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Flurry",
+          "ability": "AI.Move.Two",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Flurry.AN_Flurry",
+          "hits": [
+            {
+              "start": 0.567,
+              "end": 0.633,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 119,
+              "damage": 9,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 0.967,
+              "end": 1.033,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 95,
+              "damage": 9,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.467,
+              "end": 1.567,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 124,
+              "damage": 10,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 2.067,
+              "end": 2.167,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 122,
+              "damage": 18,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ]
+        },
+        {
+          "name": "Flurry_B",
+          "ability": "AI.Move.Two",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Flurry_B.AN_Flurry_B",
+          "hits": [
+            {
+              "start": 0.567,
+              "end": 0.633,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 118,
+              "damage": 9,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.167,
+              "end": 1.233,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 96,
+              "damage": 9,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.667,
+              "end": 1.767,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 120,
+              "damage": 10,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 2.567,
+              "end": 2.667,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 116,
+              "damage": 18,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ]
+        },
+        {
+          "name": "Running_Cleave",
+          "ability": "AI.Move.Three",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Running_Cleave.AN_Running_Cleave",
+          "hits": [
+            {
+              "start": 1.633,
+              "end": 1.733,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 124,
+              "damage": 30,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Running_Cleave_B",
+          "ability": "AI.Move.Three",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Running_Cleave_B.AN_Running_Cleave_B",
+          "hits": [
+            {
+              "start": 1.867,
+              "end": 1.967,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 116,
+              "damage": 30,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Held_Chop",
+          "ability": "AI.Move.Four",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Held_Chop.AN_Held_Chop",
+          "hits": [
+            {
+              "start": 1.367,
+              "end": 1.467,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 104,
+              "damage": 32,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Held_Chop_B",
+          "ability": "AI.Move.Four",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Held_Chop_B.AN_Held_Chop_B",
+          "hits": [
+            {
+              "start": 1.667,
+              "end": 1.767,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 103,
+              "damage": 32,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Gut_Stab",
+          "ability": "AI.Move.Five",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Gut_Stab.AN_Gut_Stab",
+          "hits": [
+            {
+              "start": 0.7,
+              "end": 0.767,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 138,
+              "damage": 17,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ]
+        },
+        {
+          "name": "Gut_Stab_B",
+          "ability": "AI.Move.Five",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Gut_Stab_B.AN_Gut_Stab_B",
+          "hits": [
+            {
+              "start": 1.0,
+              "end": 1.067,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 141,
+              "damage": 17,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ]
+        },
+        {
+          "name": "Back_Slash",
+          "ability": "AI.Move.Six",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Back_Slash.AN_Back_Slash",
+          "hits": [
+            {
+              "start": 0.467,
+              "end": 0.567,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 104,
+              "damage": 15,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ]
+        },
+        {
+          "name": "Back_Slash_B",
+          "ability": "AI.Move.Six",
+          "clip": "/Game/Characters/Enemies/Chef/Animations/Moves/AN_Back_Slash_B.AN_Back_Slash_B",
+          "hits": [
+            {
+              "start": 0.467,
+              "end": 0.567,
+              "limbs": [
+                "cleaver"
+              ],
+              "reach": 102,
+              "damage": 15,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ]
+        }
+      ],
+      "held_mesh": "/Game/Characters/Enemies/Chef/Weapon/SM_ChefCleaver.SM_ChefCleaver",
+      "held_bone": "hand_r",
+      "held_offset": {
+        "x": -2.5,
+        "y": -8.5,
+        "z": 0
+      },
+      "held_rotation": {
+        "pitch": 90,
+        "yaw": 0,
+        "roll": 180
+      }
+    },
+    "combat_ai": {
+      "priority": 1,
+      "recovery_seconds": 0.7,
+      "recovery_jitter": 0.35,
+      "spacing": {
+        "desired_distance": 260,
+        "flanker_distance": 320,
+        "strafe_profile": "walk",
+        "close_in_profile": "hurry",
+        "chase_profile": "sprint"
+      },
+      "strafe": {
+        "step_degrees": 34,
+        "swap_every": 3.5
+      },
+      "reactions": [
+        {
+          "name": "dodge",
+          "chance": 0.2,
+          "min_interval": 1.5,
+          "cooldown": 4,
+          "max_angle": 70,
+          "min_time_to_impact": 0.15,
+          "max_distance": 320,
+          "direction": "Any",
+          "distance": 230,
+          "duration": 0.32,
+          "invulnerable_seconds": 0.25
+        }
+      ]
+    }
+  }
+}

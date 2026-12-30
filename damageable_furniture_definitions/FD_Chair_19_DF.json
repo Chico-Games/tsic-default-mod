@@ -4,6 +4,8 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "impact_sound_slot": "Furniture.Land.Chair",
+    "material_class": "wood",
     "starting_health": 120,
     "furniture_armour": 2,
     "destructible_collection": "/Game/MidcenturyCombo/Midcentury_VOL3/GeometryCollections/GCS_Chair_14a.GCS_Chair_14a",

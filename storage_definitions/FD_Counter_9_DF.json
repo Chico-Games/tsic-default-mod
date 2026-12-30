@@ -4,6 +4,9 @@
   "class": "UStorageDefinition",
   "schema_version": 2,
   "properties": {
+    "close_sound": "Container.Close.Cupboard",
+    "open_sound": "Container.Open.Cupboard",
+    "material_class": "wood",
     "compartments": [
       {
         "id": "main",

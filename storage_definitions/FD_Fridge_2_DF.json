@@ -4,6 +4,34 @@
   "class": "UStorageDefinition",
   "schema_version": 2,
   "properties": {
+    "static_audio": {
+      "sound": "Furniture.Loop.Hum",
+      "volume_multiplier": 0.09,
+      "pitch_multiplier": 1.0,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "audio_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 40.0
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "fade_out_time": 0.3
+    },
+    "impact_sound_slot": "Furniture.Land.Appliance",
+    "material_class": "metal",
     "compartments": [
       {
         "id": "bottom",
@@ -86,7 +114,7 @@
     "layer_name": "UI.Layer.GameMenu",
     "interaction_hold_time": 0.0,
     "interaction_prompt_text": "Open",
-    "has_static_audio": false,
+    "has_static_audio": true,
     "has_toggled_on_audio": false,
     "has_toggled_off_audio": false,
     "has_static_lights": false,
@@ -216,8 +244,8 @@
     "loot_positions": [],
     "weighted_chance": 1000,
     "world_gen_priority": 6000,
-    "open_sound": "Container.Open.Locker",
-    "close_sound": "Container.Close.Locker",
+    "open_sound": "Container.Open.Fridge",
+    "close_sound": "Container.Close.Fridge",
     "rig": {
       "skeletal_mesh": "/Game/Furniture/MidCentury/Fridge02/SK_Fridge02.SK_Fridge02",
       "parts": [

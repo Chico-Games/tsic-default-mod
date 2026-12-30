@@ -1,0 +1,17 @@
+{
+  "id": "Status.OnFire.Start",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/Burning/SW_Fire_Start_01.SW_Fire_Start_01",
+      "/Game/Shared/Audio/SFX/Burning/SW_Fire_Start_02.SW_Fire_Start_02",
+      "/Game/Shared/Audio/SFX/Burning/SW_Fire_Start_03.SW_Fire_Start_03",
+      "/Game/Shared/Audio/SFX/Burning/SW_Fire_Start_04.SW_Fire_Start_04"
+    ],
+    "volume": 1.29,
+    "pitch_variance": 0.06,
+    "max_concurrent": 3,
+    "min_interval": 0.12,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat"
+  }
+}

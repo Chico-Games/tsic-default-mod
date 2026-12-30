@@ -66,7 +66,7 @@
           },
           {
             "if": "target_within",
-            "distance": 420
+            "distance": 600
           }
         ],
         "hold_seconds": 1.5,
@@ -138,7 +138,7 @@
                 "skill": "SKL_DestroyEntity",
                 "params": {
                   "Entity": "$Path.BlockingEntity",
-                  "Ability": "AI.Brawl.Combo1"
+                  "Ability": "AI.Move.One"
                 }
               }
             ],
@@ -198,7 +198,7 @@
             "skill": "SKL_DestroyEntity",
             "params": {
               "Entity": "$Perception.Nuisance",
-              "Ability": "AI.Brawl.Combo1"
+              "Ability": "AI.Move.One"
             }
           }
         ]

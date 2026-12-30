@@ -1,0 +1,18 @@
+{
+  "id": "Footstep.Plastic.Walk",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Plastic_Walk_01.SW_Step_Plastic_Walk_01",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Plastic_Walk_02.SW_Step_Plastic_Walk_02",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Plastic_Walk_03.SW_Step_Plastic_Walk_03",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Plastic_Walk_04.SW_Step_Plastic_Walk_04",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Plastic_Walk_05.SW_Step_Plastic_Walk_05",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Plastic_Walk_06.SW_Step_Plastic_Walk_06"
+    ],
+    "volume": 0.736,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Step.SAT_SFX_Step",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

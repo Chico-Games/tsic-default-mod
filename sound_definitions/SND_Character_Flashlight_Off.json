@@ -3,7 +3,9 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Turning_Flashlight_Off_3.Turning_Flashlight_Off_3"
-    ]
+      "/Game/Shared/Audio/SFX/PlayerMovement/SW_Torch_Off.SW_Torch_Off"
+    ],
+    "volume": 0.424,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Step.SAT_SFX_Step"
   }
 }

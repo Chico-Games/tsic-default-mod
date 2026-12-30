@@ -5,9 +5,7 @@
     "books": [
       {
         "book": "MainMenu",
-        "cover_kicker": "The Store is",
-        "cover_title": "Closed.",
-        "cover_foot": "Staff handbook · Vol. 1",
+        "cover_image": "mod:icons/ui/menu-cover",
         "back": "menu",
         "sections": [
           "menu",
@@ -25,9 +23,7 @@
       },
       {
         "book": "Pause",
-        "cover_kicker": "The Store is",
-        "cover_title": "Closed.",
-        "cover_foot": "Shift notes",
+        "cover_image": "mod:icons/ui/menu-cover",
         "back": "pause",
         "sections": [
           "pause",
@@ -44,27 +40,44 @@
     "sections": [
       {
         "id": "menu",
-        "title": "Contents",
+        "title": "",
         "note_label": "Menu",
-        "kicker": "Staff handbook",
         "contents": true,
-        "note_colour": "#FFE45C",
+        "note_colour": "#F2C25A",
+        "photos": [
+          "mod:icons/ui/menu-wide-home",
+          "mod:icons/ui/menu-wide-chairs",
+          "mod:icons/ui/menu-wide-beds",
+          "mod:icons/ui/menu-wide-queue",
+          "mod:icons/ui/menu-wide-guests"
+        ],
         "rows": [
+          {
+            "kind": "action",
+            "label": "Continue",
+            "cmd": "UI.Cmd.Menu.LoadSlot",
+            "when": "has_saves",
+            "disabled_when": "shaders",
+            "style": "hero"
+          },
           {
             "kind": "action",
             "label": "New Game",
             "goto": "newgame",
-            "disabled_when": "shaders"
+            "disabled_when": "shaders",
+            "style": "tile"
           },
           {
             "kind": "action",
-            "label": "Saves",
-            "goto": "saves"
+            "label": "Load Game",
+            "goto": "saves",
+            "style": "tile"
           },
           {
             "kind": "action",
             "label": "Join Friends",
-            "cmd": "UI.Cmd.Menu.JoinFriends"
+            "cmd": "UI.Cmd.Menu.JoinFriends",
+            "style": "tile"
           },
           {
             "kind": "action",
@@ -72,7 +85,8 @@
             "cmd": "UI.Cmd.Menu.Navigate",
             "args": {
               "Screen": "Mods"
-            }
+            },
+            "style": "tile"
           },
           {
             "kind": "action",
@@ -80,23 +94,27 @@
             "cmd": "UI.Cmd.Menu.Navigate",
             "args": {
               "Screen": "Character"
-            }
+            },
+            "style": "tile"
           },
           {
             "kind": "action",
             "label": "Settings",
-            "goto": "audio"
+            "goto": "audio",
+            "style": "tile"
           },
           {
             "kind": "action",
             "label": "Credits",
-            "goto": "credits"
+            "goto": "credits",
+            "style": "tile"
           },
           {
             "kind": "action",
-            "label": "Leave the Store",
+            "label": "Quit Game",
             "cmd": "UI.Cmd.Menu.Exit",
-            "confirm": true
+            "confirm": true,
+            "style": "tile"
           },
           {
             "kind": "heading",
@@ -120,9 +138,8 @@
       },
       {
         "id": "saves",
-        "title": "Saves",
-        "note_label": "Saves",
-        "kicker": "Your stores",
+        "title": "Load Game",
+        "note_label": "Load game",
         "note_colour": "#F2EEE2",
         "lined": true,
         "rows": [
@@ -136,8 +153,8 @@
         "id": "newgame",
         "title": "New Game",
         "note_label": "New game",
-        "kicker": "Open a new store",
-        "note_colour": "#FF9F5C",
+        "note_colour": "#F0A24B",
+        "image": "mod:icons/ui/menu-small-newgame",
         "rows": [
           {
             "kind": "choice",
@@ -203,9 +220,15 @@
         "id": "pause",
         "title": "Paused",
         "note_label": "Paused",
-        "kicker": "Durham staff shift card",
         "contents": true,
-        "note_colour": "#FFE45C",
+        "note_colour": "#F2C25A",
+        "photos": [
+          "mod:icons/ui/menu-wide-tvs",
+          "mod:icons/ui/menu-wide-clocks",
+          "mod:icons/ui/menu-wide-apart",
+          "mod:icons/ui/menu-wide-shadow",
+          "mod:icons/ui/menu-wide-faces"
+        ],
         "rows": [
           {
             "kind": "shift"
@@ -214,26 +237,19 @@
             "kind": "action",
             "label": "Resume",
             "cmd": "UI.Cmd.Pause.Resume",
-            "style": "hero",
-            "icon": "play"
+            "style": "hero"
           },
           {
             "kind": "action",
             "label": "Settings",
             "goto": "audio",
-            "hint": "Sound, picture, keys",
-            "style": "tile",
-            "icon": "settings",
-            "colour": "#C8551B"
+            "style": "tile"
           },
           {
             "kind": "action",
             "label": "Players",
             "goto": "players",
-            "hint": "Who is on shift",
-            "style": "tile",
-            "icon": "players",
-            "colour": "#227068"
+            "style": "tile"
           },
           {
             "kind": "action",
@@ -242,58 +258,45 @@
             "args": {
               "Category": ""
             },
-            "hint": "Tell head office",
-            "style": "tile",
-            "icon": "bug",
-            "colour": "#8E2F45"
+            "style": "tile"
           },
           {
             "kind": "action",
             "label": "I’m stuck",
             "cmd": "UI.Cmd.Pause.TeleportToSpawn",
             "confirm": true,
-            "hint": "Teleport to spawn",
-            "style": "tile",
-            "icon": "stuck",
-            "colour": "#B97F12"
+            "style": "tile"
           },
           {
             "kind": "heading",
-            "label": "Clock off"
+            "label": "Quit"
           },
           {
             "kind": "action",
             "label": "Save and return to main menu",
             "cmd": "UI.Cmd.Pause.QuitToMenu",
-            "confirm": true,
-            "style": "pill",
-            "icon": "door"
+            "confirm": true
           },
           {
             "kind": "action",
             "label": "Save and quit",
             "cmd": "UI.Cmd.Menu.Exit",
-            "confirm": true,
-            "style": "pill",
-            "icon": "power"
+            "confirm": true
           },
           {
             "kind": "action",
             "label": "Cheat menu",
             "cmd": "UI.Cmd.Pause.CheatMenu",
-            "when": "dev",
-            "style": "pill",
-            "icon": "settings"
+            "when": "dev"
           }
-        ],
-        "icon": "pause"
+        ]
       },
       {
         "id": "players",
         "title": "Players",
         "note_label": "Players",
-        "kicker": "Who is in the store",
-        "note_colour": "#8FE3C0",
+        "note_colour": "#A3C2AC",
+        "image": "mod:icons/ui/menu-small-players",
         "rows": [
           {
             "kind": "players"
@@ -334,8 +337,8 @@
         "id": "credits",
         "title": "Credits",
         "note_label": "Credits",
-        "kicker": "Treat our staff with mutual respect",
-        "note_colour": "#C8C8C8",
+        "note_colour": "#EADFC2",
+        "image": "mod:icons/ui/menu-small-credits",
         "rows": [
           {
             "kind": "heading",
@@ -363,8 +366,9 @@
         "id": "audio",
         "title": "Audio",
         "note_label": "Audio",
-        "kicker": "Sound & voice",
-        "note_colour": "#FF9FB8",
+        "note_colour": "#E88A5C",
+        "group": "settings",
+        "image": "mod:icons/ui/menu-small-audio",
         "rows": [
           {
             "kind": "heading",
@@ -454,15 +458,15 @@
             },
             "confirm": true
           }
-        ],
-        "group": "settings"
+        ]
       },
       {
         "id": "video",
         "title": "Video",
         "note_label": "Video",
-        "kicker": "Picture & performance",
-        "note_colour": "#8FD6FF",
+        "note_colour": "#7FBDB5",
+        "group": "settings",
+        "image": "mod:icons/ui/menu-small-video",
         "rows": [
           {
             "kind": "heading",
@@ -575,6 +579,10 @@
             "key": "graphics.quality",
             "options": [
               {
+                "value": "steamdeck",
+                "label": "Steam Deck"
+              },
+              {
                 "value": "low",
                 "label": "Low"
               },
@@ -602,6 +610,10 @@
             "key": "graphics.lumen",
             "options": [
               {
+                "value": "lowest",
+                "label": "Lowest"
+              },
+              {
                 "value": "low",
                 "label": "Low (Lumen Lite)"
               },
@@ -620,15 +632,6 @@
             "label": "Upscaling",
             "key": "graphics.upscaler",
             "source": "setting:graphics.upscaler_options"
-          },
-          {
-            "kind": "slider",
-            "label": "Render resolution (TSR)",
-            "key": "graphics.resolution_scale",
-            "min": 50,
-            "max": 100,
-            "step": 1,
-            "format": "raw_percent"
           },
           {
             "kind": "choice",
@@ -883,15 +886,15 @@
             },
             "confirm": true
           }
-        ],
-        "group": "settings"
+        ]
       },
       {
         "id": "gameplay",
         "title": "Gameplay",
         "note_label": "Gameplay",
-        "kicker": "Interface & social",
-        "note_colour": "#A6EC8A",
+        "note_colour": "#BDBB66",
+        "group": "settings",
+        "image": "mod:icons/ui/menu-small-gameplay",
         "rows": [
           {
             "kind": "heading",
@@ -930,15 +933,15 @@
             },
             "confirm": true
           }
-        ],
-        "group": "settings"
+        ]
       },
       {
         "id": "accessibility",
         "title": "Accessibility",
         "note_label": "Access",
-        "kicker": "Comfort & camera",
-        "note_colour": "#FFB871",
+        "note_colour": "#F0A24B",
+        "group": "settings",
+        "image": "mod:icons/ui/menu-small-accessibility",
         "rows": [
           {
             "kind": "heading",
@@ -1028,15 +1031,15 @@
             },
             "confirm": true
           }
-        ],
-        "group": "settings"
+        ]
       },
       {
         "id": "kbm",
         "title": "Keyboard",
         "note_label": "Keyboard",
-        "kicker": "Keyboard & mouse",
-        "note_colour": "#D79AD0",
+        "note_colour": "#D98C74",
+        "group": "settings",
+        "image": "mod:icons/ui/menu-small-kbm",
         "rows": [
           {
             "kind": "heading",
@@ -1069,15 +1072,15 @@
             },
             "confirm": true
           }
-        ],
-        "group": "settings"
+        ]
       },
       {
         "id": "pad",
         "title": "Controller",
         "note_label": "Controller",
-        "kicker": "Gamepad",
-        "note_colour": "#E9B84A",
+        "note_colour": "#DCC067",
+        "group": "settings",
+        "image": "mod:icons/ui/menu-small-pad",
         "rows": [
           {
             "kind": "heading",
@@ -1138,14 +1141,13 @@
             },
             "confirm": true
           }
-        ],
-        "group": "settings"
+        ]
       },
       {
         "id": "overwrite",
         "title": "Overwrite a save",
-        "kicker": "Every save slot is full",
         "note": false,
+        "image": "mod:icons/ui/menu-small-overwrite",
         "rows": [
           {
             "kind": "text",

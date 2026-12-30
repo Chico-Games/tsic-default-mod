@@ -1,0 +1,16 @@
+{
+  "id": "Furniture.Land.Chair",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/FurnitureLanding/SW_Furniture_Land_Chair_01.SW_Furniture_Land_Chair_01",
+      "/Game/Shared/Audio/SFX/FurnitureLanding/SW_Furniture_Land_Chair_02.SW_Furniture_Land_Chair_02",
+      "/Game/Shared/Audio/SFX/FurnitureLanding/SW_Furniture_Land_Chair_03.SW_Furniture_Land_Chair_03",
+      "/Game/Shared/Audio/SFX/FurnitureLanding/SW_Furniture_Land_Chair_04.SW_Furniture_Land_Chair_04"
+    ],
+    "volume": 1.979,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Land.SAT_SFX_Land",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Landing.SCC_SFX_Landing"
+  }
+}

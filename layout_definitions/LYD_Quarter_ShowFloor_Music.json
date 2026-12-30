@@ -7,8 +7,8 @@
     "layout_objects": [
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
@@ -18,7 +18,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StoreWall_StarburstTeal_DF",
+        "layout_definition": "LYD_StoreWall_StarburstTeal_Windows",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -227,7 +227,7 @@
           "translation": {
             "x": -70.0,
             "y": -40.0,
-            "z": 0.0
+            "z": 0.53
           },
           "scale3_d": {
             "x": 1.0,
@@ -260,7 +260,7 @@
           "translation": {
             "x": 160.0,
             "y": 10.0,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -293,7 +293,7 @@
           "translation": {
             "x": 165.0031,
             "y": 70.9834,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,

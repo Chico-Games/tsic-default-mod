@@ -3,13 +3,15 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Critters/SW_Critter_Rat_Scurry_01.SW_Critter_Rat_Scurry_01",
-      "/Game/Shared/Audio/Critters/SW_Critter_Rat_Scurry_02.SW_Critter_Rat_Scurry_02",
-      "/Game/Shared/Audio/Critters/SW_Critter_Rat_Scurry_03.SW_Critter_Rat_Scurry_03",
-      "/Game/Shared/Audio/Critters/SW_Critter_Rat_Scurry_04.SW_Critter_Rat_Scurry_04"
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Rat_Scurry_01.SW_Animal_Rat_Scurry_01",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Rat_Scurry_02.SW_Animal_Rat_Scurry_02",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Rat_Scurry_03.SW_Animal_Rat_Scurry_03",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Rat_Scurry_04.SW_Animal_Rat_Scurry_04",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Rat_Scurry_05.SW_Animal_Rat_Scurry_05"
     ],
-    "volume": 0.45,
-    "pitch_variance": 0.08,
-    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_Prop_Small.SAT_Prop_Small"
+    "volume": 0.154,
+    "pitch_variance": 0.07,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 3
   }
 }

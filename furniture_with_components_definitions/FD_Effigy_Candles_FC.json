@@ -4,6 +4,7 @@
   "class": "UFurnitureWithComponentsDefinition",
   "schema_version": 2,
   "properties": {
+    "material_class": "wood",
     "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_Candles.SM_Effigy_Candles",
     "casts_shadow": false,
     "collision_profile_name": {
@@ -17,8 +18,8 @@
     "loot_dropped_on_death": [],
     "deconstruction_tier": 1,
     "is_draggable": false,
-    "display_name": "Candles",
-    "description": "Still burning. So somebody was just here.",
+    "display_name": "Tea Lights",
+    "description": "A spill of lit tea lights.",
     "is_pingable": false,
     "level": 1,
     "default_world_gen_gameplay_tags": [],
@@ -61,14 +62,14 @@
           "w": 1
         },
         "translation": {
-          "x": -7.29,
-          "y": 14.64,
-          "z": 26.58
+          "x": -9.61,
+          "y": 18.78,
+          "z": 2.36
         },
         "scale3_d": {
-          "x": 0.35,
-          "y": 0.35,
-          "z": 0.35
+          "x": 0.22,
+          "y": 0.22,
+          "z": 0.22
         }
       },
       "b_attach_to_entity": true,
@@ -85,14 +86,14 @@
             "w": 1
           },
           "translation": {
-            "x": 22.76,
-            "y": 14.58,
-            "z": 14.59
+            "x": 3.49,
+            "y": -21.88,
+            "z": 2.57
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -108,14 +109,14 @@
             "w": 1
           },
           "translation": {
-            "x": 2.54,
-            "y": -17.17,
-            "z": 10.59
+            "x": -32.15,
+            "y": 4.18,
+            "z": 2.57
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -131,14 +132,14 @@
             "w": 1
           },
           "translation": {
-            "x": -11.24,
-            "y": -12.75,
-            "z": 26.6
+            "x": -11.94,
+            "y": -11.23,
+            "z": 2.57
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -154,14 +155,14 @@
             "w": 1
           },
           "translation": {
-            "x": 3.09,
-            "y": -1.15,
-            "z": 26.59
+            "x": 1.56,
+            "y": 19.26,
+            "z": 2.36
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -177,14 +178,14 @@
             "w": 1
           },
           "translation": {
-            "x": 24.48,
-            "y": -6.89,
-            "z": 7.59
+            "x": 7.98,
+            "y": -7.85,
+            "z": 2.36
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -200,14 +201,37 @@
             "w": 1
           },
           "translation": {
-            "x": 1.15,
-            "y": 13.7,
-            "z": 20.59
+            "x": 14.8,
+            "y": 19.59,
+            "z": 4.32
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": -10.24,
+            "y": 8.58,
+            "z": 4.32
+          },
+          "scale3_d": {
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -231,9 +255,9 @@
               "w": 1
             },
             "translation": {
-              "x": 5.07,
-              "y": 28.64,
-              "z": 33.02
+              "x": -4.51,
+              "y": 33.59,
+              "z": 16.93
             },
             "scale3_d": {
               "x": 1.0,
@@ -241,8 +265,8 @@
               "z": 1.0
             }
           },
-          "intensity": 90.0,
-          "attenuation_radius": 404.3,
+          "intensity": 99.0,
+          "attenuation_radius": 414.1,
           "casts_shadows": false,
           "light_color": {
             "r": 255,

@@ -3,8 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Stations/SW_Loop_Sizzle.SW_Loop_Sizzle"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Sizzle_Loop.SW_Station_Sizzle_Loop"
     ],
-    "max_concurrent": 8
+    "volume": 1.17,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 6
   }
 }

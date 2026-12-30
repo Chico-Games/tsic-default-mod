@@ -1,0 +1,16 @@
+{
+  "id": "Craft.Working.Wood",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Wood_01.SW_Craft_Wood_01",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Wood_02.SW_Craft_Wood_02",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Wood_03.SW_Craft_Wood_03",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Wood_04.SW_Craft_Wood_04"
+    ],
+    "volume": 0.269,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 2
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "Land.Flesh.Heavy",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Flesh_Heavy_01.SW_Land_Flesh_Heavy_01",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Flesh_Heavy_02.SW_Land_Flesh_Heavy_02",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Flesh_Heavy_03.SW_Land_Flesh_Heavy_03",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Flesh_Heavy_04.SW_Land_Flesh_Heavy_04",
+      "/Game/Shared/Audio/SFX/ItemsLanding/SW_Land_Flesh_Heavy_05.SW_Land_Flesh_Heavy_05"
+    ],
+    "volume": 1.856,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Land.SAT_SFX_Land",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Landing.SCC_SFX_Landing"
+  }
+}

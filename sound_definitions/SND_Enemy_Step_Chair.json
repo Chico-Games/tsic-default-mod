@@ -1,0 +1,18 @@
+{
+  "id": "Enemy.Step.Chair",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Chair_01.SW_EnemyStep_Chair_01",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Chair_02.SW_EnemyStep_Chair_02",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Chair_03.SW_EnemyStep_Chair_03",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Chair_04.SW_EnemyStep_Chair_04",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Chair_05.SW_EnemyStep_Chair_05",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Chair_06.SW_EnemyStep_Chair_06"
+    ],
+    "volume": 1.048,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_EnemyStep.SAT_SFX_EnemyStep",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

@@ -4,6 +4,11 @@
   "class": "UEnemyDefinition",
   "schema_version": 2,
   "properties": {
+    "swing_sound": "Enemy.Swing.Heavy",
+    "strike_sound": "Weapon.Strike.Fists",
+    "fall_sound": "Enemy.Fall.TVHead",
+    "step_sound": "Enemy.Step.TVHead",
+    "material_class": "flesh",
     "gameplay_tags": [],
     "bleeds": true,
     "display_name": "TV Head",
@@ -192,55 +197,27 @@
     },
     "attacks": [
       {
-        "id": "combo1",
-        "ability": "AI.Brawl.Combo1",
+        "id": "wide_sweep",
+        "ability": "AI.Move.One",
         "smashes_furniture": true,
         "approach": "Standing",
         "range": {
           "min": 0,
-          "optimal_min": 20,
-          "optimal_max": 205,
-          "max": 230
+          "optimal_min": 0,
+          "optimal_max": 206,
+          "max": 246
         },
-        "max_angle": 35,
+        "max_angle": 40,
         "weight": 1.0,
-        "token_cost": 2,
-        "cooldown": 1.5,
-        "combat": {
-          "guard": "Parryable",
-          "guard_cost": 30,
-          "posture_damage": 25,
-          "parry_window": 0.22,
-          "heavy": true,
-          "hyper_armor": false,
-          "timing": {
-            "windup_rate": 1.0,
-            "swing_rate": 1.0,
-            "recovery_rate": 1.0
-          }
-        }
-      },
-      {
-        "id": "combo2",
-        "ability": "AI.Brawl.Combo2",
-        "approach": "Advancing",
-        "range": {
-          "min": 30,
-          "optimal_min": 200,
-          "optimal_max": 228,
-          "max": 255
-        },
-        "max_angle": 35,
-        "weight": 0.6,
         "token_cost": 2,
         "cooldown": 3,
         "combat": {
-          "guard": "Parryable",
-          "guard_cost": 30,
-          "posture_damage": 25,
+          "guard": "Blockable",
+          "guard_cost": 28,
+          "posture_damage": 22,
           "parry_window": 0.22,
           "heavy": true,
-          "hyper_armor": false,
+          "hyper_armor": true,
           "timing": {
             "windup_rate": 1.0,
             "swing_rate": 1.0,
@@ -249,26 +226,150 @@
         }
       },
       {
-        "id": "combo3",
-        "ability": "AI.Brawl.Combo3",
-        "approach": "Advancing",
+        "id": "backhand_sweep",
+        "ability": "AI.Move.Two",
+        "approach": "Standing",
         "range": {
-          "min": 40,
-          "optimal_min": 200,
-          "optimal_max": 228,
-          "max": 255
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 207,
+          "max": 247
         },
-        "max_angle": 35,
-        "weight": 0.45,
+        "max_angle": 40,
+        "weight": 1.0,
         "token_cost": 2,
-        "cooldown": 5,
+        "cooldown": 3,
+        "chain_from": [
+          "wide_sweep"
+        ],
         "combat": {
-          "guard": "Parryable",
-          "guard_cost": 40,
-          "posture_damage": 35,
+          "guard": "Blockable",
+          "guard_cost": 24,
+          "posture_damage": 18,
           "parry_window": 0.22,
           "heavy": true,
-          "hyper_armor": false,
+          "hyper_armor": true,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "double_sweep",
+        "ability": "AI.Move.Three",
+        "approach": "Advancing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 211,
+          "max": 251
+        },
+        "max_angle": 40,
+        "weight": 1.5,
+        "token_cost": 2,
+        "cooldown": 5,
+        "max_consecutive": 1,
+        "combat": {
+          "guard": "Blockable",
+          "guard_cost": 45,
+          "posture_damage": 39,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": true,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "charging_sweep",
+        "ability": "AI.Move.Four",
+        "approach": "Running",
+        "range": {
+          "min": 170,
+          "optimal_min": 340,
+          "optimal_max": 1104,
+          "max": 1252
+        },
+        "max_angle": 40,
+        "weight": 1.1,
+        "token_cost": 2,
+        "cooldown": 8,
+        "max_consecutive": 1,
+        "initial_cooldown": 2,
+        "combat": {
+          "guard": "Blockable",
+          "guard_cost": 34,
+          "posture_damage": 28,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": true,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "rampage",
+        "ability": "AI.Move.Five",
+        "approach": "Advancing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 228,
+          "max": 271
+        },
+        "max_angle": 40,
+        "weight": 0.8,
+        "token_cost": 2,
+        "cooldown": 9,
+        "max_consecutive": 1,
+        "max_health_pct": 0.8,
+        "combat": {
+          "guard": "Blockable",
+          "guard_cost": 45,
+          "posture_damage": 39,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": true,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "stomp",
+        "ability": "AI.Move.Six",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 87,
+          "max": 112
+        },
+        "max_angle": 40,
+        "weight": 1.3,
+        "token_cost": 2,
+        "cooldown": 5,
+        "max_consecutive": 1,
+        "chain_from": [
+          "double_sweep"
+        ],
+        "combat": {
+          "guard": "Blockable",
+          "guard_cost": 30,
+          "posture_damage": 24,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": true,
           "timing": {
             "windup_rate": 1.0,
             "swing_rate": 1.0,
@@ -308,31 +409,31 @@
     "movement_profiles": [
       {
         "name": "walk",
-        "max_speed": 110,
-        "accel": 800,
-        "rotation_rate": 180,
-        "braking_deceleration": 260
+        "max_speed": 150,
+        "accel": 260,
+        "rotation_rate": 80,
+        "braking_deceleration": 180
       },
       {
         "name": "walk_medium",
-        "max_speed": 161,
-        "accel": 950,
-        "rotation_rate": 220,
-        "braking_deceleration": 380
+        "max_speed": 200,
+        "accel": 320,
+        "rotation_rate": 95,
+        "braking_deceleration": 220
       },
       {
         "name": "hurry",
-        "max_speed": 210,
-        "accel": 1200,
-        "rotation_rate": 270,
-        "braking_deceleration": 500
+        "max_speed": 255,
+        "accel": 380,
+        "rotation_rate": 115,
+        "braking_deceleration": 280
       },
       {
         "name": "sprint",
-        "max_speed": 315,
-        "accel": 2000,
-        "rotation_rate": 360,
-        "braking_deceleration": 750
+        "max_speed": 330,
+        "accel": 520,
+        "rotation_rate": 140,
+        "braking_deceleration": 360
       }
     ],
     "variants": [
@@ -430,411 +531,348 @@
     ],
     "combat_ai": {
       "priority": 2,
-      "recovery_seconds": 1.0
-    },
-    "brawl": {
-      "enabled": true,
-      "damage_scale": 0.9,
-      "knock_scale": 1.2,
-      "close": 1.85,
-      "torso_half_width": 0.17,
-      "torso_half_depth": 0.13,
-      "torso_bands": [],
-      "off_pose": {
-        "elev": 44,
-        "azim": 34,
-        "roll": -35,
-        "flex": 78,
-        "twist": 0,
-        "lean": 0,
-        "crouch": 0,
-        "grip": 0.4,
-        "wrist": 6
+      "recovery_seconds": 1.3,
+      "spacing": {
+        "desired_distance": 380,
+        "near_tolerance": 0.6,
+        "strafe_profile": "walk",
+        "close_in_profile": "walk_medium",
+        "chase_profile": "hurry"
       },
-      "off_weight": 0.85,
-      "combos": [
+      "strafe": {
+        "step_degrees": 15,
+        "swap_every": 9
+      }
+    },
+    "moveset": {
+      "damage_scale": 1.0,
+      "knock_scale": 1.4,
+      "limbs": [
         {
-          "name": "One_Slam",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 1.08,
-          "fist": 1,
-          "settle_time": 1.2,
-          "range": 5.2,
-          "swings": [
+          "name": "r",
+          "from": "lowerarm_r",
+          "to": "hand_r",
+          "extend": 14,
+          "radius": 11
+        },
+        {
+          "name": "l",
+          "from": "lowerarm_l",
+          "to": "hand_l",
+          "extend": 14,
+          "radius": 11
+        },
+        {
+          "name": "foot_r",
+          "from": "calf_r",
+          "to": "foot_r",
+          "extend": 16,
+          "radius": 14
+        },
+        {
+          "name": "foot_l",
+          "from": "calf_l",
+          "to": "foot_l",
+          "extend": 16,
+          "radius": 14
+        }
+      ],
+      "moves": [
+        {
+          "name": "Wide_Sweep",
+          "ability": "AI.Move.One",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Wide_Sweep.AN_Wide_Sweep",
+          "hits": [
             {
-              "arm": "Both",
-              "wind_time": 0.564,
-              "hold_time": 0.5,
-              "swing_time": 0.159,
-              "follow_time": 0.379,
-              "knock": 1.95,
-              "damage": 39,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
-              "clip_start": 0.35,
-              "clip_peak": 0.84,
-              "clip_hit": 1.07,
-              "clip_end": 1.4,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 22
+              "start": 1.567,
+              "end": 1.8,
+              "limbs": [
+                "r"
+              ],
+              "reach": 163,
+              "damage": 28,
+              "knock": 1.6,
+              "lift": 0.6
             }
           ]
         },
         {
-          "name": "One_GolemBack",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 1.08,
-          "fist": 1,
-          "settle_time": 1.1,
-          "range": 5.2,
-          "swings": [
+          "name": "Wide_Sweep_B",
+          "ability": "AI.Move.One",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Wide_Sweep_B.AN_Wide_Sweep_B",
+          "hits": [
             {
-              "arm": "Off",
-              "wind_time": 0.69,
-              "hold_time": 0.5,
-              "swing_time": 0.172,
-              "follow_time": 0.403,
-              "knock": 1.69,
+              "start": 1.833,
+              "end": 2.067,
+              "limbs": [
+                "l"
+              ],
+              "reach": 167,
+              "damage": 28,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Backhand_Sweep",
+          "ability": "AI.Move.Two",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Backhand_Sweep.AN_Backhand_Sweep",
+          "hits": [
+            {
+              "start": 1.533,
+              "end": 1.8,
+              "limbs": [
+                "r"
+              ],
+              "reach": 158,
+              "damage": 24,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Backhand_Sweep_B",
+          "ability": "AI.Move.Two",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Backhand_Sweep_B.AN_Backhand_Sweep_B",
+          "hits": [
+            {
+              "start": 1.733,
+              "end": 2.0,
+              "limbs": [
+                "l"
+              ],
+              "reach": 157,
+              "damage": 24,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Double_Sweep",
+          "ability": "AI.Move.Three",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Double_Sweep.AN_Double_Sweep",
+          "hits": [
+            {
+              "start": 1.567,
+              "end": 1.767,
+              "limbs": [
+                "r"
+              ],
+              "reach": 160,
+              "damage": 22,
+              "knock": 1.6,
+              "lift": 0.6
+            },
+            {
+              "start": 2.633,
+              "end": 2.833,
+              "limbs": [
+                "l"
+              ],
+              "reach": 160,
+              "damage": 28,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Double_Sweep_B",
+          "ability": "AI.Move.Three",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Double_Sweep_B.AN_Double_Sweep_B",
+          "hits": [
+            {
+              "start": 1.567,
+              "end": 1.767,
+              "limbs": [
+                "l"
+              ],
+              "reach": 160,
+              "damage": 22,
+              "knock": 1.6,
+              "lift": 0.6
+            },
+            {
+              "start": 2.9,
+              "end": 3.1,
+              "limbs": [
+                "r"
+              ],
+              "reach": 160,
+              "damage": 28,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Charging_Sweep",
+          "ability": "AI.Move.Four",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Charging_Sweep.AN_Charging_Sweep",
+          "hits": [
+            {
+              "start": 2.567,
+              "end": 2.833,
+              "limbs": [
+                "r"
+              ],
+              "reach": 158,
               "damage": 34,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack01.AN_Atk_Gol_attack01",
-              "clip_start": 1.0,
-              "clip_peak": 1.6,
-              "clip_hit": 1.85,
-              "clip_end": 2.2,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 22
+              "knock": 1.6,
+              "lift": 0.6
             }
           ]
         },
         {
-          "name": "One_ZombieLeft",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 1.08,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 5.2,
-          "swings": [
+          "name": "Charging_Sweep_B",
+          "ability": "AI.Move.Four",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Charging_Sweep_B.AN_Charging_Sweep_B",
+          "hits": [
             {
-              "arm": "Off",
-              "wind_time": 0.5,
-              "hold_time": 0.5,
-              "swing_time": 0.103,
-              "follow_time": 0.368,
-              "knock": 1.43,
-              "damage": 29,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.45,
-              "clip_hit": 0.6,
-              "clip_end": 0.92,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 45
-            }
-          ]
-        },
-        {
-          "name": "Two_GolemSweep",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 1.14,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 5.45,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.41,
-              "hold_time": 0.3,
-              "swing_time": 0.236,
-              "follow_time": 0.252,
-              "knock": 0.36,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
-              "clip_start": 0.25,
-              "clip_peak": 0.66,
-              "clip_hit": 0.92,
-              "clip_end": 1.2,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 22
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.51,
-              "hold_time": 0,
-              "swing_time": 0.29,
-              "follow_time": 0.35,
-              "knock": 0.36,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
-              "clip_start": 1.2,
-              "clip_peak": 1.71,
-              "clip_hit": 2.0,
-              "clip_end": 2.35,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 22
-            }
-          ]
-        },
-        {
-          "name": "Two_BackSlam",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 1.14,
-          "fist": 1,
-          "settle_time": 1.1,
-          "range": 5.45,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.69,
-              "hold_time": 0.5,
-              "swing_time": 0.172,
-              "follow_time": 0.403,
-              "knock": 1.69,
+              "start": 2.833,
+              "end": 3.1,
+              "limbs": [
+                "l"
+              ],
+              "reach": 164,
               "damage": 34,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack01.AN_Atk_Gol_attack01",
-              "clip_start": 1.0,
-              "clip_peak": 1.6,
-              "clip_hit": 1.85,
-              "clip_end": 2.2,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 22
-            },
-            {
-              "arm": "Both",
-              "wind_time": 0.49,
-              "hold_time": 0,
-              "swing_time": 0.23,
-              "follow_time": 0.33,
-              "knock": 1.95,
-              "damage": 25,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
-              "clip_start": 0.35,
-              "clip_peak": 0.84,
-              "clip_hit": 1.07,
-              "clip_end": 1.4,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 22
+              "knock": 1.6,
+              "lift": 0.6
             }
           ]
         },
         {
-          "name": "Two_StoopSlam",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 1.14,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 5.45,
-          "swings": [
+          "name": "Rampage",
+          "ability": "AI.Move.Five",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Rampage.AN_Rampage",
+          "hits": [
             {
-              "arm": "Off",
-              "wind_time": 0.5,
-              "hold_time": 0.5,
-              "swing_time": 0.103,
-              "follow_time": 0.368,
-              "knock": 1.43,
-              "damage": 29,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.45,
-              "clip_hit": 0.6,
-              "clip_end": 0.92,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 45
+              "start": 1.5,
+              "end": 1.7,
+              "limbs": [
+                "r"
+              ],
+              "reach": 160,
+              "damage": 20,
+              "knock": 1.6,
+              "lift": 0.6
             },
             {
-              "arm": "Both",
-              "wind_time": 0.49,
-              "hold_time": 0,
-              "swing_time": 0.23,
-              "follow_time": 0.33,
-              "knock": 1.95,
-              "damage": 25,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
-              "clip_start": 0.35,
-              "clip_peak": 0.84,
-              "clip_hit": 1.07,
-              "clip_end": 1.4,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 22
+              "start": 2.4,
+              "end": 2.6,
+              "limbs": [
+                "l"
+              ],
+              "reach": 160,
+              "damage": 20,
+              "knock": 1.6,
+              "lift": 0.6
+            },
+            {
+              "start": 3.3,
+              "end": 3.5,
+              "limbs": [
+                "r"
+              ],
+              "reach": 160,
+              "damage": 28,
+              "knock": 1.6,
+              "lift": 0.6
             }
           ]
         },
         {
-          "name": "Three_SweepsSlam",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.38,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 5.85,
-          "swings": [
+          "name": "Rampage_B",
+          "ability": "AI.Move.Five",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Rampage_B.AN_Rampage_B",
+          "hits": [
             {
-              "arm": "Main",
-              "wind_time": 0.41,
-              "hold_time": 0.3,
-              "swing_time": 0.236,
-              "follow_time": 0.252,
-              "knock": 0.36,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
-              "clip_start": 0.25,
-              "clip_peak": 0.66,
-              "clip_hit": 0.92,
-              "clip_end": 1.2,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 22
+              "start": 1.7,
+              "end": 1.9,
+              "limbs": [
+                "l"
+              ],
+              "reach": 160,
+              "damage": 20,
+              "knock": 1.6,
+              "lift": 0.6
             },
             {
-              "arm": "Off",
-              "wind_time": 0.51,
-              "hold_time": 0,
-              "swing_time": 0.29,
-              "follow_time": 0.35,
-              "knock": 0.36,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
-              "clip_start": 1.2,
-              "clip_peak": 1.71,
-              "clip_hit": 2.0,
-              "clip_end": 2.35,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 22
+              "start": 2.6,
+              "end": 2.8,
+              "limbs": [
+                "r"
+              ],
+              "reach": 160,
+              "damage": 20,
+              "knock": 1.6,
+              "lift": 0.6
             },
             {
-              "arm": "Both",
-              "wind_time": 0.49,
-              "hold_time": 0,
-              "swing_time": 0.23,
-              "follow_time": 0.33,
-              "knock": 1.95,
-              "damage": 25,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
-              "clip_start": 0.35,
-              "clip_peak": 0.84,
-              "clip_hit": 1.07,
-              "clip_end": 1.4,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 22
+              "start": 3.767,
+              "end": 3.967,
+              "limbs": [
+                "l"
+              ],
+              "reach": 160,
+              "damage": 28,
+              "knock": 1.6,
+              "lift": 0.6
             }
           ]
         },
         {
-          "name": "Three_BackSweepSlam",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.38,
-          "fist": 1,
-          "settle_time": 1.1,
-          "range": 5.85,
-          "swings": [
+          "name": "Stomp",
+          "ability": "AI.Move.Six",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Stomp.AN_Stomp",
+          "hits": [
             {
-              "arm": "Off",
-              "wind_time": 0.69,
-              "hold_time": 0.5,
-              "swing_time": 0.172,
-              "follow_time": 0.403,
-              "knock": 1.69,
-              "damage": 34,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack01.AN_Atk_Gol_attack01",
-              "clip_start": 1.0,
-              "clip_peak": 1.6,
-              "clip_hit": 1.85,
-              "clip_end": 2.2,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 22
-            },
+              "start": 1.367,
+              "end": 1.5,
+              "limbs": [
+                "foot_r"
+              ],
+              "reach": 74,
+              "damage": 30,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Stomp_B",
+          "ability": "AI.Move.Six",
+          "clip": "/Game/Characters/Enemies/TVHead/Animations/Moves/AN_Stomp_B.AN_Stomp_B",
+          "hits": [
             {
-              "arm": "Off",
-              "wind_time": 0.51,
-              "hold_time": 0,
-              "swing_time": 0.29,
-              "follow_time": 0.35,
-              "knock": 0.36,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
-              "clip_start": 1.2,
-              "clip_peak": 1.71,
-              "clip_hit": 2.0,
-              "clip_end": 2.35,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 22
-            },
-            {
-              "arm": "Both",
-              "wind_time": 0.49,
-              "hold_time": 0,
-              "swing_time": 0.23,
-              "follow_time": 0.33,
-              "knock": 1.95,
-              "damage": 25,
-              "clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
-              "clip_start": 0.35,
-              "clip_peak": 0.84,
-              "clip_hit": 1.07,
-              "clip_end": 1.4,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 22
+              "start": 1.633,
+              "end": 1.767,
+              "limbs": [
+                "foot_l"
+              ],
+              "reach": 74,
+              "damage": 30,
+              "knock": 1.6,
+              "lift": 0.6
             }
           ]
         }
-      ],
-      "fist_clip": "/Game/Characters/Enemies/TVHead/Animations/Attacks/AN_Atk_Fist_idle_pose.AN_Atk_Fist_idle_pose",
-      "strike_distance": 3.4,
-      "fist_radius": 0.95,
-      "move_curve": [
-        {
-          "phase": 0,
-          "speed": 1.0
-        },
-        {
-          "phase": 1,
-          "speed": 0.95
-        },
-        {
-          "phase": 1.55,
-          "speed": 0.95
-        },
-        {
-          "phase": 2,
-          "speed": 1.6
-        },
-        {
-          "phase": 2.35,
-          "speed": 1.6
-        },
-        {
-          "phase": 2.8,
-          "speed": 0.5
-        },
-        {
-          "phase": 3.35,
-          "speed": 0.5
-        },
-        {
-          "phase": 4,
-          "speed": 1.05
-        }
-      ],
-      "body_radius": 0.4
+      ]
+    },
+    "stride_weight": {
+      "enabled": true,
+      "drop": 7,
+      "sway": 5,
+      "nod": 5,
+      "lag": 8,
+      "hz": 1.35,
+      "damping": 0.48,
+      "full_speed": 240,
+      "shake": 0.8,
+      "shake_radius": 1500
     }
   }
 }

@@ -3,8 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Stations/SW_Loop_WaterBoil.SW_Loop_WaterBoil"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Boil_Loop.SW_Station_Boil_Loop"
     ],
-    "max_concurrent": 8
+    "volume": 1.067,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 6
   }
 }

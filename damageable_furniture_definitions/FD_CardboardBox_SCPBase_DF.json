@@ -4,6 +4,7 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "material_class": "wood",
     "extends": "FD_CardboardBoxBreak_DF",
     "loot_dropped_on_death": [
       "LD_CardboardBox_SCPBase"

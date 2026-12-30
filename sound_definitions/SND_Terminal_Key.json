@@ -3,8 +3,16 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Subtle/SW_UI_SciFiClick.SW_UI_SciFiClick"
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Key_01.SW_Terminal_Key_01",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Key_02.SW_Terminal_Key_02",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Key_03.SW_Terminal_Key_03",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Key_04.SW_Terminal_Key_04",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Key_05.SW_Terminal_Key_05",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Key_06.SW_Terminal_Key_06",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Key_07.SW_Terminal_Key_07"
     ],
-    "max_concurrent": 2
+    "volume": 0.632,
+    "pitch_variance": 0.05,
+    "max_concurrent": 3
   }
 }

@@ -4,6 +4,8 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "impact_sound_slot": "Furniture.Land.Rug",
+    "material_class": "fabric",
     "scavenge_yield": [
       {
         "item_to_drop": "ID_UpholsteryFabric_CM",

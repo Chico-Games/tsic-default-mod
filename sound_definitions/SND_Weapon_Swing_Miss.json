@@ -1,0 +1,17 @@
+{
+  "id": "Weapon.Swing.Miss",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Miss_01.SW_Swing_Miss_01",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Miss_02.SW_Swing_Miss_02",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Miss_03.SW_Swing_Miss_03",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Miss_04.SW_Swing_Miss_04",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Miss_05.SW_Swing_Miss_05"
+    ],
+    "volume": 0.305,
+    "pitch_variance": 0.06,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Combat.SCC_SFX_Combat"
+  }
+}

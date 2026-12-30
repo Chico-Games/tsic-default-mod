@@ -3,6 +3,20 @@
   "class": "UFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.ToiletGurgle",
+      "hear_within": 900.0,
+      "every_seconds": {
+        "x": 40.0,
+        "y": 120.0
+      },
+      "offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 30.0
+      }
+    },
+    "material_class": "ceramic",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],

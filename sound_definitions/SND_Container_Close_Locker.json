@@ -3,12 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Locker.Closing_Locker",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Locker_2.Closing_Locker_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Locker_3.Closing_Locker_3",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Locker_4.Closing_Locker_4",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Locker_5.Closing_Locker_5",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Locker_6.Closing_Locker_6"
-    ]
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Locker_Close_01.SW_Container_Locker_Close_01",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Locker_Close_02.SW_Container_Locker_Close_02",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Locker_Close_03.SW_Container_Locker_Close_03"
+    ],
+    "volume": 0.938,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

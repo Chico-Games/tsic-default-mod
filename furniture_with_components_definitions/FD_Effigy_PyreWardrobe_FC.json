@@ -1,0 +1,344 @@
+{
+  "id": "FD_Effigy_PyreWardrobe_FC",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_PyreWardrobe_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "wood",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_PyreWardrobe.SM_Effigy_PyreWardrobe",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 260,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_WoodenTableLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Wardrobe Pyre",
+    "description": "A mannequin in a wardrobe on top of burning furniture.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 60.0
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 140.0,
+          "y": 150.0,
+          "z": 60.0
+        },
+        "gameplay_effects": [
+          {
+            "gameplay_effect_class": "/Script/TSIC.GE_OnFireDebuff",
+            "set_by_caller_magnitudes": [
+              {
+                "data_tag": "SetByCaller.Damage.Amount",
+                "magnitude": 5.0
+              }
+            ]
+          }
+        ],
+        "effect_interval": 1.0,
+        "team_filter": {
+          "name": "ALL_PAWNS",
+          "value": 0
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.64,
+          "y": -1.83,
+          "z": 21.05
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 127.48,
+          "y": 145.49,
+          "z": 21.05
+        }
+      },
+      {
+        "offset": {
+          "x": 3.43,
+          "y": 13.26,
+          "z": 63.14
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 126.81,
+          "y": 151.04,
+          "z": 21.05
+        }
+      },
+      {
+        "offset": {
+          "x": 3.25,
+          "y": 33.36,
+          "z": 105.24
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 78.27,
+          "y": 129.8,
+          "z": 21.05
+        }
+      },
+      {
+        "offset": {
+          "x": 0.02,
+          "y": 5.1,
+          "z": 147.33
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 64.6,
+          "y": 89.17,
+          "z": 21.05
+        }
+      },
+      {
+        "offset": {
+          "x": -12.84,
+          "y": 24.84,
+          "z": 189.43
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 41.03,
+          "y": 32.98,
+          "z": 21.05
+        }
+      },
+      {
+        "offset": {
+          "x": 9.72,
+          "y": 8.31,
+          "z": 231.52
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 24.93,
+          "y": 14.68,
+          "z": 21.05
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -1.73,
+          "y": 1.96,
+          "z": 25.26
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 98.45,
+          "y": 118.56,
+          "z": 21.26
+        }
+      },
+      {
+        "offset": {
+          "x": -4.31,
+          "y": 3.27,
+          "z": 75.77
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 93.88,
+          "y": 115.51,
+          "z": 21.26
+        }
+      },
+      {
+        "offset": {
+          "x": -2.81,
+          "y": 3.56,
+          "z": 126.29
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 59.47,
+          "y": 53.26,
+          "z": 21.26
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "has_static_v_f_x": true,
+    "static_v_f_x": {
+      "v_f_x_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 74.0
+        },
+        "scale3_d": {
+          "x": 2.1,
+          "y": 2.1,
+          "z": 2.1
+        }
+      },
+      "b_attach_to_entity": true,
+      "attach_socket_name": "None",
+      "niagara_system": "/Game/Furniture/Effigies/Effects/NS_Fire_Pile.NS_Fire_Pile"
+    },
+    "additional_static_v_f_x": [],
+    "has_static_lights": true,
+    "static_light": {
+      "light_datas": [
+        {
+          "light_type": {
+            "name": "POINT_LIGHT",
+            "value": 0
+          },
+          "relative_transform": {
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "translation": {
+              "x": 1.67,
+              "y": 31.67,
+              "z": 110.0
+            },
+            "scale3_d": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "intensity": 1500.0,
+          "attenuation_radius": 1200.0,
+          "casts_shadows": false,
+          "light_color": {
+            "r": 255,
+            "g": 176,
+            "b": 105,
+            "a": 255
+          },
+          "source_radius": 30.0,
+          "soft_source_radius": 30.0,
+          "volumetric_scattering_intensity": 1.0,
+          "flickers_like_fire": true
+        }
+      ]
+    },
+    "has_static_audio": true,
+    "static_audio": {
+      "sound": "Furniture.Loop.FirePyre",
+      "volume_multiplier": 1.0,
+      "pitch_multiplier": 1.0,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "audio_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": -112.0,
+          "y": -25.0,
+          "z": 50.0
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "attenuation_distance": 1100,
+      "fade_in_time": 0,
+      "fade_out_time": 0.3
+    },
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_PyreWardrobe.GCS_Effigy_PyreWardrobe"
+  }
+}

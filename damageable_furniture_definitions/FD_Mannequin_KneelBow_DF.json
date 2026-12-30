@@ -4,6 +4,8 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "impact_sound_slot": "Enemy.Fall.Mannequin",
+    "material_class": "plastic",
     "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_Mannequin_KneelBow.SM_Effigy_Mannequin_KneelBow",
     "casts_shadow": true,
     "collision_profile_name": {

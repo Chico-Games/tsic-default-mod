@@ -4,6 +4,8 @@
   "class": "UEquippableDefinition",
   "schema_version": 2,
   "properties": {
+    "swing_sound": "Weapon.Swing.Plush",
+    "strike_sound": "Weapon.Strike.PlushShark",
     "thumbnail": "mod:icons/id_sharktoy_eq",
     "equipment_actors_and_meshes": [
       {
@@ -155,122 +157,186 @@
     },
     "moveset": {
       "enabled": true,
-      "style": "MS_Club",
+      "style": "MS_SharkToy",
       "montage": "/Game/Items/Equipment/Weapons/SharkToy/Animations/Montages/AM_SharkToy_Souls.AM_SharkToy_Souls",
       "attacks": [
         {
           "section": "Light1",
           "style": "Light",
           "contact": 0.376,
+          "duration": 1.5,
+          "chain_at": 0.573,
+          "reach": 190,
           "speed": [
             {
               "time": 0.0,
-              "scale": 0.65
+              "scale": 0.85
             },
             {
-              "time": 0.32,
-              "scale": 0.35
+              "time": 0.315,
+              "scale": 0.68
             },
             {
-              "time": 0.46,
-              "scale": 0.28
+              "time": 0.525,
+              "scale": 0.68
             },
             {
-              "time": 0.814,
-              "scale": 0.7
+              "time": 0.84,
+              "scale": 0.9
             },
             {
               "time": 1.05,
-              "scale": 1.0
+              "scale": 1
             }
           ]
         },
         {
           "section": "Light2",
-          "style": "LightAlt",
+          "style": "Light2",
           "contact": 0.376,
+          "duration": 1.5,
+          "chain_at": 0.58,
+          "reach": 190,
           "speed": [
             {
               "time": 0.0,
-              "scale": 0.65
+              "scale": 0.85
             },
             {
-              "time": 0.32,
-              "scale": 0.35
+              "time": 0.315,
+              "scale": 0.68
             },
             {
-              "time": 0.46,
-              "scale": 0.28
+              "time": 0.525,
+              "scale": 0.68
             },
             {
-              "time": 0.814,
-              "scale": 0.7
+              "time": 0.84,
+              "scale": 0.9
             },
             {
               "time": 1.05,
-              "scale": 1.0
+              "scale": 1
+            }
+          ]
+        },
+        {
+          "section": "Light3",
+          "style": "Light3",
+          "contact": 0.376,
+          "duration": 1.5,
+          "chain_at": 0.593,
+          "reach": 190,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.85
+            },
+            {
+              "time": 0.315,
+              "scale": 0.68
+            },
+            {
+              "time": 0.525,
+              "scale": 0.68
+            },
+            {
+              "time": 0.84,
+              "scale": 0.9
+            },
+            {
+              "time": 1.05,
+              "scale": 1
             }
           ]
         },
         {
           "section": "Heavy1",
           "style": "Heavy",
-          "contact": 0.844,
+          "contact": 0.843,
+          "duration": 2.1,
+          "chain_at": 0.676,
+          "reach": 190,
           "speed": [
             {
               "time": 0.0,
+              "scale": 0.78
+            },
+            {
+              "time": 0.612,
               "scale": 0.5
             },
             {
-              "time": 0.468,
-              "scale": 0.25
+              "time": 0.963,
+              "scale": 0.5
             },
             {
-              "time": 0.78,
-              "scale": 0.15
-            },
-            {
-              "time": 0.94,
-              "scale": 0.15
-            },
-            {
-              "time": 1.19,
-              "scale": 0.3
+              "time": 1.488,
+              "scale": 0.85
             },
             {
               "time": 1.75,
-              "scale": 1.0
+              "scale": 1
             }
           ]
         },
         {
           "section": "Heavy2",
-          "style": "Heavy",
-          "contact": 0.844,
+          "style": "Heavy2",
+          "contact": 0.843,
+          "duration": 2.1,
+          "chain_at": 0.671,
+          "reach": 190,
           "speed": [
             {
               "time": 0.0,
+              "scale": 0.78
+            },
+            {
+              "time": 0.612,
               "scale": 0.5
             },
             {
-              "time": 0.468,
-              "scale": 0.25
+              "time": 0.963,
+              "scale": 0.5
             },
             {
-              "time": 0.78,
-              "scale": 0.15
-            },
-            {
-              "time": 0.94,
-              "scale": 0.15
-            },
-            {
-              "time": 1.19,
-              "scale": 0.3
+              "time": 1.488,
+              "scale": 0.85
             },
             {
               "time": 1.75,
-              "scale": 1.0
+              "scale": 1
+            }
+          ]
+        },
+        {
+          "section": "Heavy3",
+          "style": "Heavy3",
+          "contact": 0.843,
+          "duration": 2.1,
+          "chain_at": 0.681,
+          "reach": 190,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.78
+            },
+            {
+              "time": 0.612,
+              "scale": 0.5
+            },
+            {
+              "time": 0.963,
+              "scale": 0.5
+            },
+            {
+              "time": 1.488,
+              "scale": 0.85
+            },
+            {
+              "time": 1.75,
+              "scale": 1
             }
           ]
         }

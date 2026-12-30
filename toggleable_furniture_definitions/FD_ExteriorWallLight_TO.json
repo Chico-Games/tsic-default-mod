@@ -4,6 +4,13 @@
   "class": "UToggleableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.LampBuzz",
+      "hear_within": 240.0,
+      "hear_from_below": 320.0
+    },
+    "impact_sound_slot": "Furniture.Land.Lamp",
+    "material_class": "metal",
     "starts_toggled_on": true,
     "toggle_on_cue_tag": "GameplayCue.Furniture.Toggle.On",
     "toggle_off_cue_tag": "GameplayCue.Furniture.Toggle.Off",
@@ -125,9 +132,9 @@
               "z": 1
             }
           },
-          "intensity": 1665.2315673828125,
+          "intensity": 3330.5,
           "attenuation_radius": 959.1096,
-          "casts_shadows": false,
+          "casts_shadows": true,
           "light_color": {
             "b": 120,
             "g": 190,
@@ -322,7 +329,7 @@
     "meta_tags": [],
     "is_pingable": false,
     "static_mesh": "/Game/Furniture/FlatPack/SM_ExteriorLight_01a/SM_ExteriorLight_01a_FP.SM_ExteriorLight_01a_FP",
-    "casts_shadow": true,
+    "casts_shadow": false,
     "collision_profile_name": {
       "name": "Furniture"
     },

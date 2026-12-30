@@ -3,7 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Takes/Locked_2.Locked_2"
-    ]
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Refuse_01.SW_UI_Refuse_01",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Refuse_02.SW_UI_Refuse_02",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Refuse_03.SW_UI_Refuse_03"
+    ],
+    "volume": 0.567,
+    "pitch_variance": 0.02,
+    "max_concurrent": 1
   }
 }

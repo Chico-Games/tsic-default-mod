@@ -4,12 +4,14 @@
   "class": "UInteractableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "impact_sound_slot": "Furniture.Land.Appliance",
+    "material_class": "metal",
     "interaction_hold_time": 0,
     "interaction_prompt_text": "Use",
     "has_static_audio": false,
     "has_toggled_on_audio": true,
     "toggled_on_audio": {
-      "sound": "Furniture.Loop.Sizzle",
+      "sound": "Furniture.Loop.Oven",
       "volume_multiplier": 0.5,
       "b_looping": true,
       "b_attach_to_entity": true,

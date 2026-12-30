@@ -3,10 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Wavs/SW_UI_Bags.SW_UI_Bags"
+      "/Game/Shared/Audio/SFX/Containers/SW_Basket_Switch_01.SW_Basket_Switch_01",
+      "/Game/Shared/Audio/SFX/Containers/SW_Basket_Switch_02.SW_Basket_Switch_02"
     ],
-    "volume": 0.5,
-    "max_duration": 0.8,
+    "volume": 0.363,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
     "fade_out_duration": 0.2
   }
 }

@@ -4,6 +4,11 @@
   "class": "UEnemyDefinition",
   "schema_version": 2,
   "properties": {
+    "swing_sound": "Enemy.Swing.Medium",
+    "strike_sound": "Weapon.Strike.Fists",
+    "fall_sound": "Enemy.Fall.Flesh",
+    "step_sound": "Enemy.Step.MaleStaff",
+    "material_class": "flesh",
     "gameplay_tags": [],
     "bleeds": true,
     "display_name": "Male Staff",
@@ -187,24 +192,87 @@
     },
     "attacks": [
       {
-        "id": "combo1",
-        "ability": "AI.Brawl.Combo1",
+        "id": "wild_flurry",
+        "ability": "AI.Move.One",
+        "approach": "Advancing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 246,
+          "max": 291
+        },
+        "max_angle": 40,
+        "weight": 0.8,
+        "token_cost": 2,
+        "cooldown": 6,
+        "max_consecutive": 1,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 44,
+          "posture_damage": 38,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "wild_double",
+        "ability": "AI.Move.Two",
+        "approach": "Advancing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 246,
+          "max": 291
+        },
+        "max_angle": 40,
+        "weight": 1.0,
+        "token_cost": 1,
+        "cooldown": 3,
+        "chain_from": [
+          "wild_swipe"
+        ],
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 31,
+          "posture_damage": 25,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "wild_swipe",
+        "ability": "AI.Move.Three",
         "smashes_furniture": true,
         "approach": "Standing",
         "range": {
           "min": 0,
-          "optimal_min": 20,
-          "optimal_max": 95,
-          "max": 120
+          "optimal_min": 0,
+          "optimal_max": 102,
+          "max": 129
         },
-        "max_angle": 35,
-        "weight": 1.0,
+        "max_angle": 40,
+        "weight": 1.1,
         "token_cost": 1,
-        "cooldown": 1.5,
+        "cooldown": 1.8,
+        "chain_from": [
+          "running_leap"
+        ],
         "combat": {
           "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
+          "guard_cost": 22,
+          "posture_damage": 16,
           "parry_window": 0.22,
           "heavy": false,
           "hyper_armor": false,
@@ -216,51 +284,25 @@
         }
       },
       {
-        "id": "combo2",
-        "ability": "AI.Brawl.Combo2",
-        "approach": "Advancing",
+        "id": "running_leap",
+        "ability": "AI.Move.Four",
+        "approach": "Running",
         "range": {
-          "min": 30,
-          "optimal_min": 90,
-          "optimal_max": 118,
-          "max": 145
+          "min": 315,
+          "optimal_min": 393,
+          "optimal_max": 909,
+          "max": 1034
         },
-        "max_angle": 35,
-        "weight": 0.6,
-        "token_cost": 1,
-        "cooldown": 3,
-        "combat": {
-          "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
-          "parry_window": 0.22,
-          "heavy": false,
-          "hyper_armor": false,
-          "timing": {
-            "windup_rate": 1.0,
-            "swing_rate": 1.0,
-            "recovery_rate": 1.0
-          }
-        }
-      },
-      {
-        "id": "combo3",
-        "ability": "AI.Brawl.Combo3",
-        "approach": "Advancing",
-        "range": {
-          "min": 40,
-          "optimal_min": 90,
-          "optimal_max": 118,
-          "max": 145
-        },
-        "max_angle": 35,
-        "weight": 0.45,
+        "max_angle": 40,
+        "weight": 0.9,
         "token_cost": 2,
-        "cooldown": 5,
+        "cooldown": 8,
+        "max_consecutive": 1,
+        "initial_cooldown": 2,
         "combat": {
-          "guard": "Parryable",
+          "guard": "Blockable",
           "guard_cost": 30,
-          "posture_damage": 25,
+          "posture_damage": 24,
           "parry_window": 0.22,
           "heavy": true,
           "hyper_armor": false,
@@ -272,1691 +314,6 @@
         }
       }
     ],
-    "brawl": {
-      "enabled": true,
-      "damage_scale": 0.55,
-      "knock_scale": 0.5,
-      "close": 0.5,
-      "torso_half_width": 0.17,
-      "torso_half_depth": 0.13,
-      "torso_bands": [],
-      "off_pose": {
-        "elev": 44,
-        "azim": 34,
-        "roll": -35,
-        "flex": 78,
-        "twist": 0,
-        "lean": 0,
-        "crouch": 0,
-        "grip": 0.4,
-        "wrist": 6
-      },
-      "off_weight": 0.85,
-      "combos": [
-        {
-          "name": "One_OverStep",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 0.9,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.575,
-              "hold_time": 0.5,
-              "swing_time": 0.124,
-              "follow_time": 0.46,
-              "knock": 1.56,
-              "damage": 31,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_02.AN_Atk_Moc_IPAttackSingle_02",
-              "clip_start": 0.12,
-              "clip_peak": 0.62,
-              "clip_hit": 0.8,
-              "clip_end": 1.2,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_OverStep_LongHold",
-          "kind": 1,
-          "weight": 0.5,
-          "walk_speed": 0.9,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.575,
-              "hold_time": 0.85,
-              "swing_time": 0.124,
-              "follow_time": 0.46,
-              "knock": 1.56,
-              "damage": 31,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_02.AN_Atk_Moc_IPAttackSingle_02",
-              "clip_start": 0.12,
-              "clip_peak": 0.62,
-              "clip_hit": 0.8,
-              "clip_end": 1.2,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_OverStep_Quick",
-          "kind": 1,
-          "weight": 0.5,
-          "walk_speed": 0.9,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.575,
-              "hold_time": 0.25,
-              "swing_time": 0.124,
-              "follow_time": 0.46,
-              "knock": 1.56,
-              "damage": 31,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_02.AN_Atk_Moc_IPAttackSingle_02",
-              "clip_start": 0.12,
-              "clip_peak": 0.62,
-              "clip_hit": 0.8,
-              "clip_end": 1.2,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_OverStill",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 0.9,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.5,
-              "hold_time": 0.5,
-              "swing_time": 0.159,
-              "follow_time": 0.448,
-              "knock": 1.56,
-              "damage": 31,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_01.AN_Atk_Moc_IPAttackSingle_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.43,
-              "clip_hit": 0.66,
-              "clip_end": 1.05,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_OverLunge",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 0.9,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.5,
-              "hold_time": 0.5,
-              "swing_time": 0.117,
-              "follow_time": 0.449,
-              "knock": 1.56,
-              "damage": 31,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_MoveAttackSingle_01.AN_Atk_Moc_MoveAttackSingle_01",
-              "clip_start": 0.12,
-              "clip_peak": 0.54,
-              "clip_hit": 0.71,
-              "clip_end": 1.1,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_ArmStill",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 0.9,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.5,
-              "hold_time": 0.5,
-              "swing_time": 0.207,
-              "follow_time": 0.437,
-              "knock": 1.43,
-              "damage": 29,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Ani_Attack_Swing01_InPlace.AN_Atk_Ani_Attack_Swing01_InPlace",
-              "clip_start": 0.02,
-              "clip_peak": 0.27,
-              "clip_hit": 0.57,
-              "clip_end": 0.95,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_ArmStep",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 0.9,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.5,
-              "hold_time": 0.5,
-              "swing_time": 0.262,
-              "follow_time": 0.46,
-              "knock": 1.56,
-              "damage": 31,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Ani_Attack_Swing01_Forward.AN_Atk_Ani_Attack_Swing01_Forward",
-              "clip_start": 0.02,
-              "clip_peak": 0.42,
-              "clip_hit": 0.8,
-              "clip_end": 1.2,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_Power",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 0.9,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.702,
-              "hold_time": 0.5,
-              "swing_time": 0.145,
-              "follow_time": 0.437,
-              "knock": 1.82,
-              "damage": 36,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Ani_Attack_PowerSwing01_Forward.AN_Atk_Ani_Attack_PowerSwing01_Forward",
-              "clip_start": 0.45,
-              "clip_peak": 1.06,
-              "clip_hit": 1.27,
-              "clip_end": 1.65,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_Power_LongHold",
-          "kind": 1,
-          "weight": 0.5,
-          "walk_speed": 0.9,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.702,
-              "hold_time": 0.85,
-              "swing_time": 0.145,
-              "follow_time": 0.437,
-              "knock": 1.82,
-              "damage": 36,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Ani_Attack_PowerSwing01_Forward.AN_Atk_Ani_Attack_PowerSwing01_Forward",
-              "clip_start": 0.45,
-              "clip_peak": 1.06,
-              "clip_hit": 1.27,
-              "clip_end": 1.65,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_ZombieLeft",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 0.9,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.5,
-              "hold_time": 0.5,
-              "swing_time": 0.103,
-              "follow_time": 0.368,
-              "knock": 1.43,
-              "damage": 29,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.45,
-              "clip_hit": 0.6,
-              "clip_end": 0.92,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_GolemBack",
-          "kind": 1,
-          "weight": 0.5,
-          "walk_speed": 0.9,
-          "fist": 1,
-          "settle_time": 1.1,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.69,
-              "hold_time": 0.5,
-              "swing_time": 0.172,
-              "follow_time": 0.403,
-              "knock": 1.69,
-              "damage": 34,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Gol_attack01.AN_Atk_Gol_attack01",
-              "clip_start": 1.0,
-              "clip_peak": 1.6,
-              "clip_hit": 1.85,
-              "clip_end": 2.2,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_Slam",
-          "kind": 1,
-          "weight": 0.7,
-          "walk_speed": 0.9,
-          "fist": 1,
-          "settle_time": 1.2,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Both",
-              "wind_time": 0.564,
-              "hold_time": 0.5,
-              "swing_time": 0.159,
-              "follow_time": 0.379,
-              "knock": 1.95,
-              "damage": 39,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
-              "clip_start": 0.35,
-              "clip_peak": 0.84,
-              "clip_hit": 1.07,
-              "clip_end": 1.4,
-              "peak_speed": 0.07,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "One_Hook",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 0.9,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.5,
-              "hold_time": 0.5,
-              "swing_time": 0.124,
-              "follow_time": 0.345,
-              "knock": 1.3,
-              "damage": 26,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.14,
-              "clip_hit": 0.32,
-              "clip_end": 0.62,
-              "peak_speed": 0.07,
-              "body_twist": 34,
-              "body_lean": 14
-            }
-          ]
-        },
-        {
-          "name": "One_HookLeft",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 0.9,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.5,
-              "hold_time": 0.5,
-              "swing_time": 0.09,
-              "follow_time": 0.31,
-              "knock": 1.3,
-              "damage": 26,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.11,
-              "clip_hit": 0.23,
-              "clip_end": 0.5,
-              "peak_speed": 0.07,
-              "body_twist": 34,
-              "body_lean": 14
-            }
-          ]
-        },
-        {
-          "name": "One_Uppercut",
-          "kind": 1,
-          "weight": 1.0,
-          "walk_speed": 0.9,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 1.75,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.5,
-              "hold_time": 0.5,
-              "swing_time": 0.09,
-              "follow_time": 0.368,
-              "knock": 1.56,
-              "damage": 31,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_uppercut_Rhand_02.AN_Atk_Fist_uppercut_Rhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.11,
-              "clip_hit": 0.23,
-              "clip_end": 0.55,
-              "peak_speed": 0.07,
-              "body_twist": 34,
-              "body_lean": -6
-            }
-          ]
-        },
-        {
-          "name": "Two_Overhands",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 0.5,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.536,
-              "hold_time": 0.35,
-              "swing_time": 0.152,
-              "follow_time": 0.06,
-              "knock": 0.3,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_03.AN_Atk_Moc_IPAttackDouble_03",
-              "clip_start": 0.45,
-              "clip_peak": 0.96,
-              "clip_hit": 1.15,
-              "clip_end": 1.21,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.15,
-              "hold_time": 0,
-              "swing_time": 0.24,
-              "follow_time": 0.45,
-              "knock": 1.43,
-              "damage": 21,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_03.AN_Atk_Moc_IPAttackDouble_03",
-              "clip_start": 1.21,
-              "clip_peak": 1.36,
-              "clip_hit": 1.6,
-              "clip_end": 2.05,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Two_SameArm",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 0.5,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.389,
-              "hold_time": 0.35,
-              "swing_time": 0.168,
-              "follow_time": 0.24,
-              "knock": 0.3,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_01.AN_Atk_Moc_IPAttackDouble_01",
-              "clip_start": 0.1,
-              "clip_peak": 0.47,
-              "clip_hit": 0.68,
-              "clip_end": 0.92,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.08,
-              "hold_time": 0,
-              "swing_time": 0.25,
-              "follow_time": 0.4,
-              "knock": 1.43,
-              "damage": 21,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_01.AN_Atk_Moc_IPAttackDouble_01",
-              "clip_start": 0.92,
-              "clip_peak": 1.0,
-              "clip_hit": 1.25,
-              "clip_end": 1.65,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Two_LeftLeft",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 0.5,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.525,
-              "hold_time": 0.35,
-              "swing_time": 0.2,
-              "follow_time": 0.23,
-              "knock": 0.3,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_02.AN_Atk_Moc_IPAttackDouble_02",
-              "clip_start": 0.1,
-              "clip_peak": 0.6,
-              "clip_hit": 0.85,
-              "clip_end": 1.08,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.08,
-              "hold_time": 0,
-              "swing_time": 0.25,
-              "follow_time": 0.54,
-              "knock": 1.43,
-              "damage": 21,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_02.AN_Atk_Moc_IPAttackDouble_02",
-              "clip_start": 1.08,
-              "clip_peak": 1.16,
-              "clip_hit": 1.41,
-              "clip_end": 1.95,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Two_WalkIn",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 0.5,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.578,
-              "hold_time": 0.35,
-              "swing_time": 0.144,
-              "follow_time": 0.03,
-              "knock": 0.3,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_MoveAttackDouble_01.AN_Atk_Moc_MoveAttackDouble_01",
-              "clip_start": 0.7,
-              "clip_peak": 1.25,
-              "clip_hit": 1.43,
-              "clip_end": 1.46,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.18,
-              "hold_time": 0,
-              "swing_time": 0.22,
-              "follow_time": 0.39,
-              "knock": 1.43,
-              "damage": 21,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_MoveAttackDouble_01.AN_Atk_Moc_MoveAttackDouble_01",
-              "clip_start": 1.46,
-              "clip_peak": 1.64,
-              "clip_hit": 1.86,
-              "clip_end": 2.25,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Two_Arms",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 0.5,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.36,
-              "hold_time": 0.35,
-              "swing_time": 0.24,
-              "follow_time": 0.38,
-              "knock": 0.33,
-              "damage": 14,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Ani_Attack_Swing01_InPlace.AN_Atk_Ani_Attack_Swing01_InPlace",
-              "clip_start": 0.02,
-              "clip_peak": 0.27,
-              "clip_hit": 0.57,
-              "clip_end": 0.95,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.43,
-              "hold_time": 0,
-              "swing_time": 0.15,
-              "follow_time": 0.32,
-              "knock": 1.43,
-              "damage": 21,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.45,
-              "clip_hit": 0.6,
-              "clip_end": 0.92,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Two_Zombie",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 0.5,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.462,
-              "hold_time": 0.35,
-              "swing_time": 0.152,
-              "follow_time": 0.15,
-              "knock": 0.3,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_02.AN_Atk_Zom_Attack_02",
-              "clip_start": 0.02,
-              "clip_peak": 0.46,
-              "clip_hit": 0.65,
-              "clip_end": 0.8,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.41,
-              "hold_time": 0,
-              "swing_time": 0.22,
-              "follow_time": 0.37,
-              "knock": 1.3,
-              "damage": 20,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_03.AN_Atk_Zom_Attack_03",
-              "clip_start": 0.05,
-              "clip_peak": 0.46,
-              "clip_hit": 0.68,
-              "clip_end": 1.05,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Two_ArmOver",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 0.5,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.452,
-              "hold_time": 0.35,
-              "swing_time": 0.12,
-              "follow_time": 0.32,
-              "knock": 0.33,
-              "damage": 14,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.45,
-              "clip_hit": 0.6,
-              "clip_end": 0.92,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.41,
-              "hold_time": 0,
-              "swing_time": 0.23,
-              "follow_time": 0.39,
-              "knock": 1.56,
-              "damage": 23,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_01.AN_Atk_Moc_IPAttackSingle_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.43,
-              "clip_hit": 0.66,
-              "clip_end": 1.05,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Two_ArmOver_Delayed",
-          "kind": 2,
-          "weight": 0.6,
-          "walk_speed": 0.95,
-          "fist": 0.5,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.452,
-              "hold_time": 0.6,
-              "swing_time": 0.12,
-              "follow_time": 0.32,
-              "knock": 0.33,
-              "damage": 14,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.45,
-              "clip_hit": 0.6,
-              "clip_end": 0.92,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.41,
-              "hold_time": 0,
-              "swing_time": 0.23,
-              "follow_time": 0.39,
-              "knock": 1.56,
-              "damage": 23,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_01.AN_Atk_Moc_IPAttackSingle_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.43,
-              "clip_hit": 0.66,
-              "clip_end": 1.05,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Two_Golem",
-          "kind": 2,
-          "weight": 0.5,
-          "walk_speed": 0.95,
-          "fist": 1,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.431,
-              "hold_time": 0.35,
-              "swing_time": 0.208,
-              "follow_time": 0.28,
-              "knock": 0.36,
-              "damage": 16,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
-              "clip_start": 0.25,
-              "clip_peak": 0.66,
-              "clip_hit": 0.92,
-              "clip_end": 1.2,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.51,
-              "hold_time": 0,
-              "swing_time": 0.29,
-              "follow_time": 0.35,
-              "knock": 1.56,
-              "damage": 23,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
-              "clip_start": 1.2,
-              "clip_peak": 1.71,
-              "clip_hit": 2.0,
-              "clip_end": 2.35,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Two_Hooks",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 1,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.36,
-              "hold_time": 0.35,
-              "swing_time": 0.144,
-              "follow_time": 0.3,
-              "knock": 0.3,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.14,
-              "clip_hit": 0.32,
-              "clip_end": 0.62,
-              "peak_speed": 0.3,
-              "body_twist": 34,
-              "body_lean": 14
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.11,
-              "hold_time": 0,
-              "swing_time": 0.12,
-              "follow_time": 0.27,
-              "knock": 1.3,
-              "damage": 20,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.11,
-              "clip_hit": 0.23,
-              "clip_end": 0.5,
-              "peak_speed": 0.3,
-              "body_twist": 34,
-              "body_lean": 14
-            }
-          ]
-        },
-        {
-          "name": "Two_JabHook",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 1,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.36,
-              "hold_time": 0.35,
-              "swing_time": 0.09,
-              "follow_time": 0.23,
-              "knock": 0.21,
-              "damage": 9,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_jab_Lhand_01.AN_Atk_Fist_jab_Lhand_01",
-              "clip_start": 0.0,
-              "clip_peak": 0.1,
-              "clip_hit": 0.19,
-              "clip_end": 0.42,
-              "peak_speed": 0.3,
-              "body_twist": 18,
-              "body_lean": 8
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.14,
-              "hold_time": 0,
-              "swing_time": 0.18,
-              "follow_time": 0.3,
-              "knock": 1.3,
-              "damage": 20,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.14,
-              "clip_hit": 0.32,
-              "clip_end": 0.62,
-              "peak_speed": 0.3,
-              "body_twist": 34,
-              "body_lean": 14
-            }
-          ]
-        },
-        {
-          "name": "Two_HookUpper",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 1,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.36,
-              "hold_time": 0.35,
-              "swing_time": 0.096,
-              "follow_time": 0.27,
-              "knock": 0.3,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.11,
-              "clip_hit": 0.23,
-              "clip_end": 0.5,
-              "peak_speed": 0.3,
-              "body_twist": 34,
-              "body_lean": 14
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.11,
-              "hold_time": 0,
-              "swing_time": 0.12,
-              "follow_time": 0.32,
-              "knock": 1.56,
-              "damage": 23,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_uppercut_Rhand_02.AN_Atk_Fist_uppercut_Rhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.11,
-              "clip_hit": 0.23,
-              "clip_end": 0.55,
-              "peak_speed": 0.3,
-              "body_twist": 34,
-              "body_lean": -6
-            }
-          ]
-        },
-        {
-          "name": "Two_HookPower",
-          "kind": 2,
-          "weight": 1.0,
-          "walk_speed": 0.95,
-          "fist": 1,
-          "settle_time": 0.7,
-          "range": 2.0,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.36,
-              "hold_time": 0.35,
-              "swing_time": 0.096,
-              "follow_time": 0.27,
-              "knock": 0.3,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.11,
-              "clip_hit": 0.23,
-              "clip_end": 0.5,
-              "peak_speed": 0.3,
-              "body_twist": 34,
-              "body_lean": 14
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.61,
-              "hold_time": 0,
-              "swing_time": 0.21,
-              "follow_time": 0.38,
-              "knock": 1.82,
-              "damage": 27,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Ani_Attack_PowerSwing01_Forward.AN_Atk_Ani_Attack_PowerSwing01_Forward",
-              "clip_start": 0.45,
-              "clip_peak": 1.06,
-              "clip_hit": 1.27,
-              "clip_end": 1.65,
-              "peak_speed": 0.3,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Three_Overhands",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.15,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 2.4,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.4,
-              "hold_time": 0.3,
-              "swing_time": 0.173,
-              "follow_time": 0.198,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_MoveAttackTriple_01.AN_Atk_Moc_MoveAttackTriple_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.42,
-              "clip_hit": 0.61,
-              "clip_end": 0.83,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.09,
-              "hold_time": 0,
-              "swing_time": 0.24,
-              "follow_time": 0.39,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_MoveAttackTriple_01.AN_Atk_Moc_MoveAttackTriple_01",
-              "clip_start": 0.83,
-              "clip_peak": 0.92,
-              "clip_hit": 1.16,
-              "clip_end": 1.55,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.15,
-              "hold_time": 0,
-              "swing_time": 0.24,
-              "follow_time": 0.45,
-              "knock": 1.43,
-              "damage": 18,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_03.AN_Atk_Moc_IPAttackDouble_03",
-              "clip_start": 1.21,
-              "clip_peak": 1.36,
-              "clip_hit": 1.6,
-              "clip_end": 2.05,
-              "peak_speed": 0.8,
-              "body_twist": -18,
-              "body_lean": 6
-            }
-          ]
-        },
-        {
-          "name": "Three_LeftRightLeft",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.15,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 2.4,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.5,
-              "hold_time": 0.3,
-              "swing_time": 0.227,
-              "follow_time": 0.207,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_02.AN_Atk_Moc_IPAttackDouble_02",
-              "clip_start": 0.1,
-              "clip_peak": 0.6,
-              "clip_hit": 0.85,
-              "clip_end": 1.08,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.37,
-              "hold_time": 0,
-              "swing_time": 0.21,
-              "follow_time": 0.24,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_01.AN_Atk_Moc_IPAttackDouble_01",
-              "clip_start": 0.1,
-              "clip_peak": 0.47,
-              "clip_hit": 0.68,
-              "clip_end": 0.92,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.15,
-              "hold_time": 0,
-              "swing_time": 0.24,
-              "follow_time": 0.45,
-              "knock": 1.43,
-              "damage": 18,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackDouble_03.AN_Atk_Moc_IPAttackDouble_03",
-              "clip_start": 1.21,
-              "clip_peak": 1.36,
-              "clip_hit": 1.6,
-              "clip_end": 2.05,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Three_Arms",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.15,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 2.4,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.3,
-              "hold_time": 0.3,
-              "swing_time": 0.273,
-              "follow_time": 0.342,
-              "knock": 0.33,
-              "damage": 12,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Ani_Attack_Swing01_InPlace.AN_Atk_Ani_Attack_Swing01_InPlace",
-              "clip_start": 0.02,
-              "clip_peak": 0.27,
-              "clip_hit": 0.57,
-              "clip_end": 0.95,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.43,
-              "hold_time": 0,
-              "swing_time": 0.15,
-              "follow_time": 0.32,
-              "knock": 0.33,
-              "damage": 12,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.45,
-              "clip_hit": 0.6,
-              "clip_end": 0.92,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.5,
-              "hold_time": 0,
-              "swing_time": 0.18,
-              "follow_time": 0.4,
-              "knock": 1.56,
-              "damage": 20,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_02.AN_Atk_Moc_IPAttackSingle_02",
-              "clip_start": 0.12,
-              "clip_peak": 0.62,
-              "clip_hit": 0.8,
-              "clip_end": 1.2,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Three_Zombie",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.15,
-          "fist": 0.5,
-          "settle_time": 0.8,
-          "range": 2.4,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.44,
-              "hold_time": 0.3,
-              "swing_time": 0.173,
-              "follow_time": 0.135,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_02.AN_Atk_Zom_Attack_02",
-              "clip_start": 0.02,
-              "clip_peak": 0.46,
-              "clip_hit": 0.65,
-              "clip_end": 0.8,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.43,
-              "hold_time": 0,
-              "swing_time": 0.15,
-              "follow_time": 0.32,
-              "knock": 0.33,
-              "damage": 12,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_01.AN_Atk_Zom_Attack_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.45,
-              "clip_hit": 0.6,
-              "clip_end": 0.92,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.44,
-              "hold_time": 0,
-              "swing_time": 0.19,
-              "follow_time": 0.15,
-              "knock": 1.3,
-              "damage": 16,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_02.AN_Atk_Zom_Attack_02",
-              "clip_start": 0.02,
-              "clip_peak": 0.46,
-              "clip_hit": 0.65,
-              "clip_end": 0.8,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Three_Hooks",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.15,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 2.4,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.3,
-              "hold_time": 0.3,
-              "swing_time": 0.164,
-              "follow_time": 0.27,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.14,
-              "clip_hit": 0.32,
-              "clip_end": 0.62,
-              "peak_speed": 0.8,
-              "body_twist": 34,
-              "body_lean": 14
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.11,
-              "hold_time": 0,
-              "swing_time": 0.12,
-              "follow_time": 0.27,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.11,
-              "clip_hit": 0.23,
-              "clip_end": 0.5,
-              "peak_speed": 0.8,
-              "body_twist": 34,
-              "body_lean": 14
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.14,
-              "hold_time": 0,
-              "swing_time": 0.18,
-              "follow_time": 0.3,
-              "knock": 1.3,
-              "damage": 16,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.14,
-              "clip_hit": 0.32,
-              "clip_end": 0.62,
-              "peak_speed": 0.8,
-              "body_twist": 34,
-              "body_lean": 14
-            }
-          ]
-        },
-        {
-          "name": "Three_JabsHook",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.15,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 2.4,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.3,
-              "hold_time": 0.3,
-              "swing_time": 0.09,
-              "follow_time": 0.207,
-              "knock": 0.21,
-              "damage": 8,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_jab_Lhand_01.AN_Atk_Fist_jab_Lhand_01",
-              "clip_start": 0.0,
-              "clip_peak": 0.1,
-              "clip_hit": 0.19,
-              "clip_end": 0.42,
-              "peak_speed": 0.8,
-              "body_twist": 18,
-              "body_lean": 8
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.1,
-              "hold_time": 0,
-              "swing_time": 0.09,
-              "follow_time": 0.23,
-              "knock": 0.21,
-              "damage": 8,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_jab_Rhand_01.AN_Atk_Fist_jab_Rhand_01",
-              "clip_start": 0.0,
-              "clip_peak": 0.1,
-              "clip_hit": 0.19,
-              "clip_end": 0.42,
-              "peak_speed": 0.8,
-              "body_twist": 18,
-              "body_lean": 8
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.11,
-              "hold_time": 0,
-              "swing_time": 0.12,
-              "follow_time": 0.27,
-              "knock": 1.3,
-              "damage": 16,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.11,
-              "clip_hit": 0.23,
-              "clip_end": 0.5,
-              "peak_speed": 0.8,
-              "body_twist": 34,
-              "body_lean": 14
-            }
-          ]
-        },
-        {
-          "name": "Three_HooksUpper",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.15,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 2.4,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.3,
-              "hold_time": 0.3,
-              "swing_time": 0.109,
-              "follow_time": 0.243,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.11,
-              "clip_hit": 0.23,
-              "clip_end": 0.5,
-              "peak_speed": 0.8,
-              "body_twist": 34,
-              "body_lean": 14
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.14,
-              "hold_time": 0,
-              "swing_time": 0.18,
-              "follow_time": 0.3,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.14,
-              "clip_hit": 0.32,
-              "clip_end": 0.62,
-              "peak_speed": 0.8,
-              "body_twist": 34,
-              "body_lean": 14
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.13,
-              "hold_time": 0,
-              "swing_time": 0.11,
-              "follow_time": 0.31,
-              "knock": 1.56,
-              "damage": 20,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_uppercut_Lhand_02.AN_Atk_Fist_uppercut_Lhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.13,
-              "clip_hit": 0.24,
-              "clip_end": 0.55,
-              "peak_speed": 0.8,
-              "body_twist": 34,
-              "body_lean": -6
-            }
-          ]
-        },
-        {
-          "name": "Three_HooksPower",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.15,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 2.4,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.3,
-              "hold_time": 0.3,
-              "swing_time": 0.164,
-              "follow_time": 0.27,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_slow_Rhand_02.AN_Atk_Fist_hook_slow_Rhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.14,
-              "clip_hit": 0.32,
-              "clip_end": 0.62,
-              "peak_speed": 0.8,
-              "body_twist": 34,
-              "body_lean": 14
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.11,
-              "hold_time": 0,
-              "swing_time": 0.12,
-              "follow_time": 0.27,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_hook_Lhand_02.AN_Atk_Fist_hook_Lhand_02",
-              "clip_start": 0.0,
-              "clip_peak": 0.11,
-              "clip_hit": 0.23,
-              "clip_end": 0.5,
-              "peak_speed": 0.8,
-              "body_twist": 34,
-              "body_lean": 14
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.61,
-              "hold_time": 0,
-              "swing_time": 0.21,
-              "follow_time": 0.38,
-              "knock": 1.82,
-              "damage": 23,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Ani_Attack_PowerSwing01_Forward.AN_Atk_Ani_Attack_PowerSwing01_Forward",
-              "clip_start": 0.45,
-              "clip_peak": 1.06,
-              "clip_hit": 1.27,
-              "clip_end": 1.65,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Three_ArmsSlam",
-          "kind": 3,
-          "weight": 1.0,
-          "walk_speed": 1.15,
-          "fist": 1,
-          "settle_time": 1.2,
-          "range": 2.4,
-          "swings": [
-            {
-              "arm": "Off",
-              "wind_time": 0.41,
-              "hold_time": 0.3,
-              "swing_time": 0.2,
-              "follow_time": 0.333,
-              "knock": 0.3,
-              "damage": 11,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Zom_Attack_03.AN_Atk_Zom_Attack_03",
-              "clip_start": 0.05,
-              "clip_peak": 0.46,
-              "clip_hit": 0.68,
-              "clip_end": 1.05,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.41,
-              "hold_time": 0,
-              "swing_time": 0.23,
-              "follow_time": 0.39,
-              "knock": 0.36,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Moc_IPAttackSingle_01.AN_Atk_Moc_IPAttackSingle_01",
-              "clip_start": 0.02,
-              "clip_peak": 0.43,
-              "clip_hit": 0.66,
-              "clip_end": 1.05,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Both",
-              "wind_time": 0.49,
-              "hold_time": 0,
-              "swing_time": 0.23,
-              "follow_time": 0.33,
-              "knock": 1.95,
-              "damage": 25,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Gol_ground02.AN_Atk_Gol_ground02",
-              "clip_start": 0.35,
-              "clip_peak": 0.84,
-              "clip_hit": 1.07,
-              "clip_end": 1.4,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        },
-        {
-          "name": "Three_GolemPower",
-          "kind": 3,
-          "weight": 0.5,
-          "walk_speed": 1.15,
-          "fist": 1,
-          "settle_time": 0.8,
-          "range": 2.4,
-          "swings": [
-            {
-              "arm": "Main",
-              "wind_time": 0.41,
-              "hold_time": 0.3,
-              "swing_time": 0.236,
-              "follow_time": 0.252,
-              "knock": 0.36,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
-              "clip_start": 0.25,
-              "clip_peak": 0.66,
-              "clip_hit": 0.92,
-              "clip_end": 1.2,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Off",
-              "wind_time": 0.51,
-              "hold_time": 0,
-              "swing_time": 0.29,
-              "follow_time": 0.35,
-              "knock": 0.36,
-              "damage": 13,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Gol_attack02.AN_Atk_Gol_attack02",
-              "clip_start": 1.2,
-              "clip_peak": 1.71,
-              "clip_hit": 2.0,
-              "clip_end": 2.35,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            },
-            {
-              "arm": "Main",
-              "wind_time": 0.61,
-              "hold_time": 0,
-              "swing_time": 0.21,
-              "follow_time": 0.38,
-              "knock": 1.82,
-              "damage": 23,
-              "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Ani_Attack_PowerSwing01_Forward.AN_Atk_Ani_Attack_PowerSwing01_Forward",
-              "clip_start": 0.45,
-              "clip_peak": 1.06,
-              "clip_hit": 1.27,
-              "clip_end": 1.65,
-              "peak_speed": 0.8,
-              "body_twist": 0,
-              "body_lean": 0
-            }
-          ]
-        }
-      ],
-      "fist_clip": "/Game/Characters/Enemies/MaleStaff/Animations/Attacks/AN_Atk_Fist_idle_pose.AN_Atk_Fist_idle_pose",
-      "strike_distance": 0.85,
-      "fist_radius": 0.18,
-      "move_curve": [
-        {
-          "phase": 0,
-          "speed": 1.0
-        },
-        {
-          "phase": 1,
-          "speed": 0.95
-        },
-        {
-          "phase": 1.55,
-          "speed": 0.95
-        },
-        {
-          "phase": 2,
-          "speed": 1.6
-        },
-        {
-          "phase": 2.35,
-          "speed": 1.6
-        },
-        {
-          "phase": 2.8,
-          "speed": 0.5
-        },
-        {
-          "phase": 3.35,
-          "speed": 0.5
-        },
-        {
-          "phase": 4,
-          "speed": 1.05
-        }
-      ]
-    },
     "stride": {
       "step_h_walk": 0.055,
       "bob_walk": 0.016,
@@ -2037,13 +394,15 @@
         },
         "value": {
           "variant_tint": {
-            "r": 0.034,
-            "g": 0.093,
-            "b": 0.045,
+            "r": 0.05,
+            "g": 0.24,
+            "b": 0.07,
             "a": 1.0
           },
-          "damage_multiplier": 2.0,
+          "damage_multiplier": 1.5,
           "health_multiplier": 2.0,
+          "attack_speed_multiplier": 1.1,
+          "combat_move_speed_multiplier": 1.1,
           "death_drop_table": [
             {
               "world_item": "FD_StaffFlesh_SI",
@@ -2075,13 +434,15 @@
         },
         "value": {
           "variant_tint": {
-            "r": 0.133,
+            "r": 0.36,
             "g": 0.012,
-            "b": 0.018,
+            "b": 0.03,
             "a": 1.0
           },
-          "damage_multiplier": 3.0,
-          "health_multiplier": 3.0,
+          "damage_multiplier": 2.5,
+          "health_multiplier": 4.0,
+          "attack_speed_multiplier": 1.2,
+          "combat_move_speed_multiplier": 1.2,
           "death_drop_table": [
             {
               "world_item": "FD_StaffFlesh_SI",
@@ -2103,8 +464,17 @@
       }
     ],
     "shirt_material_slot_index": 1,
+    "body_proportions": {
+      "arm": { "min": 0.9, "max": 1.2 },
+      "hand": { "min": 0.96, "max": 1.12 },
+      "neck": { "min": 0.94, "max": 1.32 },
+      "belly": { "min": 0.95, "max": 1.15 },
+      "chest": { "min": 0.95, "max": 1.15 },
+      "shoulder": { "min": 0.92, "max": 1.1 },
+      "leg": { "min": 0.97, "max": 1.09 }
+    },
     "carried_prop": {
-      "chance": 0.25,
+      "chance": 0.4,
       "drop_roots": [
         "Combat"
       ],
@@ -2112,19 +482,52 @@
         {
           "furniture": "FD_Chair_DF",
           "weight": 3,
-          "grip_height": 0.5
+          "grip_height": 0.465,
+          "grip_offset": {
+            "x": 0,
+            "y": 8,
+            "z": 0
+          }
         },
         {
           "furniture": "FD_FloorLight_TO",
           "weight": 1,
           "grip_height": 0.55,
-          "grip_half_width": 2,
+          "grip_half_width": 1.2,
+          "grip_around": true,
           "grip_stagger": 20,
           "grip_offset": {
             "x": -18.6,
             "y": 6.5,
             "z": 0
           }
+        },
+        {
+          "item": "ID_Pillow_CM",
+          "weight": 0.6,
+          "grip_height": 0.15
+        },
+        {
+          "item": "ID_FertilizerBag_CM",
+          "weight": 0.5,
+          "grip_height": 0.1
+        },
+        {
+          "item": "ID_ConcreteBag_CM",
+          "weight": 0.4,
+          "grip_height": 0.08,
+          "thumb_up": true
+        },
+        {
+          "item": "ID_LavaLamp_CM",
+          "weight": 0.3,
+          "grip_height": 0.45,
+          "grip_around": true
+        },
+        {
+          "item": "ID_SteelPanel_CM",
+          "weight": 0.3,
+          "grip_height": 0.09
         }
       ]
     },
@@ -2132,6 +535,13 @@
       "enabled": true
     },
     "combat_ai": {
+      "recovery_seconds": 1.1,
+      "spacing": {
+        "desired_distance": 300,
+        "strafe_profile": "walk",
+        "close_in_profile": "hurry",
+        "chase_profile": "sprint"
+      },
       "reactions": [
         {
           "name": "dodge",
@@ -2146,8 +556,239 @@
           "duration": 0.32,
           "invulnerable_seconds": 0.25
         }
+      ]
+    },
+    "moveset": {
+      "damage_scale": 0.6,
+      "knock_scale": 0.5,
+      "limbs": [
+        {
+          "name": "r",
+          "from": "lowerarm_r",
+          "to": "hand_r",
+          "extend": 14,
+          "radius": 17.7
+        },
+        {
+          "name": "l",
+          "from": "lowerarm_l",
+          "to": "hand_l",
+          "extend": 14,
+          "radius": 17.7
+        }
       ],
-      "recovery_seconds": 1.3
+      "moves": [
+        {
+          "name": "Wild_Flurry",
+          "ability": "AI.Move.One",
+          "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Moves/AN_Wild_Flurry.AN_Wild_Flurry",
+          "hits": [
+            {
+              "start": 0.633,
+              "end": 0.7,
+              "limbs": [
+                "r"
+              ],
+              "reach": 140,
+              "damage": 11,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.2,
+              "end": 1.267,
+              "limbs": [
+                "l"
+              ],
+              "reach": 135,
+              "damage": 11,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.8,
+              "end": 1.9,
+              "limbs": [
+                "r"
+              ],
+              "reach": 106,
+              "damage": 22,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Wild_Flurry_B",
+          "ability": "AI.Move.One",
+          "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Moves/AN_Wild_Flurry_B.AN_Wild_Flurry_B",
+          "hits": [
+            {
+              "start": 0.633,
+              "end": 0.7,
+              "limbs": [
+                "l"
+              ],
+              "reach": 140,
+              "damage": 11,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.2,
+              "end": 1.267,
+              "limbs": [
+                "r"
+              ],
+              "reach": 133,
+              "damage": 11,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.967,
+              "end": 2.067,
+              "limbs": [
+                "l"
+              ],
+              "reach": 106,
+              "damage": 22,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Wild_Double",
+          "ability": "AI.Move.Two",
+          "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Moves/AN_Wild_Double.AN_Wild_Double",
+          "hits": [
+            {
+              "start": 0.633,
+              "end": 0.7,
+              "limbs": [
+                "r"
+              ],
+              "reach": 140,
+              "damage": 12,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.2,
+              "end": 1.267,
+              "limbs": [
+                "l"
+              ],
+              "reach": 134,
+              "damage": 19,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ]
+        },
+        {
+          "name": "Wild_Double_B",
+          "ability": "AI.Move.Two",
+          "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Moves/AN_Wild_Double_B.AN_Wild_Double_B",
+          "hits": [
+            {
+              "start": 0.867,
+              "end": 0.933,
+              "limbs": [
+                "l"
+              ],
+              "reach": 139,
+              "damage": 12,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.433,
+              "end": 1.5,
+              "limbs": [
+                "r"
+              ],
+              "reach": 132,
+              "damage": 19,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ]
+        },
+        {
+          "name": "Wild_Swipe",
+          "ability": "AI.Move.Three",
+          "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Moves/AN_Wild_Swipe.AN_Wild_Swipe",
+          "hits": [
+            {
+              "start": 0.633,
+              "end": 0.7,
+              "limbs": [
+                "r"
+              ],
+              "reach": 166,
+              "damage": 22,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Wild_Swipe_B",
+          "ability": "AI.Move.Three",
+          "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Moves/AN_Wild_Swipe_B.AN_Wild_Swipe_B",
+          "hits": [
+            {
+              "start": 0.833,
+              "end": 0.9,
+              "limbs": [
+                "l"
+              ],
+              "reach": 165,
+              "damage": 22,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Running_Leap",
+          "ability": "AI.Move.Four",
+          "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Moves/AN_Running_Leap.AN_Running_Leap",
+          "hits": [
+            {
+              "start": 1.267,
+              "end": 1.367,
+              "limbs": [
+                "r"
+              ],
+              "reach": 88,
+              "damage": 30,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        },
+        {
+          "name": "Running_Leap_B",
+          "ability": "AI.Move.Four",
+          "clip": "/Game/Characters/Enemies/MaleStaff/Animations/Moves/AN_Running_Leap_B.AN_Running_Leap_B",
+          "hits": [
+            {
+              "start": 1.267,
+              "end": 1.367,
+              "limbs": [
+                "l"
+              ],
+              "reach": 90,
+              "damage": 30,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ]
+        }
+      ]
     }
   }
 }

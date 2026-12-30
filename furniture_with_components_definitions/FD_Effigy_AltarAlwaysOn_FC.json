@@ -4,6 +4,7 @@
   "class": "UFurnitureWithComponentsDefinition",
   "schema_version": 2,
   "properties": {
+    "material_class": "wood",
     "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_AltarAlwaysOn.SM_Effigy_AltarAlwaysOn",
     "casts_shadow": true,
     "collision_profile_name": {
@@ -51,8 +52,8 @@
       {
         "offset": {
           "x": 0.0,
-          "y": 2.52,
-          "z": 22.38
+          "y": 2.48,
+          "z": 22.05
         },
         "rotation": {
           "pitch": 0,
@@ -60,16 +61,16 @@
           "roll": 0
         },
         "box_size": {
-          "x": 86.31,
-          "y": 25.68,
-          "z": 22.38
+          "x": 86.32,
+          "y": 25.64,
+          "z": 22.05
         }
       },
       {
         "offset": {
-          "x": -0.04,
-          "y": 2.14,
-          "z": 67.15
+          "x": -0.07,
+          "y": 4.07,
+          "z": 66.16
         },
         "rotation": {
           "pitch": 0,
@@ -77,16 +78,16 @@
           "roll": 0
         },
         "box_size": {
-          "x": 86.46,
-          "y": 25.3,
-          "z": 22.38
+          "x": 86.54,
+          "y": 22.87,
+          "z": 22.05
         }
       },
       {
         "offset": {
-          "x": -0.1,
-          "y": -3.07,
-          "z": 111.92
+          "x": 0.01,
+          "y": 2.83,
+          "z": 110.26
         },
         "rotation": {
           "pitch": 0,
@@ -94,16 +95,16 @@
           "roll": 0
         },
         "box_size": {
-          "x": 80.27,
-          "y": 19.38,
-          "z": 22.38
+          "x": 61.72,
+          "y": 24.46,
+          "z": 22.05
         }
       },
       {
         "offset": {
-          "x": 1.38,
+          "x": 0.07,
           "y": -2.48,
-          "z": 156.68
+          "z": 154.37
         },
         "rotation": {
           "pitch": 0,
@@ -111,16 +112,16 @@
           "roll": 0
         },
         "box_size": {
-          "x": 65.38,
-          "y": 18.89,
-          "z": 22.38
+          "x": 67.77,
+          "y": 19.03,
+          "z": 22.05
         }
       },
       {
         "offset": {
-          "x": 0.34,
-          "y": -20.15,
-          "z": 201.45
+          "x": -0.58,
+          "y": -19.82,
+          "z": 198.47
         },
         "rotation": {
           "pitch": 0,
@@ -128,9 +129,9 @@
           "roll": 0
         },
         "box_size": {
-          "x": 63.23,
-          "y": 2.89,
-          "z": 22.38
+          "x": 60.62,
+          "y": 3.78,
+          "z": 22.05
         }
       }
     ],
@@ -138,8 +139,8 @@
       {
         "offset": {
           "x": 0.0,
-          "y": 3.32,
-          "z": 22.38
+          "y": 3.11,
+          "z": 22.05
         },
         "rotation": {
           "pitch": 0,
@@ -147,16 +148,16 @@
           "roll": 0
         },
         "box_size": {
-          "x": 84.17,
-          "y": 24.08,
-          "z": 18.38
+          "x": 84.42,
+          "y": 24.27,
+          "z": 18.05
         }
       },
       {
         "offset": {
-          "x": -0.02,
-          "y": 5.39,
-          "z": 67.15
+          "x": -1.01,
+          "y": 11.71,
+          "z": 66.16
         },
         "rotation": {
           "pitch": 0,
@@ -164,16 +165,16 @@
           "roll": 0
         },
         "box_size": {
-          "x": 79.81,
-          "y": 21.24,
-          "z": 18.38
+          "x": 80.21,
+          "y": 13.4,
+          "z": 18.05
         }
       },
       {
         "offset": {
           "x": 0.03,
-          "y": -2.9,
-          "z": 111.92
+          "y": 12.83,
+          "z": 110.26
         },
         "rotation": {
           "pitch": 0,
@@ -181,9 +182,9 @@
           "roll": 0
         },
         "box_size": {
-          "x": 61.87,
-          "y": 18.12,
-          "z": 18.38
+          "x": 58.17,
+          "y": 12.1,
+          "z": 18.05
         }
       }
     ],
@@ -202,14 +203,14 @@
           "w": 1
         },
         "translation": {
-          "x": -79.63,
-          "y": 1.35,
-          "z": 103.18
+          "x": -53.53,
+          "y": 17.07,
+          "z": 109.83
         },
         "scale3_d": {
-          "x": 0.35,
-          "y": 0.35,
-          "z": 0.35
+          "x": 0.22,
+          "y": 0.22,
+          "z": 0.22
         }
       },
       "b_attach_to_entity": true,
@@ -226,14 +227,14 @@
             "w": 1
           },
           "translation": {
-            "x": -61.93,
-            "y": 2.94,
-            "z": 97.18
+            "x": 53.88,
+            "y": 17.18,
+            "z": 110.03
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -249,14 +250,14 @@
             "w": 1
           },
           "translation": {
-            "x": -44.24,
-            "y": 6.47,
-            "z": 92.18
+            "x": -80.02,
+            "y": 1.62,
+            "z": 86.55
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -272,14 +273,14 @@
             "w": 1
           },
           "translation": {
-            "x": 44.24,
-            "y": 5.14,
-            "z": 103.16
+            "x": -62.31,
+            "y": 0.66,
+            "z": 86.55
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -295,14 +296,14 @@
             "w": 1
           },
           "translation": {
-            "x": 61.93,
-            "y": 2.94,
-            "z": 103.17
+            "x": -44.14,
+            "y": 4.35,
+            "z": 86.33
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -318,14 +319,60 @@
             "w": 1
           },
           "translation": {
-            "x": 79.63,
-            "y": 5.54,
-            "z": 103.17
+            "x": 44.52,
+            "y": 4.22,
+            "z": 86.33
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": 62.15,
+            "y": 8.99,
+            "z": 86.55
+          },
+          "scale3_d": {
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": 79.89,
+            "y": 9.38,
+            "z": 86.34
+          },
+          "scale3_d": {
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -349,9 +396,9 @@
               "w": 1
             },
             "translation": {
-              "x": 0.0,
-              "y": 20.47,
-              "z": 114.34
+              "x": 0.06,
+              "y": 31.18,
+              "z": 106.31
             },
             "scale3_d": {
               "x": 1.0,
@@ -359,8 +406,8 @@
               "z": 1.0
             }
           },
-          "intensity": 81.0,
-          "attenuation_radius": 393.8,
+          "intensity": 99.0,
+          "attenuation_radius": 414.1,
           "casts_shadows": false,
           "light_color": {
             "r": 255,

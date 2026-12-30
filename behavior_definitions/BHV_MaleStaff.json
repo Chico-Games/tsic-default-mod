@@ -35,7 +35,7 @@
           },
           {
             "if": "target_within",
-            "distance": 420
+            "distance": 700
           },
           {
             "if": "day_section",
@@ -57,8 +57,51 @@
         ]
       },
       {
+        "name": "Warn",
+        "when": [
+          {
+            "if": "has_target"
+          },
+          {
+            "if": "territorial"
+          },
+          {
+            "if": "in_territory",
+            "who": "target",
+            "zone": "warn"
+          }
+        ],
+        "hold_seconds": 1.0,
+        "actions": [
+          {
+            "do": "warn_off",
+            "target": "$Perception.Target"
+          }
+        ]
+      },
+      {
+        "name": "ReturnHome",
+        "when": [
+          {
+            "if": "territorial"
+          },
+          {
+            "if": "returning_home"
+          }
+        ],
+        "actions": [
+          {
+            "do": "return_home"
+          }
+        ]
+      },
+      {
         "name": "Greet",
         "when": [
+          {
+            "if": "day_section",
+            "is": "Gameplay.DaySection.Day"
+          },
           {
             "if": "has_target"
           },
@@ -66,12 +109,20 @@
             "if": "target_visible"
           },
           {
+            "if": "target_within",
+            "distance": 1400
+          },
+          {
+            "if": "carrying_prop",
+            "negate": true
+          },
+          {
             "if": "greeted_within",
             "seconds": 90,
             "invert": true
           }
         ],
-        "hold_seconds": 3,
+        "hold_seconds": 8,
         "actions": [
           {
             "do": "run_skill",
@@ -109,15 +160,6 @@
         ]
       },
       {
-        "name": "Search",
-        "when": [
-          {
-            "if": "target_lost_within",
-            "seconds": 35
-          }
-        ]
-      },
-      {
         "name": "AttackNuisance",
         "when": [
           {
@@ -132,8 +174,59 @@
             "skill": "SKL_DestroyEntity",
             "params": {
               "Entity": "$Perception.Nuisance",
-              "Ability": "AI.Brawl.Combo1"
+              "Ability": "AI.Move.Three"
             }
+          }
+        ]
+      },
+      {
+        "name": "Guard",
+        "when": [
+          {
+            "if": "territorial"
+          }
+        ],
+        "actions": [
+          {
+            "do": "patrol_territory"
+          }
+        ]
+      },
+      {
+        "name": "Stare",
+        "when": [
+          {
+            "if": "day_section",
+            "is": "Gameplay.DaySection.Day"
+          },
+          {
+            "if": "has_target"
+          },
+          {
+            "if": "time_since_seen",
+            "under": 5
+          }
+        ],
+        "actions": [
+          {
+            "do": "stare",
+            "turn_min": 3,
+            "turn_max": 8,
+            "turn_angle": 25
+          }
+        ]
+      },
+      {
+        "name": "Search",
+        "when": [
+          {
+            "if": "target_lost_within",
+            "seconds": 35
+          },
+          {
+            "if": "day_section",
+            "is": "Gameplay.DaySection.Day",
+            "invert": true
           }
         ]
       },
@@ -165,22 +258,6 @@
         ]
       },
       {
-        "name": "Peer",
-        "when": [
-          {
-            "if": "heard_noise_within",
-            "seconds": 6
-          }
-        ],
-        "hold_seconds": 3,
-        "actions": [
-          {
-            "do": "run_skill",
-            "skill": "SKL_Peer"
-          }
-        ]
-      },
-      {
         "name": "Patrol",
         "states": [
           {
@@ -189,8 +266,8 @@
             "actions": [
               {
                 "do": "wander",
-                "ring_min": 800,
-                "ring_max": 2500,
+                "ring_min": 100,
+                "ring_max": 750,
                 "speed_profile": "walk",
                 "origin": "$Perception.PatrolAnchor",
                 "legs": 2

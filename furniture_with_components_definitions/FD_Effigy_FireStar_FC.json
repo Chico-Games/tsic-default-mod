@@ -1,0 +1,293 @@
+{
+  "id": "FD_Effigy_FireStar_FC",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_FireStar_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "wood",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_FireStar.SM_Effigy_FireStar",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_WoodenTableLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Star Fire",
+    "description": "A fire fed with long furniture parts from the outside.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 40.0
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 38.0,
+          "y": 38.0,
+          "z": 40.0
+        },
+        "gameplay_effects": [
+          {
+            "gameplay_effect_class": "/Script/TSIC.GE_OnFireDebuff",
+            "set_by_caller_magnitudes": [
+              {
+                "data_tag": "SetByCaller.Damage.Amount",
+                "magnitude": 5.0
+              }
+            ]
+          }
+        ],
+        "effect_interval": 1.0,
+        "team_filter": {
+          "name": "ALL_PAWNS",
+          "value": 0
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 7.61,
+          "y": 2.18,
+          "z": 11.06
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 96.48,
+          "y": 99.48,
+          "z": 11.06
+        }
+      },
+      {
+        "offset": {
+          "x": -0.67,
+          "y": 1.49,
+          "z": 33.17
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 23.99,
+          "y": 22.79,
+          "z": 11.06
+        }
+      },
+      {
+        "offset": {
+          "x": -0.95,
+          "y": 0.46,
+          "z": 55.29
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 8.28,
+          "y": 6.98,
+          "z": 11.06
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -3.99,
+          "y": 3.98,
+          "z": 11.06
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 70.5,
+          "y": 35.6,
+          "z": 7.74
+        }
+      },
+      {
+        "offset": {
+          "x": 0.32,
+          "y": 1.43,
+          "z": 33.17
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 17.43,
+          "y": 16.88,
+          "z": 7.74
+        }
+      },
+      {
+        "offset": {
+          "x": -0.4,
+          "y": -0.45,
+          "z": 55.29
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 6.18,
+          "y": 4.85,
+          "z": 7.74
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "has_static_v_f_x": true,
+    "static_v_f_x": {
+      "v_f_x_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 38.0
+        },
+        "scale3_d": {
+          "x": 1.1,
+          "y": 1.1,
+          "z": 1.1
+        }
+      },
+      "b_attach_to_entity": true,
+      "attach_socket_name": "None",
+      "niagara_system": "/Game/Furniture/Effigies/Effects/NS_Fire_Pile.NS_Fire_Pile"
+    },
+    "additional_static_v_f_x": [],
+    "has_static_lights": true,
+    "static_light": {
+      "light_datas": [
+        {
+          "light_type": {
+            "name": "POINT_LIGHT",
+            "value": 0
+          },
+          "relative_transform": {
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "translation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 88.0
+            },
+            "scale3_d": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "intensity": 900.0,
+          "attenuation_radius": 950.0,
+          "casts_shadows": false,
+          "light_color": {
+            "r": 255,
+            "g": 176,
+            "b": 105,
+            "a": 255
+          },
+          "source_radius": 30.0,
+          "soft_source_radius": 30.0,
+          "volumetric_scattering_intensity": 1.0,
+          "flickers_like_fire": true
+        }
+      ]
+    },
+    "has_static_audio": true,
+    "static_audio": {
+      "sound": "Furniture.Loop.FireSmall",
+      "volume_multiplier": 2.2,
+      "pitch_multiplier": 1.0,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "audio_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 28.0
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "attenuation_distance": 1100,
+      "fade_in_time": 0,
+      "fade_out_time": 0.3
+    },
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_FireStar.GCS_Effigy_FireStar"
+  }
+}

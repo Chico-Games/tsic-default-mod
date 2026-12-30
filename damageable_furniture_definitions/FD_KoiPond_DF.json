@@ -3,6 +3,16 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.PondTrickle",
+      "hear_within": 500.0,
+      "offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 30.0
+      }
+    },
+    "material_class": "ceramic",
     "starting_health": 600,
     "furniture_armour": 6,
     "loot_dropped_on_death": [],

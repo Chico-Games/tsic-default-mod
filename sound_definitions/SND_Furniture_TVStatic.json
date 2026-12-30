@@ -3,8 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Furniture/Televisions/Sounds/AmbientSounds/SW_TVStatic.SW_TVStatic"
+      "/Game/Shared/Audio/SFX/Television/SW_TV_Static_Loop.SW_TV_Static_Loop"
     ],
-    "max_concurrent": 4
+    "volume": 0.155,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_TV.SAT_SFX_TV",
+    "max_concurrent": 3
   }
 }

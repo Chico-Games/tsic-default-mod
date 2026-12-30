@@ -3,15 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Critters/SW_Critter_Cat_Hiss_01.SW_Critter_Cat_Hiss_01",
-      "/Game/Shared/Audio/Critters/SW_Critter_Cat_Hiss_02.SW_Critter_Cat_Hiss_02",
-      "/Game/Shared/Audio/Critters/SW_Critter_Cat_Hiss_03.SW_Critter_Cat_Hiss_03",
-      "/Game/Shared/Audio/Critters/SW_Critter_Cat_Hiss_04.SW_Critter_Cat_Hiss_04",
-      "/Game/Shared/Audio/Critters/SW_Critter_Cat_Hiss_05.SW_Critter_Cat_Hiss_05",
-      "/Game/Shared/Audio/Critters/SW_Critter_Cat_Hiss_06.SW_Critter_Cat_Hiss_06"
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Cat_Death_01.SW_Animal_Cat_Death_01",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Cat_Death_02.SW_Animal_Cat_Death_02"
     ],
-    "volume": 0.9,
+    "volume": 0.462,
     "pitch_variance": 0.03,
-    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_Prop_Small.SAT_Prop_Small"
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 1
   }
 }

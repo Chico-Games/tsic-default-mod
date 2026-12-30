@@ -1,0 +1,18 @@
+{
+  "id": "FlatPack.Panel",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/FlatPackAssembly/SW_FlatPack_Panel_01.SW_FlatPack_Panel_01",
+      "/Game/Shared/Audio/SFX/FlatPackAssembly/SW_FlatPack_Panel_02.SW_FlatPack_Panel_02",
+      "/Game/Shared/Audio/SFX/FlatPackAssembly/SW_FlatPack_Panel_03.SW_FlatPack_Panel_03",
+      "/Game/Shared/Audio/SFX/FlatPackAssembly/SW_FlatPack_Panel_04.SW_FlatPack_Panel_04",
+      "/Game/Shared/Audio/SFX/FlatPackAssembly/SW_FlatPack_Panel_05.SW_FlatPack_Panel_05"
+    ],
+    "volume": 0.834,
+    "pitch_variance": 0.06,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 3,
+    "min_interval": 0.06
+  }
+}

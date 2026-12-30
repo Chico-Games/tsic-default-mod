@@ -885,6 +885,10 @@
                                   "label": "30 FPS"
                                 },
                                 {
+                                  "value": "40",
+                                  "label": "40 FPS"
+                                },
+                                {
                                   "value": "60",
                                   "label": "60 FPS"
                                 },
@@ -1139,6 +1143,10 @@
                               },
                               "options": [
                                 {
+                                  "value": "steamdeck",
+                                  "label": "Steam Deck"
+                                },
+                                {
                                   "value": "low",
                                   "label": "Low"
                                 },
@@ -1210,6 +1218,10 @@
                                 }
                               },
                               "options": [
+                                {
+                                  "value": "lowest",
+                                  "label": "Lowest"
+                                },
                                 {
                                   "value": "low",
                                   "label": "Low (Lumen Lite)"
@@ -1286,74 +1298,6 @@
                                 "fsr_ultra_performance": "FSR Ultra Performance"
                               },
                               "id": "upscaler"
-                            }
-                          ]
-                        },
-                        {
-                          "widget": "panel",
-                          "style": "menu.rule.field",
-                          "slot": {
-                            "height": 1
-                          }
-                        },
-                        {
-                          "widget": "text",
-                          "style": "menu.text.hint",
-                          "text": "No hardware upscaler on this GPU; TSR is in use.",
-                          "slot": {
-                            "padding": [
-                              0,
-                              4,
-                              0,
-                              0
-                            ]
-                          },
-                          "bind": {
-                            "visible": "UI.Settings.Value[graphics.caps.dlss].Value.Bool ? false : !UI.Settings.Value[graphics.caps.fsr].Value.Bool"
-                          }
-                        },
-                        {
-                          "widget": "panel",
-                          "layout": "horizontal",
-                          "gap": 16,
-                          "slot": {
-                            "padding": [
-                              8,
-                              0
-                            ]
-                          },
-                          "children": [
-                            {
-                              "widget": "text",
-                              "style": "menu.text.field",
-                              "text": "Render resolution (TSR)",
-                              "slot": {
-                                "fill": true,
-                                "valign": "center"
-                              }
-                            },
-                            {
-                              "id": "graphics-resolution-scale",
-                              "widget": "slider",
-                              "min": 50,
-                              "max": 100,
-                              "step": 1,
-                              "track_width": 240,
-                              "slot": {
-                                "valign": "center"
-                              },
-                              "bind": {
-                                "value": "UI.Settings.Value[graphics.resolution_scale].Value.Number"
-                              },
-                              "on": {
-                                "change": {
-                                  "cmd": "UI.Cmd.Settings.Set",
-                                  "args": {
-                                    "Key": "graphics.resolution_scale",
-                                    "Value": "{self.value}"
-                                  }
-                                }
-                              }
                             }
                           ]
                         },

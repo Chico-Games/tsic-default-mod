@@ -3,7 +3,15 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Takes/SW_Construct_Snap.SW_Construct_Snap"
-    ]
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Rotate_01.SW_Build_Rotate_01",
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Rotate_02.SW_Build_Rotate_02",
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Rotate_03.SW_Build_Rotate_03",
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Rotate_04.SW_Build_Rotate_04"
+    ],
+    "volume": 0.54,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 1,
+    "min_interval": 0.05
   }
 }

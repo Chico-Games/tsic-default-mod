@@ -4,10 +4,12 @@
   "class": "UFurnitureWithComponentsDefinition",
   "schema_version": 2,
   "properties": {
-    "has_static_audio": false,
+    "material_class": "metal",
+    "has_static_audio": true,
     "static_audio": {
-      "volume_multiplier": 1,
-      "pitch_multiplier": 1,
+      "sound": "Furniture.Loop.Vat",
+      "volume_multiplier": 0.2,
+      "pitch_multiplier": 1.0,
       "b_looping": true,
       "b_attach_to_entity": true,
       "audio_transform": {
@@ -18,19 +20,17 @@
           "w": 1
         },
         "translation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
+          "x": 0.0,
+          "y": 0.0,
+          "z": 100.0
         },
         "scale3_d": {
-          "x": 1,
-          "y": 1,
-          "z": 1
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
         }
       },
-      "attenuation_distance": 1000,
-      "fade_in_time": 0,
-      "fade_out_time": 0
+      "fade_out_time": 0.3
     },
     "has_toggled_on_audio": false,
     "toggled_on_audio": {

@@ -3,12 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Critters/SW_Critter_Fish_Swim_01.SW_Critter_Fish_Swim_01",
-      "/Game/Shared/Audio/Critters/SW_Critter_Fish_Swim_02.SW_Critter_Fish_Swim_02",
-      "/Game/Shared/Audio/Critters/SW_Critter_Fish_Swim_03.SW_Critter_Fish_Swim_03"
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Fish_Dart_01.SW_Animal_Fish_Dart_01",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Fish_Dart_02.SW_Animal_Fish_Dart_02",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Fish_Dart_03.SW_Animal_Fish_Dart_03"
     ],
-    "volume": 0.5,
-    "pitch_variance": 0.08,
-    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_Prop_Small.SAT_Prop_Small"
+    "volume": 0.529,
+    "pitch_variance": 0.07,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 2
   }
 }

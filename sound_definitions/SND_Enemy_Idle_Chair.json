@@ -1,0 +1,15 @@
+{
+  "id": "Enemy.Idle.Chair",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/Critters/SW_Chair_Creak_01.SW_Chair_Creak_01",
+      "/Game/Shared/Audio/SFX/Critters/SW_Chair_Creak_02.SW_Chair_Creak_02",
+      "/Game/Shared/Audio/SFX/Critters/SW_Chair_Creak_03.SW_Chair_Creak_03"
+    ],
+    "volume": 0.856,
+    "pitch_variance": 0.06,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_EnemyStep.SAT_SFX_EnemyStep",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

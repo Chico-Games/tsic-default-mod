@@ -1,9 +1,51 @@
 {
   "id": "FD_Server_DF",
   "asset_path": "/Game/Furniture/SCPBase/Furniture/FD_Server_DF",
-  "class": "UDamageableFurnitureDefinition",
+  "class": "UFurnitureWithComponentsDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.ConsoleRelay",
+      "hear_within": 700.0,
+      "every_seconds": {
+        "x": 8.0,
+        "y": 30.0
+      },
+      "offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 60.0
+      }
+    },
+    "has_static_audio": true,
+    "static_audio": {
+      "sound": "Furniture.Loop.Hum",
+      "volume_multiplier": 0.16,
+      "pitch_multiplier": 1.0,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "audio_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 90.0
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "fade_out_time": 0.3
+    },
+    "impact_sound_slot": "Furniture.Land.MetalCabinet",
+    "material_class": "metal",
     "starting_health": 146,
     "furniture_armour": 2,
     "destructible_collection": "/Game/Furniture/SCPBase/GeometryCollections/GCS_Server.GCS_Server",

@@ -3,8 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/World/Elevator/SW_Elev_Ding.SW_Elev_Ding"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Done_01.SW_Station_Done_01",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Done_02.SW_Station_Done_02"
     ],
-    "volume": 0.35
+    "volume": 0.325,
+    "pitch_variance": 0.02,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

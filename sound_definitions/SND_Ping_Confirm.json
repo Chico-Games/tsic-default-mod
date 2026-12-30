@@ -3,7 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Subtle/SW_UI_Pop.SW_UI_Pop"
-    ]
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Ping_01.SW_UI_Ping_01",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Ping_02.SW_UI_Ping_02",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Ping_03.SW_UI_Ping_03"
+    ],
+    "volume": 2.086,
+    "pitch_variance": 0.03,
+    "max_concurrent": 2
   }
 }

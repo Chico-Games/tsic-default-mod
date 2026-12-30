@@ -1,0 +1,214 @@
+{
+  "id": "FD_Effigy_SunMaleStaff_DF",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_SunMaleStaff_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "wood",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_SunMaleStaff.SM_Effigy_SunMaleStaff",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Staff Sun",
+    "description": "A staff head in a sun of stool legs.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.01,
+          "y": -4.5,
+          "z": 20.02
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 13.58,
+          "y": 13.58,
+          "z": 20.02
+        }
+      },
+      {
+        "offset": {
+          "x": 0.01,
+          "y": -3.47,
+          "z": 60.07
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 18.68,
+          "y": 4.19,
+          "z": 20.02
+        }
+      },
+      {
+        "offset": {
+          "x": -2.32,
+          "y": -1.26,
+          "z": 100.12
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 30.4,
+          "y": 6.02,
+          "z": 20.02
+        }
+      },
+      {
+        "offset": {
+          "x": -0.82,
+          "y": 6.73,
+          "z": 140.16
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 29.4,
+          "y": 10.85,
+          "z": 20.02
+        }
+      },
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 7.3,
+          "z": 180.21
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 32.55,
+          "y": 13.1,
+          "z": 20.02
+        }
+      },
+      {
+        "offset": {
+          "x": -2.15,
+          "y": 0.68,
+          "z": 220.26
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 74.92,
+          "y": 3.24,
+          "z": 20.02
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": -4.5,
+          "z": 24.03
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 12.03,
+          "y": 12.03,
+          "z": 20.03
+        }
+      },
+      {
+        "offset": {
+          "x": -6.85,
+          "y": -2.72,
+          "z": 72.08
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 18.67,
+          "y": 4.11,
+          "z": 20.03
+        }
+      },
+      {
+        "offset": {
+          "x": -0.83,
+          "y": -0.97,
+          "z": 120.14
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 16.64,
+          "y": 5.12,
+          "z": 20.03
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_SunMaleStaff.GCS_Effigy_SunMaleStaff"
+  }
+}

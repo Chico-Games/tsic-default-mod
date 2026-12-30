@@ -3,12 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Paper_Foley_4.Paper_Foley_4",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Paper_Foley_5.Paper_Foley_5",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Paper_Foley_6.Paper_Foley_6"
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Paper_01.SW_Set_Paper_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Paper_02.SW_Set_Paper_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Paper_03.SW_Set_Paper_03"
     ],
-    "volume": 0.45,
-    "max_duration": 0.5,
+    "volume": 0.386,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2,
     "fade_out_duration": 0.2
   }
 }

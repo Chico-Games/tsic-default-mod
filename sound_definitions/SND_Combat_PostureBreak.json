@@ -3,8 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Combat/Feedback/SW_Combat_PostureBreak_Boom.SW_Combat_PostureBreak_Boom"
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Stagger_01.SW_Stagger_01",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Stagger_02.SW_Stagger_02",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Stagger_03.SW_Stagger_03",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Stagger_04.SW_Stagger_04"
     ],
+    "volume": 1.995,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
     "max_concurrent": 2
   }
 }

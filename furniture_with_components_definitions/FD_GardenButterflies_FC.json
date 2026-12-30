@@ -4,6 +4,7 @@
   "class": "UFurnitureWithComponentsDefinition",
   "schema_version": 2,
   "properties": {
+    "material_class": "wood",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
@@ -36,6 +37,7 @@
       },
       "b_attach_to_entity": true,
       "attach_socket_name": "None",
+      "disperse_within": 400.0,
       "niagara_system": "/Game/Characters/Critters/Butterfly/FX/NS_GardenButterflies.NS_GardenButterflies"
     },
     "has_static_lights": false,

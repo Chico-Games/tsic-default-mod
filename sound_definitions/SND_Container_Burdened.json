@@ -3,11 +3,15 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Rope_Foley_7.Rope_Foley_7",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Rope_Foley_11.Rope_Foley_11"
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Strain_01.SW_Container_Strain_01",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Strain_02.SW_Container_Strain_02",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Strain_03.SW_Container_Strain_03",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Strain_04.SW_Container_Strain_04"
     ],
-    "volume": 0.6,
-    "max_duration": 0.9,
+    "volume": 0.548,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 1,
     "fade_out_duration": 0.3
   }
 }

@@ -7,6 +7,14 @@
     "front_end_map": "/Game/Core/Maps/L_MainMenu.L_MainMenu",
     "default_storage_class": "general",
     "default_craft_sound": "Craft.Success",
+    "burn_seconds": [
+      { "key": "ceramic", "value": 1.0 },
+      { "key": "metal", "value": 2.0 },
+      { "key": "plastic", "value": 3.0 },
+      { "key": "flesh", "value": 4.0 },
+      { "key": "wood", "value": 8.0 },
+      { "key": "fabric", "value": 12.0 }
+    ],
     "container_sounds": [
       {
         "key": "take",
@@ -63,8 +71,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Handle.Metal"
-            }
+              "value": "Container.Handle.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Handle.Plastic" }
           ]
         }
       },
@@ -123,8 +132,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Handle.Metal"
-            }
+              "value": "Container.Handle.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Handle.Plastic" }
           ]
         }
       },
@@ -183,8 +193,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Handle.Metal"
-            }
+              "value": "Container.Handle.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Handle.Plastic" }
           ]
         }
       },
@@ -243,8 +254,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Handle.Metal"
-            }
+              "value": "Container.Handle.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Handle.Plastic" }
           ]
         }
       },
@@ -303,8 +315,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Handle.Metal"
-            }
+              "value": "Container.Handle.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Handle.Plastic" }
           ]
         }
       },
@@ -363,8 +376,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Handle.Metal"
-            }
+              "value": "Container.Handle.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Handle.Plastic" }
           ]
         }
       },
@@ -423,8 +437,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Set.Metal"
-            }
+              "value": "Container.Set.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Set.Plastic" }
           ]
         }
       },
@@ -483,8 +498,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Set.Metal"
-            }
+              "value": "Container.Set.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Set.Plastic" }
           ]
         }
       },
@@ -543,8 +559,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Set.Metal"
-            }
+              "value": "Container.Set.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Set.Plastic" }
           ]
         }
       },
@@ -603,8 +620,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Set.Metal"
-            }
+              "value": "Container.Set.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Set.Plastic" }
           ]
         }
       },
@@ -663,8 +681,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Set.Metal"
-            }
+              "value": "Container.Set.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Set.Plastic" }
           ]
         }
       },
@@ -729,8 +748,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Set.Metal"
-            }
+              "value": "Container.Set.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Set.Plastic" }
           ]
         }
       },
@@ -789,8 +809,9 @@
             },
             {
               "key": "electronic",
-              "value": "Container.Handle.Metal"
-            }
+              "value": "Container.Handle.Electronic"
+            },
+              { "key": "plastic", "value": "Container.Handle.Plastic" }
           ]
         }
       },

@@ -306,7 +306,7 @@
             "w": 0.7071067811865476
           },
           "translation": {
-            "x": 620.0,
+            "x": 395.0,
             "y": 300.0,
             "z": 0.0
           },
@@ -461,7 +461,7 @@
           },
           "translation": {
             "x": -725.0,
-            "y": -445.0,
+            "y": -445.32,
             "z": 250.0
           },
           "scale3_d": {
@@ -584,7 +584,7 @@
           },
           "translation": {
             "x": -700.0,
-            "y": 705.0,
+            "y": 704.46,
             "z": 250.0
           },
           "scale3_d": {
@@ -749,8 +749,8 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": -550.0,
-            "y": 280.0,
+            "x": -540.86,
+            "y": 300.64,
             "z": 185.0
           },
           "scale3_d": {
@@ -2075,39 +2075,6 @@
             "z": 1.0
           }
         }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 5,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": -570.0,
-            "y": -320.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_SpotLarge"
       }
     ],
     "weighted_chance": 1000,

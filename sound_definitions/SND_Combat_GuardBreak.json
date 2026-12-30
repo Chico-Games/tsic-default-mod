@@ -3,11 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Impacts/Metal_Heavy/SW_Impact_Metal_Heavy_01.SW_Impact_Metal_Heavy_01",
-      "/Game/Shared/Audio/Impacts/Metal_Heavy/SW_Impact_Metal_Heavy_02.SW_Impact_Metal_Heavy_02",
-      "/Game/Shared/Audio/Impacts/Metal_Heavy/SW_Impact_Metal_Heavy_03.SW_Impact_Metal_Heavy_03"
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Break_01.SW_Guard_Break_01",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Break_02.SW_Guard_Break_02",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Break_03.SW_Guard_Break_03"
     ],
+    "volume": 1.995,
     "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
     "max_concurrent": 2
   }
 }

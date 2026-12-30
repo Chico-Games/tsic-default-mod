@@ -303,9 +303,9 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": -605.0,
+            "x": -604.42,
             "y": -180.0,
-            "z": 250.0
+            "z": 231.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -358,7 +358,7 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": -605.0,
+            "x": -604.46,
             "y": 180.0,
             "z": 250.0
           },
@@ -413,7 +413,7 @@
           "translation": {
             "x": -605.0,
             "y": 480.0,
-            "z": 250.0
+            "z": 244.66
           },
           "scale3_d": {
             "x": 1.0,
@@ -467,7 +467,7 @@
           },
           "translation": {
             "x": -480.0,
-            "y": -630.0,
+            "y": -630.54,
             "z": 250.0
           },
           "scale3_d": {
@@ -520,8 +520,8 @@
           },
           "translation": {
             "x": -480.0,
-            "y": 630.0,
-            "z": 250.0
+            "y": 630.58,
+            "z": 231.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -575,7 +575,7 @@
           },
           "translation": {
             "x": -180.0,
-            "y": -630.0,
+            "y": -630.54,
             "z": 250.0
           },
           "scale3_d": {
@@ -628,8 +628,8 @@
           },
           "translation": {
             "x": -180.0,
-            "y": 630.0,
-            "z": 250.0
+            "y": 600.03,
+            "z": 244.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -683,7 +683,7 @@
           },
           "translation": {
             "x": 180.0,
-            "y": 630.0,
+            "y": 630.54,
             "z": 250.0
           },
           "scale3_d": {
@@ -738,7 +738,7 @@
           },
           "translation": {
             "x": 480.0,
-            "y": 630.0,
+            "y": 630.32,
             "z": 250.0
           },
           "scale3_d": {
@@ -1011,72 +1011,6 @@
             "z": 1.0
           }
         }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 5,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.707107,
-            "w": -0.707107
-          },
-          "translation": {
-            "x": -540.0,
-            "y": -360.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 6,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.707107,
-            "w": 0.707107
-          },
-          "translation": {
-            "x": 290.0,
-            "y": 230.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
       }
     ],
     "weighted_chance": 1000,

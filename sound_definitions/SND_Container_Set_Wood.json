@@ -3,11 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Impacts/Wood_Heavy/SW_Impact_Wood_Heavy_01.SW_Impact_Wood_Heavy_01",
-      "/Game/Shared/Audio/Impacts/Wood_Heavy/SW_Impact_Wood_Heavy_02.SW_Impact_Wood_Heavy_02",
-      "/Game/Shared/Audio/Impacts/Wood_Heavy/SW_Impact_Wood_Heavy_03.SW_Impact_Wood_Heavy_03"
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Wood_01.SW_Set_Wood_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Wood_02.SW_Set_Wood_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Wood_03.SW_Set_Wood_03"
     ],
-    "volume": 0.55,
-    "pitch_variance": 0.06
+    "volume": 0.459,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2
   }
 }

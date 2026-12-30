@@ -1,0 +1,31 @@
+{
+  "id": "FD_StoreWall_Reeds_Window_DF",
+  "asset_path": "/Game/Furniture/Walls/Wallpaper/FD_StoreWall_Reeds_Window_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "ceramic",
+    "extends": "FD_StoreWall_Reeds_DF",
+    "static_mesh": "/Game/Furniture/Walls/Meshes/SM_StoreWall_Skirting_Window.SM_StoreWall_Skirting_Window",
+    "destructible_collection": "/Game/Furniture/Walls/GeometryCollections/GCS_StoreWall_Skirting_Window.GCS_StoreWall_Skirting_Window",
+    "constructable_item_to_grant": "ID_StoreWall_Window_CI",
+    "display_name": "Window Wall",
+    "wall_window": {
+      "opening_min": {
+        "x": 0.0,
+        "y": 30.0,
+        "z": 110.0
+      },
+      "opening_max": {
+        "x": 25.0,
+        "y": 270.0,
+        "z": 380.0
+      },
+      "solid_wall": "FD_StoreWall_Reeds_DF"
+    },
+    "flat_pack": {
+      "position_texture": "",
+      "rotation_texture": ""
+    }
+  }
+}

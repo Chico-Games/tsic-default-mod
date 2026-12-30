@@ -2,7 +2,7 @@ local term = tsic.terminal
 local gui = term.gui
 
 local LOGS = {
-  { id = 'init-001', title = 'SYSTEM INITIALIZATION \u{2014} LOG 001', meta = 'KATIE (HEAD OF IT) \u{00b7} 14/12/1983 08:30', body = {
+  { id = 'init-001', title = 'SYSTEM INITIALIZATION \u{2014} LOG 001', meta = 'KATIE (HEAD OF IT) \u{00b7} 14/12 08:30', body = {
     'Welcome everyone! This is the very first log of the very',
     'first version of DURHAM OS. I just finished wiring the back',
     'office, and we are officially online!',
@@ -13,7 +13,7 @@ local LOGS = {
     '',
     'Happy typing!   - Katie',
   } },
-  { id = 'gary-002', title = 'UNTITLED LOG ENTRY 002', meta = 'GARY \u{00b7} 18/12/1983 10:14', body = {
+  { id = 'gary-002', title = 'UNTITLED LOG ENTRY 002', meta = 'GARY \u{00b7} 18/12 10:14', body = {
     'SEARCH INVENTORY',
     'WHERE ARE THE PINE DROP LEAF TABLES',
     'LOCATE PINE TABLE SHOWROOM C',
@@ -25,7 +25,7 @@ local LOGS = {
     'KATIE IF YOU SEE THIS I AM TRYING TO FIND THE PINE DROP',
     'LEAF TABLES FROM SHOWROOM C',
   } },
-  { id = 'diary-01', title = 'SYSADMIN DIARY \u{2014} LOG 01', meta = 'KATIE \u{00b7} 08/01/1984 17:30', body = {
+  { id = 'diary-01', title = 'SYSADMIN DIARY \u{2014} LOG 01', meta = 'KATIE \u{00b7} 08/01 17:30', body = {
     'I am officially set up in my own tech room and settled in!',
     '',
     'Still trying to get everyone up to speed on the new systems',
@@ -39,7 +39,7 @@ local LOGS = {
     '',
     'Computers only know what we tell them, guys!   - Katie',
   } },
-  { id = 'diary-02', title = 'SYSADMIN DIARY \u{2014} LOG 02', meta = 'KATIE \u{00b7} 16/01/1984 21:48', body = {
+  { id = 'diary-02', title = 'SYSADMIN DIARY \u{2014} LOG 02', meta = 'KATIE \u{00b7} 16/01 21:48', body = {
     "I've decided to start keeping backup floppy disks for all",
     'programs and logs. For some reason, the main server data',
     'keeps getting corrupted overnight.',
@@ -51,7 +51,7 @@ local LOGS = {
     "I'm going to ask management if I can be put on the night shift",
     'this week to investigate.   - Katie',
   } },
-  { id = 'diary-03', title = 'SYSADMIN DIARY \u{2014} LOG 03', meta = 'KATIE \u{00b7} 19/01/1984 03:14', body = {
+  { id = 'diary-03', title = 'SYSADMIN DIARY \u{2014} LOG 03', meta = 'KATIE \u{00b7} 19/01 03:14', body = {
     'Who knew the store could be such a maze in the dark? I went',
     'to get a snack from the vending machines and got completely',
     'turned around. It felt like I was wandering around forever',

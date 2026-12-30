@@ -3,13 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Wood_Break.Wood_Break",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Wood_Break_2.Wood_Break_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Wood_Break_3.Wood_Break_3",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Wood_Break_4.Wood_Break_4"
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Break_Crack_01.SW_Guard_Break_Crack_01",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Break_Crack_02.SW_Guard_Break_Crack_02",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Guard_Break_Crack_03.SW_Guard_Break_Crack_03"
     ],
-    "volume": 0.8,
+    "volume": 1.995,
     "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
     "max_concurrent": 2
   }
 }

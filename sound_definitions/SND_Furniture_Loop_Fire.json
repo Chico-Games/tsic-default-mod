@@ -3,8 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Stations/SW_Loop_Fire.SW_Loop_Fire"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Campfire_Loop.SW_Station_Campfire_Loop"
     ],
-    "max_concurrent": 8
+    "volume": 3.981,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 6
   }
 }

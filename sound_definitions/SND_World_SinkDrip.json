@@ -1,0 +1,16 @@
+{
+  "id": "World.SinkDrip",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/World/SW_Sink_Drip_01.SW_Sink_Drip_01",
+      "/Game/Shared/Audio/SFX/World/SW_Sink_Drip_02.SW_Sink_Drip_02",
+      "/Game/Shared/Audio/SFX/World/SW_Sink_Drip_03.SW_Sink_Drip_03",
+      "/Game/Shared/Audio/SFX/World/SW_Sink_Drip_04.SW_Sink_Drip_04"
+    ],
+    "volume": 0.404,
+    "pitch_variance": 0.06,
+    "max_concurrent": 2,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
+  }
+}

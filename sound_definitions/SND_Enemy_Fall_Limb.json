@@ -1,0 +1,18 @@
+{
+  "id": "Enemy.Fall.Limb",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Limb_01.SW_BodyFall_Limb_01",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Limb_02.SW_BodyFall_Limb_02",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Limb_03.SW_BodyFall_Limb_03",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Limb_04.SW_BodyFall_Limb_04",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Limb_05.SW_BodyFall_Limb_05",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Limb_06.SW_BodyFall_Limb_06"
+    ],
+    "volume": 1.044,
+    "pitch_variance": 0.08,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Land.SAT_SFX_Land",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Landing.SCC_SFX_Landing"
+  }
+}

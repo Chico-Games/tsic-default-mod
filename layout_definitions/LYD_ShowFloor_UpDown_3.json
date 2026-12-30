@@ -458,9 +458,9 @@
             "w": 1.0
           },
           "translation": {
-            "x": 325.0,
-            "y": -700.0,
-            "z": 0.0
+            "x": 343.0,
+            "y": -693.05,
+            "z": 0.05
           },
           "scale3_d": {
             "x": 1.0,
@@ -989,85 +989,6 @@
         },
         "b_visual_helper": false,
         "definition_filter": {
-          "seed_offset": -1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.Storeposter.Wall",
-                "Entity.WallSign.ShowFloor"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Offset.HeightRise.Left"
-              ],
-              "b_not": true
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Offset.Biome.Empty.Left",
-                "Tile.Offset.Biome.None.Left",
-                "Tile.Offset.Biome.SkyCeiling.Left",
-                "Tile.Offset.Biome.SkyEmpty.Left",
-                "Tile.Offset.HeightDrop.Left"
-              ],
-              "b_not": true
-            },
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.MazeOpening.Left"
-              ],
-              "b_not": true
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": -610.0,
-            "y": -737.5,
-            "z": 185.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
           "seed_offset": 1,
           "search_queries": [
             {
@@ -1445,8 +1366,8 @@
             "w": 1.0
           },
           "translation": {
-            "x": -305.0,
-            "y": -737.5,
+            "x": -327.64,
+            "y": -724.9,
             "z": 185.0
           },
           "scale3_d": {
@@ -1525,8 +1446,8 @@
             "w": 0.0
           },
           "translation": {
-            "x": -306.25,
-            "y": 737.5,
+            "x": -294.75,
+            "y": 724.46,
             "z": 250.0
           },
           "scale3_d": {
@@ -1683,8 +1604,8 @@
             "w": 0.0
           },
           "translation": {
-            "x": -2.08,
-            "y": 737.5,
+            "x": -5.29,
+            "y": 724.46,
             "z": 250.0
           },
           "scale3_d": {
@@ -1764,7 +1685,7 @@
           },
           "translation": {
             "x": 610.0,
-            "y": -737.5,
+            "y": -724.9,
             "z": 250.0
           },
           "scale3_d": {
@@ -2432,39 +2353,6 @@
             "z": 1.0
           }
         }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 5,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": 270.0,
-            "y": -360.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
       }
     ],
     "weighted_chance": 1000,

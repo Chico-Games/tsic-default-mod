@@ -3,14 +3,15 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Critters/SW_Critter_Rat_Squeak_01.SW_Critter_Rat_Squeak_01",
-      "/Game/Shared/Audio/Critters/SW_Critter_Rat_Squeak_02.SW_Critter_Rat_Squeak_02",
-      "/Game/Shared/Audio/Critters/SW_Critter_Rat_Squeak_03.SW_Critter_Rat_Squeak_03",
-      "/Game/Shared/Audio/Critters/SW_Critter_Rat_Squeak_04.SW_Critter_Rat_Squeak_04",
-      "/Game/Shared/Audio/Critters/SW_Critter_Rat_Squeak_05.SW_Critter_Rat_Squeak_05"
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Rat_Squeak_01.SW_Animal_Rat_Squeak_01",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Rat_Squeak_02.SW_Animal_Rat_Squeak_02",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Rat_Squeak_03.SW_Animal_Rat_Squeak_03",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Rat_Squeak_04.SW_Animal_Rat_Squeak_04",
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Rat_Squeak_05.SW_Animal_Rat_Squeak_05"
     ],
-    "volume": 0.5,
-    "pitch_variance": 0.08,
-    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_Prop_Small.SAT_Prop_Small"
+    "volume": 0.32,
+    "pitch_variance": 0.07,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 3
   }
 }

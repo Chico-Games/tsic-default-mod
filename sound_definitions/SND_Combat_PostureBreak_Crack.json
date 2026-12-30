@@ -3,11 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Combat/Breaks/SW_Break_Stone_01.SW_Break_Stone_01",
-      "/Game/Shared/Audio/Combat/Breaks/SW_Break_Stone_02.SW_Break_Stone_02"
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Stagger_Crack_01.SW_Stagger_Crack_01",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Stagger_Crack_02.SW_Stagger_Crack_02",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Stagger_Crack_03.SW_Stagger_Crack_03",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Stagger_Crack_04.SW_Stagger_Crack_04"
     ],
-    "volume": 0.8,
+    "volume": 1.586,
     "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
     "max_concurrent": 2
   }
 }

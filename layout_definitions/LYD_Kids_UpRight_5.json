@@ -544,7 +544,7 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": -737.5,
+            "x": -724.46,
             "y": -300.0,
             "z": 250.0
           },
@@ -702,7 +702,7 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": -737.5,
+            "x": -736.96,
             "y": 300.0,
             "z": 250.0
           },
@@ -773,86 +773,6 @@
             "x": -737.5,
             "y": 600.0,
             "z": 185.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 1,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.Light.Wall"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureCategory.Bedroom",
-                "Entity.RandomGeneration.FurnitureCategory.DiningRoom",
-                "Entity.RandomGeneration.FurnitureCategory.LivingRoom"
-              ],
-              "b_not": false
-            }
-          ],
-          "tile_requirements": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Tile.Offset.Biome.Empty.Left",
-                "Tile.Offset.Biome.None.Left",
-                "Tile.Offset.Biome.SkyCeiling.Left",
-                "Tile.Offset.Biome.SkyEmpty.Left",
-                "Tile.Offset.HeightDrop.Left"
-              ],
-              "b_not": true
-            },
-            {
-              "search_query": {
-                "name": "HAS_ALL_EXACT",
-                "value": 4
-              },
-              "tags": [
-                "Tile.Offset.MazeOpening.Left"
-              ],
-              "b_not": true
-            }
-          ],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": -300.0,
-            "y": -737.5,
-            "z": 250.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -983,8 +903,8 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": 300.0,
-            "y": -600.0,
+            "x": 299.68,
+            "y": -599.68,
             "z": 250.0
           },
           "scale3_d": {
@@ -1064,7 +984,7 @@
           },
           "translation": {
             "x": 600.0,
-            "y": -725.0,
+            "y": -724.46,
             "z": 250.0
           },
           "scale3_d": {
@@ -1151,9 +1071,9 @@
             "w": 0.788205438016
           },
           "translation": {
-            "x": -150.0,
-            "y": -600.0,
-            "z": 0.0
+            "x": -161.02,
+            "y": -674.66,
+            "z": 0.1
           },
           "scale3_d": {
             "x": 1.0,
@@ -1195,9 +1115,9 @@
             "w": 0.992507556683
           },
           "translation": {
-            "x": -600.0,
-            "y": -150.0,
-            "z": 0.0
+            "x": -670.77,
+            "y": -137.17,
+            "z": 0.05
           },
           "scale3_d": {
             "x": 1.0,
@@ -2095,11 +2015,11 @@
             "x": 0.0,
             "y": 0.0,
             "z": 0.707107,
-            "w": 0.707107
+            "w": -0.707107
           },
           "translation": {
-            "x": 260.0,
-            "y": -450.0,
+            "x": -677.5,
+            "y": 130.0,
             "z": 0.0
           },
           "scale3_d": {

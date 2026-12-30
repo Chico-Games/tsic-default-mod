@@ -3,11 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Impacts/Dirt/SW_Impact_Dirt_01.SW_Impact_Dirt_01",
-      "/Game/Shared/Audio/Impacts/Dirt/SW_Impact_Dirt_02.SW_Impact_Dirt_02",
-      "/Game/Shared/Audio/Impacts/Dirt/SW_Impact_Dirt_03.SW_Impact_Dirt_03"
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Cloth_01.SW_Set_Cloth_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Cloth_02.SW_Set_Cloth_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Cloth_03.SW_Set_Cloth_03"
     ],
-    "volume": 0.3,
-    "pitch_variance": 0.08
+    "volume": 0.362,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2
   }
 }

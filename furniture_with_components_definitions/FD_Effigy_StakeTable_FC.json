@@ -1,0 +1,357 @@
+{
+  "id": "FD_Effigy_StakeTable_FC",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_StakeTable_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "wood",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_StakeTable.SM_Effigy_StakeTable",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_WoodenTableLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Table Barricade",
+    "description": "A table on its side with three torches.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 12.06,
+          "y": -12.94,
+          "z": 15.08
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 91.78,
+          "y": 85.53,
+          "z": 15.08
+        }
+      },
+      {
+        "offset": {
+          "x": 1.19,
+          "y": 50.05,
+          "z": 45.23
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 73.06,
+          "y": 20.2,
+          "z": 15.08
+        }
+      },
+      {
+        "offset": {
+          "x": 9.39,
+          "y": 27.62,
+          "z": 75.38
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 87.79,
+          "y": 43.88,
+          "z": 15.08
+        }
+      },
+      {
+        "offset": {
+          "x": -5.59,
+          "y": 68.97,
+          "z": 105.53
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 81.07,
+          "y": 12.87,
+          "z": 15.08
+        }
+      },
+      {
+        "offset": {
+          "x": -3.74,
+          "y": 68.59,
+          "z": 135.68
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 80.93,
+          "y": 11.28,
+          "z": 15.08
+        }
+      },
+      {
+        "offset": {
+          "x": 33.33,
+          "y": 67.85,
+          "z": 165.84
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 41.6,
+          "y": 6.58,
+          "z": 15.08
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 12.28,
+          "y": -13.85,
+          "z": 18.09
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 85.55,
+          "y": 80.25,
+          "z": 14.09
+        }
+      },
+      {
+        "offset": {
+          "x": 1.55,
+          "y": 61.69,
+          "z": 54.27
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 72.88,
+          "y": 8.55,
+          "z": 14.09
+        }
+      },
+      {
+        "offset": {
+          "x": 4.21,
+          "y": 27.0,
+          "z": 90.46
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 87.67,
+          "y": 41.12,
+          "z": 14.09
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "has_static_v_f_x": true,
+    "static_v_f_x": {
+      "v_f_x_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": -70.0,
+          "y": 67.19,
+          "z": 148.17
+        },
+        "scale3_d": {
+          "x": 0.18,
+          "y": 0.18,
+          "z": 0.18
+        }
+      },
+      "b_attach_to_entity": true,
+      "attach_socket_name": "None",
+      "niagara_system": "/Game/Furniture/Effigies/Effects/NS_Fire_Stake.NS_Fire_Stake"
+    },
+    "additional_static_v_f_x": [
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": 0.0,
+            "y": 67.19,
+            "z": 168.17
+          },
+          "scale3_d": {
+            "x": 0.18,
+            "y": 0.18,
+            "z": 0.18
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Furniture/Effigies/Effects/NS_Fire_Stake.NS_Fire_Stake"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": 72.0,
+            "y": 67.19,
+            "z": 152.17
+          },
+          "scale3_d": {
+            "x": 0.18,
+            "y": 0.18,
+            "z": 0.18
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Furniture/Effigies/Effects/NS_Fire_Stake.NS_Fire_Stake"
+      }
+    ],
+    "has_static_lights": true,
+    "static_light": {
+      "light_datas": [
+        {
+          "light_type": {
+            "name": "POINT_LIGHT",
+            "value": 0
+          },
+          "relative_transform": {
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "translation": {
+              "x": 0.67,
+              "y": 67.19,
+              "z": 201.17
+            },
+            "scale3_d": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "intensity": 170.0,
+          "attenuation_radius": 700.0,
+          "casts_shadows": false,
+          "light_color": {
+            "r": 255,
+            "g": 176,
+            "b": 105,
+            "a": 255
+          },
+          "source_radius": 22.0,
+          "soft_source_radius": 22.0,
+          "volumetric_scattering_intensity": 1.0,
+          "flickers_like_fire": true
+        }
+      ]
+    },
+    "has_static_audio": true,
+    "static_audio": {
+      "sound": "Furniture.Loop.FireTorch",
+      "volume_multiplier": 1.4,
+      "pitch_multiplier": 1.0,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "audio_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": -70.0,
+          "y": 67.19,
+          "z": 148.17
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "attenuation_distance": 550,
+      "fade_in_time": 0,
+      "fade_out_time": 0.3
+    },
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_StakeTable.GCS_Effigy_StakeTable"
+  }
+}

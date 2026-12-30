@@ -500,62 +500,9 @@
             "w": 1.0
           },
           "translation": {
-            "x": -150.0,
-            "y": -575.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        }
-      },
-      {
-        "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 4,
-          "search_queries": [
-            {
-              "search_query": {
-                "name": "HAS_ANY_INCL_PARENTS",
-                "value": 1
-              },
-              "tags": [
-                "Entity.RandomGeneration.FurnitureType.Shelf.Floor"
-              ],
-              "b_not": false
-            },
-            {
-              "search_query": {
-                "name": "HAS_ANY_EXACT",
-                "value": 2
-              },
-              "tags": [
-                "Entity.RandomGeneration.Size.Large"
-              ],
-              "b_not": true
-            }
-          ],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": -150.0,
-            "y": -500.0,
-            "z": 0.0
+            "x": -305.48,
+            "y": -591.6,
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -660,7 +607,7 @@
           },
           "translation": {
             "x": -150.0,
-            "y": -662.5,
+            "y": -737.5,
             "z": 0.0
           },
           "scale3_d": {
@@ -903,7 +850,7 @@
           "translation": {
             "x": 500.0,
             "y": -337.5,
-            "z": 0.0
+            "z": 0.22
           },
           "scale3_d": {
             "x": 1.0,
@@ -1112,9 +1059,9 @@
             "w": 0.6427876230565369
           },
           "translation": {
-            "x": -412.5,
+            "x": -410.04,
             "y": 400.0,
-            "z": 0.0
+            "z": 0.05
           },
           "scale3_d": {
             "x": 1.0,

@@ -3,7 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Takes/Simple_Click_Sound_8.Simple_Click_Sound_8"
-    ]
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Cancel_01.SW_Build_Cancel_01",
+      "/Game/Shared/Audio/SFX/Construction/SW_Build_Cancel_02.SW_Build_Cancel_02"
+    ],
+    "volume": 0.579,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

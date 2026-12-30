@@ -7,8 +7,8 @@
     "layout_objects": [
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
@@ -18,7 +18,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StoreWall_Forest_DF",
+        "layout_definition": "LYD_StoreWall_Forest_Windows",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -126,9 +126,9 @@
             "w": 0.994521895
           },
           "translation": {
-            "x": 0.0,
-            "y": 275.0,
-            "z": 0.062
+            "x": 1.53,
+            "y": 282.91,
+            "z": 0.54
           },
           "scale3_d": {
             "x": 1.0,
@@ -161,7 +161,7 @@
           "translation": {
             "x": -73.087,
             "y": 211.4564,
-            "z": 0.006
+            "z": 0.51
           },
           "scale3_d": {
             "x": 1.0,
@@ -194,7 +194,7 @@
           "translation": {
             "x": -73.5746,
             "y": 206.818,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -225,9 +225,9 @@
             "w": 0.983254908
           },
           "translation": {
-            "x": 43.0106,
-            "y": 186.7604,
-            "z": 0.006
+            "x": 43.01,
+            "y": 186.76,
+            "z": 0.51
           },
           "scale3_d": {
             "x": 1.0,
@@ -260,7 +260,7 @@
           "translation": {
             "x": 40.6224,
             "y": 180.5392,
-            "z": 0.0
+            "z": 3.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -293,7 +293,7 @@
           "translation": {
             "x": -41.0107,
             "y": 362.8075,
-            "z": 0.006
+            "z": 0.51
           },
           "scale3_d": {
             "x": 1.0,
@@ -326,7 +326,7 @@
           "translation": {
             "x": 75.136,
             "y": 338.1197,
-            "z": 0.006
+            "z": 0.51
           },
           "scale3_d": {
             "x": 1.0,
@@ -359,7 +359,7 @@
           "translation": {
             "x": 135.3542,
             "y": 241.4969,
-            "z": 0.006
+            "z": 0.51
           },
           "scale3_d": {
             "x": 1.0,
@@ -392,7 +392,7 @@
           "translation": {
             "x": 139.7368,
             "y": 239.9018,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,

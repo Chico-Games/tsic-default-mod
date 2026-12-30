@@ -1,0 +1,16 @@
+{
+  "id": "Enemy.Idle.Box",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/Critters/SW_Box_Shuffle_01.SW_Box_Shuffle_01",
+      "/Game/Shared/Audio/SFX/Critters/SW_Box_Shuffle_02.SW_Box_Shuffle_02",
+      "/Game/Shared/Audio/SFX/Critters/SW_Box_Shuffle_03.SW_Box_Shuffle_03",
+      "/Game/Shared/Audio/SFX/Critters/SW_Box_Shuffle_04.SW_Box_Shuffle_04"
+    ],
+    "volume": 0.64,
+    "pitch_variance": 0.06,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_EnemyStep.SAT_SFX_EnemyStep",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

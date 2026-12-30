@@ -1,0 +1,19 @@
+{
+  "id": "World.ConsoleRelay",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/World/SW_Console_Relay_01.SW_Console_Relay_01",
+      "/Game/Shared/Audio/SFX/World/SW_Console_Relay_02.SW_Console_Relay_02",
+      "/Game/Shared/Audio/SFX/World/SW_Console_Relay_03.SW_Console_Relay_03",
+      "/Game/Shared/Audio/SFX/World/SW_Console_Relay_04.SW_Console_Relay_04",
+      "/Game/Shared/Audio/SFX/World/SW_Console_Relay_05.SW_Console_Relay_05",
+      "/Game/Shared/Audio/SFX/World/SW_Console_Relay_06.SW_Console_Relay_06",
+      "/Game/Shared/Audio/SFX/World/SW_Console_Relay_07.SW_Console_Relay_07"
+    ],
+    "volume": 0.244,
+    "pitch_variance": 0.06,
+    "max_concurrent": 2,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
+  }
+}

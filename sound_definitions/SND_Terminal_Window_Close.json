@@ -3,7 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Subtle/SW_UI_SciFiClick.SW_UI_SciFiClick"
-    ]
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Window_01.SW_Terminal_Window_01",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Window_02.SW_Terminal_Window_02",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Window_03.SW_Terminal_Window_03",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_Terminal_Window_04.SW_Terminal_Window_04"
+    ],
+    "volume": 0.43,
+    "pitch_variance": 0.03,
+    "max_concurrent": 1
   }
 }

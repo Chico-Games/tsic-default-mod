@@ -1,0 +1,16 @@
+{
+  "id": "Craft.Working.Food",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Food_01.SW_Craft_Food_01",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Food_02.SW_Craft_Food_02",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Food_03.SW_Craft_Food_03",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Craft_Food_04.SW_Craft_Food_04"
+    ],
+    "volume": 0.829,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 2
+  }
+}

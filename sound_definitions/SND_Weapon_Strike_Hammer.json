@@ -1,0 +1,18 @@
+{
+  "id": "Weapon.Strike.Hammer",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/WeaponStrikes/SW_Strike_Hammer_01.SW_Strike_Hammer_01",
+      "/Game/Shared/Audio/SFX/WeaponStrikes/SW_Strike_Hammer_02.SW_Strike_Hammer_02",
+      "/Game/Shared/Audio/SFX/WeaponStrikes/SW_Strike_Hammer_03.SW_Strike_Hammer_03",
+      "/Game/Shared/Audio/SFX/WeaponStrikes/SW_Strike_Hammer_04.SW_Strike_Hammer_04",
+      "/Game/Shared/Audio/SFX/WeaponStrikes/SW_Strike_Hammer_05.SW_Strike_Hammer_05"
+    ],
+    "volume": 1.662,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Combat.SCC_SFX_Combat",
+    "min_interval": 0.05
+  }
+}

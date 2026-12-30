@@ -1,0 +1,18 @@
+{
+  "id": "Weapon.Swing.Light",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Light_01.SW_Swing_Light_01",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Light_02.SW_Swing_Light_02",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Light_03.SW_Swing_Light_03",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Light_04.SW_Swing_Light_04",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Light_05.SW_Swing_Light_05",
+      "/Game/Shared/Audio/SFX/WeaponSwings/SW_Swing_Light_06.SW_Swing_Light_06"
+    ],
+    "volume": 0.507,
+    "pitch_variance": 0.07,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Combat.SCC_SFX_Combat"
+  }
+}

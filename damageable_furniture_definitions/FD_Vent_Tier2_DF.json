@@ -4,6 +4,12 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.VentAir",
+      "hear_within": 500.0,
+      "hear_from_below": 4000.0
+    },
+    "material_class": "metal",
     "extends": "FD_Vent_DF",
     "starting_health": 360,
     "furniture_armour": 3,

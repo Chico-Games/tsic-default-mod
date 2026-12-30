@@ -3,7 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Subtle/SW_UI_Pop.SW_UI_Pop"
-    ]
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Chat_Send_01.SW_UI_Chat_Send_01",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Chat_Send_02.SW_UI_Chat_Send_02"
+    ],
+    "volume": 0.483,
+    "pitch_variance": 0.03,
+    "max_concurrent": 1
   }
 }

@@ -3,7 +3,9 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/World/Elevator/SW_Elev_DoorClose.SW_Elev_DoorClose"
-    ]
+      "/Game/Shared/Audio/SFX/World/SW_Lift_Close.SW_Lift_Close"
+    ],
+    "volume": 0.933,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

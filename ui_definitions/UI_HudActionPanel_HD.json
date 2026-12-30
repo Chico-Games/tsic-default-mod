@@ -96,7 +96,7 @@
                                 } },
                               { "widget": "image", "size": { "x": 24, "y": 24 }, "slot": { "anchor": "center" },
                                 "bind": {
-                                  "source": "\"key:{UI.Input.Mode.Changed.Glyphs}/{item.GamepadKeyText}\"",
+                                  "source": "\"key:pad/{item.GamepadKeyName}\"",
                                   "visible": "UI.Input.Mode.Changed.Mode == 'Gamepad'"
                                 } }
                             ] }
@@ -129,7 +129,7 @@
                                 } },
                               { "widget": "image", "size": { "x": 24, "y": 24 }, "slot": { "anchor": "center" },
                                 "bind": {
-                                  "source": "\"key:{UI.Input.Mode.Changed.Glyphs}/{item.GamepadKeyText}\"",
+                                  "source": "\"key:pad/{item.GamepadKeyName}\"",
                                   "visible": "UI.Input.Mode.Changed.Mode == 'Gamepad'"
                                 } },
                               { "widget": "glyph", "glyph": "shift", "style": "hud.action.keyglyph", "size": 14, "shadow": false, "slot": { "anchor": "center" },

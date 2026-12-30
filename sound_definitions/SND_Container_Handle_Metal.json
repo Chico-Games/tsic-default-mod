@@ -3,15 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Metal_Tools_Foley.Metal_Tools_Foley",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Metal_Tools_Foley_2.Metal_Tools_Foley_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Metal_Tools_Foley_3.Metal_Tools_Foley_3",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Metal_Tools_Foley_4.Metal_Tools_Foley_4",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Metal_Tools_Foley_5.Metal_Tools_Foley_5",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Metal_Tools_Foley_6.Metal_Tools_Foley_6"
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Metal_01.SW_Handle_Metal_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Metal_02.SW_Handle_Metal_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Metal_03.SW_Handle_Metal_03"
     ],
-    "volume": 0.5,
-    "max_duration": 0.6,
+    "volume": 0.373,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2,
     "fade_out_duration": 0.15
   }
 }

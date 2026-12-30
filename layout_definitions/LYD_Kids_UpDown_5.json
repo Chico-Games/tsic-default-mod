@@ -507,7 +507,7 @@
           },
           "translation": {
             "x": -600.0,
-            "y": -737.5,
+            "y": -737.05,
             "z": 250.0
           },
           "scale3_d": {
@@ -549,9 +549,9 @@
             "w": 0.0
           },
           "translation": {
-            "x": -600.0,
+            "x": -595.05,
             "y": -355.0,
-            "z": 185.0
+            "z": 220.89
           },
           "scale3_d": {
             "x": 1.0,
@@ -763,8 +763,8 @@
           },
           "translation": {
             "x": -600.0,
-            "y": 755.0,
-            "z": 250.0
+            "y": 724.46,
+            "z": 259.71
           },
           "scale3_d": {
             "x": 1.0,
@@ -887,7 +887,7 @@
           "translation": {
             "x": -275.0,
             "y": -600.0,
-            "z": 250.0
+            "z": 260.0
           },
           "scale3_d": {
             "x": 1.0,
@@ -1044,7 +1044,7 @@
           },
           "translation": {
             "x": 300.0,
-            "y": -737.5,
+            "y": -736.96,
             "z": 250.0
           },
           "scale3_d": {
@@ -1124,7 +1124,7 @@
           },
           "translation": {
             "x": 600.0,
-            "y": -737.5,
+            "y": -736.96,
             "z": 250.0
           },
           "scale3_d": {
@@ -1169,7 +1169,7 @@
           "translation": {
             "x": -600.0,
             "y": 450.0,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -1213,7 +1213,7 @@
           "translation": {
             "x": 600.0,
             "y": 450.0,
-            "z": 0.0
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -2066,39 +2066,6 @@
             "z": 1.0
           }
         }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 5,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.707107,
-            "w": -0.707107
-          },
-          "translation": {
-            "x": 380.0,
-            "y": -640.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
       }
     ],
     "weighted_chance": 1000,

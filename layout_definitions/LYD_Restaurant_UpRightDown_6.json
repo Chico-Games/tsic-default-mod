@@ -979,7 +979,7 @@
           },
           "translation": {
             "x": -600.0,
-            "y": -737.5,
+            "y": -737.18,
             "z": 185.0
           },
           "scale3_d": {
@@ -1442,7 +1442,7 @@
           },
           "translation": {
             "x": -300.0,
-            "y": -725.0,
+            "y": -728.57,
             "z": 185.0
           },
           "scale3_d": {
@@ -2666,39 +2666,6 @@
             "z": 1.0
           }
         }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 5,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.707107,
-            "w": -0.707107
-          },
-          "translation": {
-            "x": -520.0,
-            "y": -640.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
       }
     ],
     "weighted_chance": 3000,

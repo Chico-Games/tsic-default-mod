@@ -1,0 +1,16 @@
+{
+  "id": "Enemy.Fall.Heavy",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Heavy_01.SW_BodyFall_Heavy_01",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Heavy_02.SW_BodyFall_Heavy_02",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Heavy_03.SW_BodyFall_Heavy_03",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Heavy_04.SW_BodyFall_Heavy_04"
+    ],
+    "volume": 1.995,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Land.SAT_SFX_Land",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Landing.SCC_SFX_Landing"
+  }
+}

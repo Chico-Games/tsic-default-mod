@@ -1,0 +1,16 @@
+{
+  "id": "Furniture.Land.Rug",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/FurnitureLanding/SW_Furniture_Land_Rug_01.SW_Furniture_Land_Rug_01",
+      "/Game/Shared/Audio/SFX/FurnitureLanding/SW_Furniture_Land_Rug_02.SW_Furniture_Land_Rug_02",
+      "/Game/Shared/Audio/SFX/FurnitureLanding/SW_Furniture_Land_Rug_03.SW_Furniture_Land_Rug_03",
+      "/Game/Shared/Audio/SFX/FurnitureLanding/SW_Furniture_Land_Rug_04.SW_Furniture_Land_Rug_04"
+    ],
+    "volume": 1.391,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Land.SAT_SFX_Land",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Landing.SCC_SFX_Landing"
+  }
+}

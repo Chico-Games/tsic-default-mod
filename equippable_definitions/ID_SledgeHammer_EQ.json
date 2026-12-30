@@ -4,10 +4,12 @@
   "class": "UEquippableDefinition",
   "schema_version": 2,
   "properties": {
+    "swing_sound": "Weapon.Swing.Heavy",
+    "strike_sound": "Weapon.Strike.Sledge",
     "thumbnail": "mod:icons/id_sledgehammer_eq",
     "equipment_actors_and_meshes": [
       {
-        "skeletal_mesh": "/Game/Items/Equipment/Weapons/SledgeHammer/Meshes/SKM_SledgeHammer.SKM_SledgeHammer",
+        "skeletal_mesh": "/Game/Items/Equipment/Weapons/SledgeHammer/Meshes/SKM_DIYSledgeHammer.SKM_DIYSledgeHammer",
         "attach_socket": "weapon_r",
         "attach_transform": {
           "rotation": {
@@ -86,7 +88,7 @@
     "has_ammo": false,
     "max_ammo": 0,
     "display_name": "Sledge Hammer",
-    "description": "Melee weapon. Very slow overhead strikes with very high damage and knockback. 3× damage to furniture. Made at the Weapon Bench.\nA massive sledgehammer for devastating overhead strikes. Very slow but extremely high damage and knockback.",
+    "description": "Melee weapon. Very slow overhead strikes with very high damage and knockback. 3× damage to furniture. Made at the Weapon Bench.\nA concrete brick taped onto a steel table leg, with cloth wrapped round the handle for grip.",
     "stackable": false,
     "weight": 0.10000000149011612,
     "static_item_definition": "FD_SledgeHammer_SI",
@@ -170,60 +172,96 @@
     ],
     "moveset": {
       "enabled": true,
-      "style": "MS_GreatHammer",
+      "style": "MS_SledgeHammer",
       "montage": "/Game/Items/Equipment/Weapons/SledgeHammer/Animations/Montages/AM_SledgeHammer_Souls.AM_SledgeHammer_Souls",
       "attacks": [
         {
           "section": "Light1",
           "style": "Light",
-          "contact": 0.63,
+          "contact": 0.629,
+          "duration": 1.9,
+          "chain_at": 0.589,
+          "reach": 205,
           "speed": [
             {
               "time": 0.0,
-              "scale": 0.5
+              "scale": 0.85
             },
             {
-              "time": 0.55,
-              "scale": 0.2
+              "time": 0.465,
+              "scale": 0.68
             },
             {
-              "time": 0.75,
-              "scale": 0.16
+              "time": 0.775,
+              "scale": 0.68
             },
             {
-              "time": 1.23,
-              "scale": 0.7
+              "time": 1.24,
+              "scale": 0.9
             },
             {
               "time": 1.55,
-              "scale": 1.0
+              "scale": 1
             }
           ]
         },
         {
           "section": "Light2",
-          "style": "Light",
-          "contact": 0.63,
+          "style": "Light2",
+          "contact": 0.629,
+          "duration": 1.9,
+          "chain_at": 0.589,
+          "reach": 205,
           "speed": [
             {
               "time": 0.0,
-              "scale": 0.5
+              "scale": 0.85
             },
             {
-              "time": 0.55,
-              "scale": 0.2
+              "time": 0.465,
+              "scale": 0.68
             },
             {
-              "time": 0.75,
-              "scale": 0.16
+              "time": 0.775,
+              "scale": 0.68
             },
             {
-              "time": 1.23,
-              "scale": 0.7
+              "time": 1.24,
+              "scale": 0.9
             },
             {
               "time": 1.55,
-              "scale": 1.0
+              "scale": 1
+            }
+          ]
+        },
+        {
+          "section": "Light3",
+          "style": "Light3",
+          "contact": 0.629,
+          "duration": 2.1,
+          "chain_at": 0.6,
+          "reach": 205,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.85
+            },
+            {
+              "time": 0.465,
+              "scale": 0.68
+            },
+            {
+              "time": 0.775,
+              "scale": 0.68
+            },
+            {
+              "time": 1.24,
+              "scale": 0.9
+            },
+            {
+              "time": 1.55,
+              "scale": 1
             }
           ]
         },
@@ -231,61 +269,89 @@
           "section": "Heavy1",
           "style": "Heavy",
           "contact": 1.188,
+          "duration": 2.6,
+          "chain_at": 0.654,
+          "reach": 205,
           "speed": [
             {
               "time": 0.0,
+              "scale": 0.78
+            },
+            {
+              "time": 0.84,
               "scale": 0.5
             },
             {
-              "time": 0.66,
-              "scale": 0.25
-            },
-            {
-              "time": 1.1,
-              "scale": 0.0
-            },
-            {
               "time": 1.32,
-              "scale": 0.0
+              "scale": 0.5
             },
             {
-              "time": 1.57,
-              "scale": 0.15
+              "time": 2.04,
+              "scale": 0.85
             },
             {
               "time": 2.4,
-              "scale": 1.0
+              "scale": 1
             }
           ]
         },
         {
           "section": "Heavy2",
-          "style": "Heavy",
+          "style": "Heavy2",
           "contact": 1.188,
+          "duration": 2.6,
+          "chain_at": 0.654,
+          "reach": 205,
           "speed": [
             {
               "time": 0.0,
+              "scale": 0.78
+            },
+            {
+              "time": 0.84,
               "scale": 0.5
             },
             {
-              "time": 0.66,
-              "scale": 0.25
-            },
-            {
-              "time": 1.1,
-              "scale": 0.0
-            },
-            {
               "time": 1.32,
-              "scale": 0.0
+              "scale": 0.5
             },
             {
-              "time": 1.57,
-              "scale": 0.15
+              "time": 2.04,
+              "scale": 0.85
             },
             {
               "time": 2.4,
-              "scale": 1.0
+              "scale": 1
+            }
+          ]
+        },
+        {
+          "section": "Heavy3",
+          "style": "Heavy3",
+          "contact": 1.188,
+          "duration": 2.8,
+          "chain_at": 0.65,
+          "reach": 205,
+          "speed": [
+            {
+              "time": 0.0,
+              "scale": 0.78
+            },
+            {
+              "time": 0.84,
+              "scale": 0.5
+            },
+            {
+              "time": 1.32,
+              "scale": 0.5
+            },
+            {
+              "time": 2.04,
+              "scale": 0.85
+            },
+            {
+              "time": 2.4,
+              "scale": 1
             }
           ]
         }

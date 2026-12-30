@@ -3,8 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Character/SW_Torch_Extinguish.SW_Torch_Extinguish"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Out.SW_Station_Out"
     ],
-    "volume": 0.7
+    "volume": 0.348,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

@@ -117,7 +117,7 @@ while true do
   term.print(RULE)
   term.print('FILE: INVENTORY_DB.DAT')
   term.print('STATUS: ONLINE')
-  term.print('LAST UPDATED: 11/04/1986')
+  term.print('LAST UPDATED: 11/04')
   if filter then
     term.print('SEARCH: "' .. filter .. '"   (' .. #visible .. (#visible == 1 and ' MATCH)' or ' MATCHES)'))
   end

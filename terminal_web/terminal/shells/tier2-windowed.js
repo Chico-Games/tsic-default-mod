@@ -37,7 +37,7 @@
   // The console boots to a short banner — no full BIOS (the GUI is already up).
   const CONSOLE_BANNER = [
     { text: 'DURHAM-OS COMMAND CONSOLE  v2.0' },
-    { text: '(C) 1986 DURHAM HOME FURNISHINGS' },
+    { text: '(C) DURHAM HOME FURNISHINGS' },
     { text: 'Type HELP for a list of commands.' },
     { text: '' },
   ];
@@ -506,7 +506,7 @@
       appendRowTo(c, 'DURHAM-OS  GRAPHICAL ENVIRONMENT');
       appendRowTo(c, 'VERSION 2.0  (EXPERIMENTAL BUILD)');
       appendRowTo(c, '');
-      appendRowTo(c, '© 1986 DURHAM HOME FURNISHINGS');
+      appendRowTo(c, '© DURHAM HOME FURNISHINGS');
       appendRowTo(c, 'ALL FLOORS. ALL HOURS. ALWAYS OPEN.');
       appendRowTo(c, '');
       appendRowTo(c, 'Report faults to KATIE (IT) in the back office.');
@@ -624,7 +624,7 @@
         '    <div class="t2-boot-mark">▤</div>' +
         '    <div class="t2-boot-welcome">Welcome to Durham OS</div>' +
         '    <div class="t2-boot-ver">Version 2.0 — Experimental Build</div>' +
-        '    <div class="t2-boot-copy">© 1984 Durham Systems, Inc.</div>' +
+        '    <div class="t2-boot-copy">© Durham Systems, Inc.</div>' +
         '    <div class="t2-boot-mods" id="t2-boot-mods"></div>' +
         '    <div class="t2-boot-bar"><span class="t2-boot-fill" id="t2-boot-fill"></span></div>' +
         '    <div class="t2-boot-status" id="t2-boot-status"></div>' +

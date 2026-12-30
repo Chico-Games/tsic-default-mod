@@ -1,0 +1,18 @@
+{
+  "id": "Enemy.Step.Gardener",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Gardener_01.SW_EnemyStep_Gardener_01",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Gardener_02.SW_EnemyStep_Gardener_02",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Gardener_03.SW_EnemyStep_Gardener_03",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Gardener_04.SW_EnemyStep_Gardener_04",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Gardener_05.SW_EnemyStep_Gardener_05",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Gardener_06.SW_EnemyStep_Gardener_06"
+    ],
+    "volume": 1.692,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_EnemyStep.SAT_SFX_EnemyStep",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

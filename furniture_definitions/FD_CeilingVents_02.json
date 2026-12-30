@@ -4,6 +4,16 @@
   "class": "UFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.DuctTick",
+      "hear_within": 900.0,
+      "hear_from_below": 4000.0,
+      "every_seconds": {
+        "x": 50.0,
+        "y": 150.0
+      }
+    },
+    "material_class": "metal",
     "display_name": "Ceiling Ductwork 2",
     "level": 1,
     "default_world_gen_gameplay_tags": [],

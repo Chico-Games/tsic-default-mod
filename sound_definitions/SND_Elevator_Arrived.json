@@ -3,7 +3,9 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/World/Elevator/SW_Elev_Ding.SW_Elev_Ding"
-    ]
+      "/Game/Shared/Audio/SFX/World/SW_Lift_Ding.SW_Lift_Ding"
+    ],
+    "volume": 0.376,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

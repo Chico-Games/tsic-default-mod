@@ -3,8 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Drinking_4.Drinking_4"
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Consume_Drink_01.SW_Consume_Drink_01",
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Consume_Drink_02.SW_Consume_Drink_02"
     ],
-    "pitch_variance": 0.05
+    "volume": 0.589,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

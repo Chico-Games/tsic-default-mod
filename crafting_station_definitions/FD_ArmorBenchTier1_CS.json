@@ -4,6 +4,7 @@
   "class": "UInteractableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "material_class": "wood",
     "interaction_hold_time": 0.0,
     "interaction_prompt_text": "Craft at",
     "has_static_audio": false,
@@ -180,6 +181,7 @@
         "type": "Instant"
       },
       "feedback": {
+        "craft_sound": "Craft.Working.Cloth",
         "action_label": "Craft"
       }
     },

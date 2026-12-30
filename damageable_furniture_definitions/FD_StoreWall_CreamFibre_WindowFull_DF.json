@@ -1,0 +1,31 @@
+{
+  "id": "FD_StoreWall_CreamFibre_WindowFull_DF",
+  "asset_path": "/Game/Furniture/Walls/Wallpaper/FD_StoreWall_CreamFibre_WindowFull_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "ceramic",
+    "extends": "FD_StoreWall_CreamFibre_DF",
+    "static_mesh": "/Game/Furniture/Walls/Meshes/SM_StoreWall_Skirting_WindowFull.SM_StoreWall_Skirting_WindowFull",
+    "destructible_collection": "/Game/Furniture/Walls/GeometryCollections/GCS_StoreWall_Skirting_WindowFull.GCS_StoreWall_Skirting_WindowFull",
+    "constructable_item_to_grant": "ID_StoreWall_WindowFull_CI",
+    "display_name": "Glass Wall",
+    "wall_window": {
+      "opening_min": {
+        "x": 0.0,
+        "y": 15.0,
+        "z": 30.0
+      },
+      "opening_max": {
+        "x": 25.0,
+        "y": 285.0,
+        "z": 450.0
+      },
+      "solid_wall": "FD_StoreWall_CreamFibre_DF"
+    },
+    "flat_pack": {
+      "position_texture": "",
+      "rotation_texture": ""
+    }
+  }
+}

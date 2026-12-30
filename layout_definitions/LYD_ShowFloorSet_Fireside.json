@@ -7,8 +7,8 @@
     "layout_objects": [
       {
         "layout_actor_type": {
-          "name": "PROXY_ACTOR",
-          "value": 0
+          "name": "LAYOUT",
+          "value": 1
         },
         "b_visual_helper": false,
         "definition_filter": {
@@ -18,7 +18,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_StoreWall_StarburstTeal_DF",
+        "layout_definition": "LYD_StoreWall_StarburstTeal_Windows",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -159,9 +159,9 @@
             "w": 0.809016994
           },
           "translation": {
-            "x": -200.0,
-            "y": 290.0,
-            "z": 0.0
+            "x": -202.19,
+            "y": 291.54,
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -192,9 +192,9 @@
             "w": 0.809016994
           },
           "translation": {
-            "x": -207.1283,
-            "y": 350.7716,
-            "z": 0.0
+            "x": -207.13,
+            "y": 350.77,
+            "z": 0.4
           },
           "scale3_d": {
             "x": 1.0,
@@ -227,7 +227,7 @@
           "translation": {
             "x": 200.0,
             "y": 210.0,
-            "z": 0.0001
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -260,7 +260,7 @@
           "translation": {
             "x": 181.0877,
             "y": 224.7759,
-            "z": -3.0
+            "z": -2.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -293,7 +293,7 @@
           "translation": {
             "x": 175.0,
             "y": 360.0,
-            "z": 0.0001
+            "z": 0.5
           },
           "scale3_d": {
             "x": 1.0,
@@ -326,7 +326,7 @@
           "translation": {
             "x": 14.9267,
             "y": 274.7986,
-            "z": 0.3206
+            "z": 0.82
           },
           "scale3_d": {
             "x": 1.0,

@@ -753,9 +753,9 @@
             "w": 0.25881904510252074
           },
           "translation": {
-            "x": -99.00139200000001,
+            "x": -94.97,
             "y": -574.001381,
-            "z": 0.0
+            "z": 0.05
           },
           "scale3_d": {
             "x": 1.0,
@@ -940,9 +940,9 @@
             "w": 1.0
           },
           "translation": {
-            "x": -160.0,
-            "y": 320.0,
-            "z": 0.0
+            "x": -159.94,
+            "y": 319.86,
+            "z": 0.1
           },
           "scale3_d": {
             "x": 1.0,
@@ -1345,7 +1345,7 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": -737.5,
+            "x": -737.05,
             "y": 0.0,
             "z": 185.0
           },
@@ -1425,7 +1425,7 @@
             "w": 0.707106781187
           },
           "translation": {
-            "x": -737.5,
+            "x": -736.96,
             "y": 300.0,
             "z": 250.0
           },
@@ -1943,8 +1943,8 @@
             "w": 0.4472135955
           },
           "translation": {
-            "x": 450.0,
-            "y": -600.0,
+            "x": 441.51,
+            "y": -591.51,
             "z": 0.0
           },
           "scale3_d": {
@@ -2990,39 +2990,6 @@
             "z": 1.0
           }
         }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 5,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.707107,
-            "w": -0.707107
-          },
-          "translation": {
-            "x": -330.0,
-            "y": -400.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
       }
     ],
     "weighted_chance": 1000,

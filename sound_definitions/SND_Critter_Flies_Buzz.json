@@ -3,12 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Critters/SW_Critter_Fly_Buzz_01.SW_Critter_Fly_Buzz_01",
-      "/Game/Shared/Audio/Critters/SW_Critter_Fly_Buzz_02.SW_Critter_Fly_Buzz_02",
-      "/Game/Shared/Audio/Critters/SW_Critter_Fly_Buzz_03.SW_Critter_Fly_Buzz_03"
+      "/Game/Shared/Audio/SFX/Critters/SW_Animal_Flies_Loop.SW_Animal_Flies_Loop"
     ],
-    "volume": 0.35,
-    "pitch_variance": 0.04,
-    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_Prop_Small.SAT_Prop_Small"
+    "volume": 0.406,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 3
   }
 }

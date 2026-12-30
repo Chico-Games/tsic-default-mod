@@ -3,8 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Stations/SW_Loop_Sewing.SW_Loop_Sewing"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Sewing_Loop.SW_Station_Sewing_Loop"
     ],
-    "max_concurrent": 8
+    "volume": 0.533,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop",
+    "max_concurrent": 6
   }
 }

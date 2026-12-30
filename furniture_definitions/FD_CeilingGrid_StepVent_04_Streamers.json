@@ -4,6 +4,12 @@
   "class": "UFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.VentAir",
+      "hear_within": 500.0,
+      "hear_from_below": 4000.0
+    },
+    "material_class": "metal",
     "display_name": "Ceiling Step Vent 4 with Streamers",
     "level": 1,
     "default_world_gen_gameplay_tags": [],

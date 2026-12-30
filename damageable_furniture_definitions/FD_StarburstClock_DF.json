@@ -4,6 +4,11 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.ClockTick",
+      "hear_within": 260.0
+    },
+    "material_class": "wood",
     "starting_health": 30,
     "furniture_armour": 1,
     "destructible_collection": "/Game/MidcenturyCombo/Midcentury_VOL5/GeometryCollections/GCS_Clock_02a.GCS_Clock_02a",

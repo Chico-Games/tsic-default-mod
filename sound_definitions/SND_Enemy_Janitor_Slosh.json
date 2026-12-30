@@ -1,0 +1,15 @@
+{
+  "id": "Enemy.Janitor.Slosh",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Slosh_01.SW_Enemy_Slosh_01",
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Slosh_02.SW_Enemy_Slosh_02",
+      "/Game/Shared/Audio/SFX/EnemyAttacks/SW_Enemy_Slosh_03.SW_Enemy_Slosh_03"
+    ],
+    "volume": 0.722,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_EnemyStep.SAT_SFX_EnemyStep",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "Weapon.Crossbow.Load",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/PoweredAndRangedWeapons/SW_Crossbow_Load_01.SW_Crossbow_Load_01",
+      "/Game/Shared/Audio/SFX/PoweredAndRangedWeapons/SW_Crossbow_Load_02.SW_Crossbow_Load_02"
+    ],
+    "volume": 1.229,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Combat.SCC_SFX_Combat"
+  }
+}

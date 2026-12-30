@@ -3,7 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Takes/SW_Item_Pickup_02.SW_Item_Pickup_02"
-    ]
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Item_Move_01.SW_Item_Move_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Item_Move_02.SW_Item_Move_02"
+    ],
+    "volume": 0.422,
+    "pitch_variance": 0.05,
+    "max_concurrent": 2
   }
 }

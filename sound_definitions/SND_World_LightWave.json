@@ -3,7 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Core/Rules/DayNightCycle/Audio/Waves/SW_SwitchLights.SW_SwitchLights"
-    ]
+      "/Game/Shared/Audio/SFX/World/SW_Light_Bank_01.SW_Light_Bank_01",
+      "/Game/Shared/Audio/SFX/World/SW_Light_Bank_02.SW_Light_Bank_02",
+      "/Game/Shared/Audio/SFX/World/SW_Light_Bank_03.SW_Light_Bank_03"
+    ],
+    "volume": 1.105,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 4
   }
 }

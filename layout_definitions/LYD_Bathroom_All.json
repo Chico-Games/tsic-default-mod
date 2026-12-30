@@ -1123,7 +1123,7 @@
           },
           "translation": {
             "x": 32.78177634038542,
-            "y": 311.90415292203653,
+            "y": 312.6,
             "z": 269.0757121888705
           },
           "scale3_d": {
@@ -1155,7 +1155,7 @@
             "w": 0.7071067996985595
           },
           "translation": {
-            "x": 336.14589739112694,
+            "x": 337.6,
             "y": 22.467961733918173,
             "z": 269.07571599794176
           },
@@ -1189,7 +1189,7 @@
           },
           "translation": {
             "x": 40.926685024205256,
-            "y": -287.32443733616833,
+            "y": -287.6,
             "z": 269.07570864980016
           },
           "scale3_d": {
@@ -1693,72 +1693,6 @@
             "z": 1.0
           }
         }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 5,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.707107,
-            "w": 0.707107
-          },
-          "translation": {
-            "x": -340.0,
-            "y": -220.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 6,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0,
-            "w": 1.0
-          },
-          "translation": {
-            "x": 230.0,
-            "y": -190.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
       }
     ],
     "weighted_chance": 1000,

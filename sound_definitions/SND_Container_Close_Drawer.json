@@ -3,12 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Drawer.Closing_Drawer",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Drawer_2.Closing_Drawer_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Drawer_3.Closing_Drawer_3",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Drawer_4.Closing_Drawer_4",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Drawer_5.Closing_Drawer_5",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Closing_Drawer_6.Closing_Drawer_6"
-    ]
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Drawer_Close_01.SW_Container_Drawer_Close_01",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Drawer_Close_02.SW_Container_Drawer_Close_02"
+    ],
+    "volume": 0.906,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

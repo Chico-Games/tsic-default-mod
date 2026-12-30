@@ -3,11 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Stations/SW_Rummage_03.SW_Rummage_03",
-      "/Game/Shared/Audio/Impacts/Dirt/SW_Impact_Dirt_01.SW_Impact_Dirt_01"
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Cardboard_01.SW_Set_Cardboard_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Cardboard_02.SW_Set_Cardboard_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Set_Cardboard_03.SW_Set_Cardboard_03"
     ],
-    "volume": 0.45,
-    "max_duration": 0.6,
+    "volume": 0.434,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2,
     "fade_out_duration": 0.2
   }
 }

@@ -1,0 +1,214 @@
+{
+  "id": "FD_Effigy_Swarm_DF",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_Swarm_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "wood",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_Swarm.SM_Effigy_Swarm",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Cabinet of Hands",
+    "description": "A cabinet covered in mannequin arms.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 4.3,
+          "z": 14.87
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 38.47,
+          "y": 37.06,
+          "z": 14.87
+        }
+      },
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 13.56,
+          "z": 44.62
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 38.18,
+          "y": 27.0,
+          "z": 14.87
+        }
+      },
+      {
+        "offset": {
+          "x": -0.0,
+          "y": 14.39,
+          "z": 74.36
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 38.22,
+          "y": 25.47,
+          "z": 14.87
+        }
+      },
+      {
+        "offset": {
+          "x": -0.0,
+          "y": 12.42,
+          "z": 104.1
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 38.18,
+          "y": 27.9,
+          "z": 14.87
+        }
+      },
+      {
+        "offset": {
+          "x": -0.01,
+          "y": 11.47,
+          "z": 133.85
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 37.86,
+          "y": 28.48,
+          "z": 14.87
+        }
+      },
+      {
+        "offset": {
+          "x": 0.02,
+          "y": 7.96,
+          "z": 163.59
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 36.85,
+          "y": 31.25,
+          "z": 14.87
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 0.08,
+          "y": 21.81,
+          "z": 17.85
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 34.87,
+          "y": 16.73,
+          "z": 13.85
+        }
+      },
+      {
+        "offset": {
+          "x": -0.01,
+          "y": 15.4,
+          "z": 53.54
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 36.11,
+          "y": 23.06,
+          "z": 13.85
+        }
+      },
+      {
+        "offset": {
+          "x": 0.13,
+          "y": 16.52,
+          "z": 89.23
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 35.38,
+          "y": 21.9,
+          "z": 13.85
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_Swarm.GCS_Effigy_Swarm"
+  }
+}

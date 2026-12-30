@@ -13,7 +13,7 @@
           {
             "do": "find_furniture",
             "out": "$Var.Piece",
-            "radius": 3000,
+            "radius": 500,
             "max_size": 130,
             "require_tag": "Entity.RandomGeneration.FurnitureType.Blood"
           }

@@ -3,12 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Checking_Bags_8.Checking_Bags_8",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Checking_Bags_9.Checking_Bags_9",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Checking_Bags_10.Checking_Bags_10"
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Food_01.SW_Handle_Food_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Food_02.SW_Handle_Food_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Food_03.SW_Handle_Food_03"
     ],
-    "volume": 0.4,
-    "max_duration": 0.5,
+    "volume": 0.595,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2,
     "fade_out_duration": 0.2
   }
 }

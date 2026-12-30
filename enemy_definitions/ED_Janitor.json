@@ -4,6 +4,11 @@
   "class": "UEnemyDefinition",
   "schema_version": 2,
   "properties": {
+    "swing_sound": "Enemy.Swing.Medium",
+    "strike_sound": "Enemy.Attack.Mop",
+    "fall_sound": "Enemy.Fall.Flesh",
+    "step_sound": "Enemy.Step.Janitor",
+    "material_class": "flesh",
     "gameplay_tags": [],
     "bleeds": true,
     "display_name": "Janitor",
@@ -210,6 +215,186 @@
     },
     "attacks": [
       {
+        "id": "thrust",
+        "ability": "AI.Move.One",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 70,
+          "optimal_max": 252,
+          "max": 298
+        },
+        "max_angle": 40,
+        "weight": 1.2,
+        "token_cost": 1,
+        "cooldown": 1.5,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "double_thrust",
+        "ability": "AI.Move.Two",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 80,
+          "optimal_max": 228,
+          "max": 270
+        },
+        "max_angle": 40,
+        "weight": 0.9,
+        "token_cost": 1,
+        "cooldown": 3.5,
+        "chain_from": [
+          "backstep_thrust"
+        ],
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 27,
+          "posture_damage": 21,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "low_sweep",
+        "ability": "AI.Move.Three",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 195,
+          "max": 234
+        },
+        "max_angle": 40,
+        "weight": 0.7,
+        "token_cost": 1,
+        "cooldown": 4,
+        "max_consecutive": 1,
+        "chain_from": [
+          "thrust"
+        ],
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "pole_slam",
+        "ability": "AI.Move.Four",
+        "smashes_furniture": true,
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 60,
+          "optimal_max": 262,
+          "max": 309
+        },
+        "max_angle": 40,
+        "weight": 0.5,
+        "token_cost": 1,
+        "cooldown": 5,
+        "max_consecutive": 1,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 24,
+          "posture_damage": 18,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "charge_thrust",
+        "ability": "AI.Move.Five",
+        "approach": "Running",
+        "range": {
+          "min": 294,
+          "optimal_min": 367,
+          "optimal_max": 623,
+          "max": 713
+        },
+        "max_angle": 40,
+        "weight": 0.9,
+        "token_cost": 2,
+        "cooldown": 7,
+        "initial_cooldown": 2,
+        "max_consecutive": 1,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 26,
+          "posture_damage": 20,
+          "parry_window": 0.22,
+          "heavy": true,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
+        "id": "backstep_thrust",
+        "ability": "AI.Move.Six",
+        "approach": "Standing",
+        "range": {
+          "min": 0,
+          "optimal_min": 0,
+          "optimal_max": 190,
+          "max": 228
+        },
+        "max_angle": 40,
+        "weight": 1.6,
+        "token_cost": 1,
+        "cooldown": 3.5,
+        "max_consecutive": 1,
+        "combat": {
+          "guard": "Parryable",
+          "guard_cost": 20,
+          "posture_damage": 15,
+          "parry_window": 0.22,
+          "heavy": false,
+          "hyper_armor": false,
+          "timing": {
+            "windup_rate": 1.0,
+            "swing_rate": 1.0,
+            "recovery_rate": 1.0
+          }
+        }
+      },
+      {
         "id": "acid_spit",
         "ability": "AI.Janitor.Attack.Acid.Ranged",
         "approach": "Standing",
@@ -242,92 +427,6 @@
           }
         },
         "weight": 0.3
-      },
-      {
-        "id": "mop_slash",
-        "ability": "AI.Janitor.Attack.MopSlash",
-        "approach": "Standing",
-        "range": {
-          "min": 0,
-          "optimal_min": 0,
-          "optimal_max": 100,
-          "max": 130
-        },
-        "max_angle": 35,
-        "weight": 1.0,
-        "token_cost": 1,
-        "cooldown": 2.5,
-        "combat": {
-          "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
-          "parry_window": 0.2,
-          "heavy": false,
-          "hyper_armor": false,
-          "timing": {
-            "windup_rate": 1.0,
-            "swing_rate": 1.0,
-            "recovery_rate": 1.0
-          }
-        },
-        "smashes_furniture": true
-      },
-      {
-        "id": "mop_jab",
-        "ability": "AI.Janitor.Attack.MopJab",
-        "approach": "Standing",
-        "range": {
-          "min": 40,
-          "optimal_min": 80,
-          "optimal_max": 200,
-          "max": 225
-        },
-        "max_angle": 25,
-        "weight": 0.8,
-        "token_cost": 1,
-        "cooldown": 3,
-        "combat": {
-          "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
-          "parry_window": 0.2,
-          "heavy": false,
-          "hyper_armor": false,
-          "timing": {
-            "windup_rate": 1.0,
-            "swing_rate": 1.0,
-            "recovery_rate": 1.0
-          }
-        }
-      },
-      {
-        "id": "mop_charge",
-        "ability": "AI.Janitor.Attack.MopCharge",
-        "approach": "Running",
-        "range": {
-          "min": 380,
-          "optimal_min": 450,
-          "optimal_max": 900,
-          "max": 1030
-        },
-        "max_angle": 20,
-        "weight": 0.6,
-        "token_cost": 2,
-        "cooldown": 7,
-        "combat": {
-          "guard": "Parryable",
-          "guard_cost": 20,
-          "posture_damage": 15,
-          "parry_window": 0.2,
-          "heavy": false,
-          "hyper_armor": false,
-          "timing": {
-            "windup_rate": 1.0,
-            "swing_rate": 1.0,
-            "recovery_rate": 1.0
-          }
-        },
-        "initial_cooldown": 2
       }
     ],
     "attack_layer": {
@@ -411,8 +510,10 @@
             "b": 0.05,
             "a": 1.0
           },
-          "damage_multiplier": 2.0,
+          "damage_multiplier": 1.5,
           "health_multiplier": 2.0,
+          "attack_speed_multiplier": 1.1,
+          "combat_move_speed_multiplier": 1.1,
           "death_drop_table": [
             {
               "world_item": "FD_CleaningChemicals_SI",
@@ -444,8 +545,10 @@
             "b": 1.0,
             "a": 1.0
           },
-          "damage_multiplier": 3.0,
-          "health_multiplier": 3.0,
+          "damage_multiplier": 2.5,
+          "health_multiplier": 4.0,
+          "attack_speed_multiplier": 1.2,
+          "combat_move_speed_multiplier": 1.2,
           "death_drop_table": [
             {
               "world_item": "FD_CleaningChemicals_SI",
@@ -468,22 +571,1445 @@
     ],
     "shirt_material_slot_index": 2,
     "ambient_effect": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Wildlife/NS_Wildlife_Flies_SK.NS_Wildlife_Flies_SK",
+    "ambient_effect_disperse_within": 350.0,
     "combat_ai": {
+      "recovery_seconds": 0.8,
+      "recovery_jitter": 0.4,
+      "spacing": {
+        "desired_distance": 330,
+        "near_tolerance": 0.25,
+        "far_tolerance": 0.2,
+        "flanker_distance": 380,
+        "strafe_profile": "walk",
+        "back_off_profile": "walk_medium",
+        "close_in_profile": "walk_medium",
+        "chase_profile": "hurry"
+      },
+      "strafe": {
+        "step_degrees": 26,
+        "swap_every": 4
+      },
       "reactions": [
         {
           "name": "dodge",
-          "chance": 0.25,
+          "chance": 0.35,
           "min_interval": 1.5,
           "cooldown": 4,
           "max_angle": 70,
           "min_time_to_impact": 0.15,
-          "max_distance": 320,
-          "direction": "Any",
+          "max_distance": 260,
+          "direction": "Back",
           "distance": 230,
           "duration": 0.32,
           "invulnerable_seconds": 0.25
         }
       ]
+    },
+    "moveset": {
+      "damage_scale": 0.85,
+      "knock_scale": 0.7,
+      "limbs": [
+        {
+          "name": "mop",
+          "held_pole": true,
+          "radius": 14.1
+        }
+      ],
+      "moves": [
+        {
+          "name": "Thrust",
+          "ability": "AI.Move.One",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Thrust.AN_Thrust",
+          "hits": [
+            {
+              "start": 0.7,
+              "end": 0.833,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 244,
+              "damage": 19,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.133,
+              "yaw": 5.7,
+              "pitch": 9
+            },
+            {
+              "time": 0.267,
+              "yaw": 5,
+              "pitch": 12
+            },
+            {
+              "time": 0.4,
+              "yaw": 3.7,
+              "pitch": 6
+            },
+            {
+              "time": 0.5,
+              "yaw": 3,
+              "pitch": 1
+            },
+            {
+              "time": 0.667,
+              "yaw": 5,
+              "pitch": -1
+            },
+            {
+              "time": 0.767,
+              "yaw": 1,
+              "pitch": -3
+            },
+            {
+              "time": 0.9,
+              "yaw": 0,
+              "pitch": -5
+            },
+            {
+              "time": 1.033,
+              "yaw": 1.4,
+              "pitch": -1.5
+            },
+            {
+              "time": 1.133,
+              "yaw": 3,
+              "pitch": 2
+            },
+            {
+              "time": 1.267,
+              "yaw": 5.2,
+              "pitch": 5
+            },
+            {
+              "time": 1.433,
+              "yaw": 7,
+              "pitch": 7
+            },
+            {
+              "time": 1.567,
+              "yaw": 6.6,
+              "pitch": 6.6
+            },
+            {
+              "time": 1.733,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Thrust_B",
+          "ability": "AI.Move.One",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Thrust_B.AN_Thrust_B",
+          "hits": [
+            {
+              "start": 0.967,
+              "end": 1.1,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 235,
+              "damage": 19,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.133,
+              "yaw": 5.7,
+              "pitch": 5.1
+            },
+            {
+              "time": 0.267,
+              "yaw": 5,
+              "pitch": 3
+            },
+            {
+              "time": 0.4,
+              "yaw": 3.7,
+              "pitch": -4.1
+            },
+            {
+              "time": 0.5,
+              "yaw": 3,
+              "pitch": -8
+            },
+            {
+              "time": 0.633,
+              "yaw": 3,
+              "pitch": -8
+            },
+            {
+              "time": 0.767,
+              "yaw": 3,
+              "pitch": -8
+            },
+            {
+              "time": 0.933,
+              "yaw": 5,
+              "pitch": -10
+            },
+            {
+              "time": 1.033,
+              "yaw": 1,
+              "pitch": -12
+            },
+            {
+              "time": 1.167,
+              "yaw": 0,
+              "pitch": -19.7
+            },
+            {
+              "time": 1.3,
+              "yaw": 1.4,
+              "pitch": -8.7
+            },
+            {
+              "time": 1.4,
+              "yaw": 3,
+              "pitch": -4
+            },
+            {
+              "time": 1.533,
+              "yaw": 5.2,
+              "pitch": 0.3
+            },
+            {
+              "time": 1.7,
+              "yaw": 7,
+              "pitch": 4
+            },
+            {
+              "time": 1.833,
+              "yaw": 6.6,
+              "pitch": 5.3
+            },
+            {
+              "time": 2.0,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Double_Thrust",
+          "ability": "AI.Move.Two",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Double_Thrust.AN_Double_Thrust",
+          "hits": [
+            {
+              "start": 0.6,
+              "end": 0.7,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 238,
+              "damage": 10,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.333,
+              "end": 1.5,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 253,
+              "damage": 17,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.133,
+              "yaw": 5.6,
+              "pitch": 4.5
+            },
+            {
+              "time": 0.233,
+              "yaw": 5,
+              "pitch": 3
+            },
+            {
+              "time": 0.433,
+              "yaw": 3,
+              "pitch": 1
+            },
+            {
+              "time": 0.567,
+              "yaw": 5,
+              "pitch": -1
+            },
+            {
+              "time": 0.667,
+              "yaw": 1,
+              "pitch": -3
+            },
+            {
+              "time": 0.833,
+              "yaw": 6,
+              "pitch": 0
+            },
+            {
+              "time": 1.033,
+              "yaw": 3,
+              "pitch": 0
+            },
+            {
+              "time": 1.167,
+              "yaw": 3,
+              "pitch": 0
+            },
+            {
+              "time": 1.3,
+              "yaw": 4,
+              "pitch": -2
+            },
+            {
+              "time": 1.4,
+              "yaw": 0,
+              "pitch": -2
+            },
+            {
+              "time": 1.567,
+              "yaw": -2,
+              "pitch": -5
+            },
+            {
+              "time": 1.7,
+              "yaw": 0.1,
+              "pitch": -2.2
+            },
+            {
+              "time": 1.867,
+              "yaw": 4,
+              "pitch": 3
+            },
+            {
+              "time": 2.0,
+              "yaw": 5.8,
+              "pitch": 5.4
+            },
+            {
+              "time": 2.167,
+              "yaw": 7,
+              "pitch": 7
+            },
+            {
+              "time": 2.3,
+              "yaw": 6.6,
+              "pitch": 6.6
+            },
+            {
+              "time": 2.467,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Double_Thrust_B",
+          "ability": "AI.Move.Two",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Double_Thrust_B.AN_Double_Thrust_B",
+          "hits": [
+            {
+              "start": 0.6,
+              "end": 0.7,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 234,
+              "damage": 10,
+              "knock": 0.35,
+              "lift": 0.2
+            },
+            {
+              "start": 1.567,
+              "end": 1.733,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 241,
+              "damage": 17,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.133,
+              "yaw": 5.6,
+              "pitch": 0.5
+            },
+            {
+              "time": 0.233,
+              "yaw": 5,
+              "pitch": -4
+            },
+            {
+              "time": 0.433,
+              "yaw": 3,
+              "pitch": -6
+            },
+            {
+              "time": 0.567,
+              "yaw": 5,
+              "pitch": -8
+            },
+            {
+              "time": 0.667,
+              "yaw": 1,
+              "pitch": -10
+            },
+            {
+              "time": 0.833,
+              "yaw": 6,
+              "pitch": -7
+            },
+            {
+              "time": 1.033,
+              "yaw": 3,
+              "pitch": -7
+            },
+            {
+              "time": 1.167,
+              "yaw": 3,
+              "pitch": -7
+            },
+            {
+              "time": 1.3,
+              "yaw": 3,
+              "pitch": -7
+            },
+            {
+              "time": 1.4,
+              "yaw": 3,
+              "pitch": -7
+            },
+            {
+              "time": 1.533,
+              "yaw": 4,
+              "pitch": -9
+            },
+            {
+              "time": 1.633,
+              "yaw": 0,
+              "pitch": -16.7
+            },
+            {
+              "time": 1.8,
+              "yaw": -2,
+              "pitch": -19.5
+            },
+            {
+              "time": 1.933,
+              "yaw": 0.1,
+              "pitch": -14.8
+            },
+            {
+              "time": 2.1,
+              "yaw": 4,
+              "pitch": -1.3
+            },
+            {
+              "time": 2.233,
+              "yaw": 5.8,
+              "pitch": 2.1
+            },
+            {
+              "time": 2.4,
+              "yaw": 7,
+              "pitch": 4.8
+            },
+            {
+              "time": 2.533,
+              "yaw": 6.6,
+              "pitch": 5.6
+            },
+            {
+              "time": 2.7,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Low_Sweep",
+          "ability": "AI.Move.Three",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Low_Sweep.AN_Low_Sweep",
+          "hits": [
+            {
+              "start": 0.833,
+              "end": 1.0,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 182,
+              "damage": 16,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.133,
+              "yaw": -7.5,
+              "pitch": 1.9
+            },
+            {
+              "time": 0.267,
+              "yaw": -32,
+              "pitch": -4
+            },
+            {
+              "time": 0.4,
+              "yaw": -63.5,
+              "pitch": -6.9
+            },
+            {
+              "time": 0.533,
+              "yaw": -84,
+              "pitch": -18.8
+            },
+            {
+              "time": 0.733,
+              "yaw": -74,
+              "pitch": -31
+            },
+            {
+              "time": 0.867,
+              "yaw": -30,
+              "pitch": -31.9
+            },
+            {
+              "time": 1.0,
+              "yaw": 42,
+              "pitch": -30.5
+            },
+            {
+              "time": 1.167,
+              "yaw": 92,
+              "pitch": -19.7
+            },
+            {
+              "time": 1.3,
+              "yaw": 79.8,
+              "pitch": -4.3
+            },
+            {
+              "time": 1.4,
+              "yaw": 61.7,
+              "pitch": 3.1
+            },
+            {
+              "time": 1.533,
+              "yaw": 40,
+              "pitch": 8
+            },
+            {
+              "time": 1.667,
+              "yaw": 23.7,
+              "pitch": 7.4
+            },
+            {
+              "time": 1.767,
+              "yaw": 12.8,
+              "pitch": 6.6
+            },
+            {
+              "time": 1.9,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Low_Sweep_B",
+          "ability": "AI.Move.Three",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Low_Sweep_B.AN_Low_Sweep_B",
+          "hits": [
+            {
+              "start": 1.033,
+              "end": 1.2,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 182,
+              "damage": 16,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.133,
+              "yaw": -7.6,
+              "pitch": 4.3
+            },
+            {
+              "time": 0.267,
+              "yaw": -32.1,
+              "pitch": 2.4
+            },
+            {
+              "time": 0.4,
+              "yaw": -63.6,
+              "pitch": 2.1
+            },
+            {
+              "time": 0.533,
+              "yaw": -84.1,
+              "pitch": 1.9
+            },
+            {
+              "time": 0.733,
+              "yaw": -84.1,
+              "pitch": 1.9
+            },
+            {
+              "time": 0.933,
+              "yaw": -74.8,
+              "pitch": -18.6
+            },
+            {
+              "time": 1.067,
+              "yaw": -33.9,
+              "pitch": -25.1
+            },
+            {
+              "time": 1.2,
+              "yaw": 37.3,
+              "pitch": -38
+            },
+            {
+              "time": 1.367,
+              "yaw": 92.1,
+              "pitch": -29.8
+            },
+            {
+              "time": 1.5,
+              "yaw": 80.1,
+              "pitch": -20.9
+            },
+            {
+              "time": 1.6,
+              "yaw": 62,
+              "pitch": -2.4
+            },
+            {
+              "time": 1.733,
+              "yaw": 40.4,
+              "pitch": 4.8
+            },
+            {
+              "time": 1.867,
+              "yaw": 24,
+              "pitch": 5.5
+            },
+            {
+              "time": 1.967,
+              "yaw": 12.9,
+              "pitch": 5.8
+            },
+            {
+              "time": 2.1,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Pole_Slam",
+          "ability": "AI.Move.Four",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Pole_Slam.AN_Pole_Slam",
+          "hits": [
+            {
+              "start": 1.033,
+              "end": 1.133,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 226,
+              "damage": 24,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.133,
+              "yaw": 4.3,
+              "pitch": -3
+            },
+            {
+              "time": 0.267,
+              "yaw": 2,
+              "pitch": -17.5
+            },
+            {
+              "time": 0.4,
+              "yaw": 0.8,
+              "pitch": 24.4
+            },
+            {
+              "time": 0.567,
+              "yaw": 0,
+              "pitch": 88
+            },
+            {
+              "time": 0.7,
+              "yaw": 0,
+              "pitch": 107.3
+            },
+            {
+              "time": 0.833,
+              "yaw": 0,
+              "pitch": 116
+            },
+            {
+              "time": 0.967,
+              "yaw": 0,
+              "pitch": 68
+            },
+            {
+              "time": 1.067,
+              "yaw": 0,
+              "pitch": 2
+            },
+            {
+              "time": 1.133,
+              "yaw": 0,
+              "pitch": -27.9
+            },
+            {
+              "time": 1.267,
+              "yaw": 1,
+              "pitch": -26.2
+            },
+            {
+              "time": 1.4,
+              "yaw": 1.4,
+              "pitch": -25.5
+            },
+            {
+              "time": 1.567,
+              "yaw": 2,
+              "pitch": -23.8
+            },
+            {
+              "time": 1.7,
+              "yaw": 3.3,
+              "pitch": -16.8
+            },
+            {
+              "time": 1.867,
+              "yaw": 5,
+              "pitch": -2
+            },
+            {
+              "time": 1.967,
+              "yaw": 5.4,
+              "pitch": 1.3
+            },
+            {
+              "time": 2.1,
+              "yaw": 5.9,
+              "pitch": 4.9
+            },
+            {
+              "time": 2.2,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Pole_Slam_B",
+          "ability": "AI.Move.Four",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Pole_Slam_B.AN_Pole_Slam_B",
+          "hits": [
+            {
+              "start": 1.233,
+              "end": 1.333,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 227,
+              "damage": 24,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.133,
+              "yaw": 2.7,
+              "pitch": -3.1
+            },
+            {
+              "time": 0.267,
+              "yaw": -0.6,
+              "pitch": -17.7
+            },
+            {
+              "time": 0.4,
+              "yaw": 24.1,
+              "pitch": 25.4
+            },
+            {
+              "time": 0.567,
+              "yaw": 80.5,
+              "pitch": 77.8
+            },
+            {
+              "time": 0.7,
+              "yaw": 128,
+              "pitch": 69.7
+            },
+            {
+              "time": 0.833,
+              "yaw": 156.9,
+              "pitch": 61.5
+            },
+            {
+              "time": 1.033,
+              "yaw": 156.9,
+              "pitch": 61.5
+            },
+            {
+              "time": 1.167,
+              "yaw": 27.2,
+              "pitch": 65.1
+            },
+            {
+              "time": 1.267,
+              "yaw": 0.4,
+              "pitch": 2
+            },
+            {
+              "time": 1.333,
+              "yaw": -4.1,
+              "pitch": -27.4
+            },
+            {
+              "time": 1.467,
+              "yaw": -2.2,
+              "pitch": -26.1
+            },
+            {
+              "time": 1.6,
+              "yaw": -1.2,
+              "pitch": -25.4
+            },
+            {
+              "time": 1.767,
+              "yaw": -0.1,
+              "pitch": -23.9
+            },
+            {
+              "time": 1.9,
+              "yaw": 2.2,
+              "pitch": -17.1
+            },
+            {
+              "time": 2.067,
+              "yaw": 4.9,
+              "pitch": -2.3
+            },
+            {
+              "time": 2.167,
+              "yaw": 5.4,
+              "pitch": 1.1
+            },
+            {
+              "time": 2.3,
+              "yaw": 5.9,
+              "pitch": 4.9
+            },
+            {
+              "time": 2.4,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Charge_Thrust",
+          "ability": "AI.Move.Five",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Charge_Thrust.AN_Charge_Thrust",
+          "hits": [
+            {
+              "start": 0.9,
+              "end": 1.9,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 248,
+              "damage": 26,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.133,
+              "yaw": 5.2,
+              "pitch": 11
+            },
+            {
+              "time": 0.3,
+              "yaw": 4,
+              "pitch": 18
+            },
+            {
+              "time": 0.433,
+              "yaw": 4,
+              "pitch": 10.6
+            },
+            {
+              "time": 0.567,
+              "yaw": 4,
+              "pitch": 2
+            },
+            {
+              "time": 0.767,
+              "yaw": 4,
+              "pitch": 0
+            },
+            {
+              "time": 0.9,
+              "yaw": 4,
+              "pitch": -2
+            },
+            {
+              "time": 1.0,
+              "yaw": 4,
+              "pitch": 4
+            },
+            {
+              "time": 1.1,
+              "yaw": 4,
+              "pitch": -2
+            },
+            {
+              "time": 1.2,
+              "yaw": 4,
+              "pitch": 4
+            },
+            {
+              "time": 1.3,
+              "yaw": 4,
+              "pitch": -2
+            },
+            {
+              "time": 1.4,
+              "yaw": 4,
+              "pitch": 4
+            },
+            {
+              "time": 1.5,
+              "yaw": 4,
+              "pitch": -2
+            },
+            {
+              "time": 1.6,
+              "yaw": 4,
+              "pitch": 4
+            },
+            {
+              "time": 1.7,
+              "yaw": 3,
+              "pitch": 1
+            },
+            {
+              "time": 1.8,
+              "yaw": 0,
+              "pitch": -1
+            },
+            {
+              "time": 1.867,
+              "yaw": -1,
+              "pitch": -3
+            },
+            {
+              "time": 1.967,
+              "yaw": -2,
+              "pitch": -5
+            },
+            {
+              "time": 2.1,
+              "yaw": 1.2,
+              "pitch": -4.8
+            },
+            {
+              "time": 2.267,
+              "yaw": 6,
+              "pitch": -4
+            },
+            {
+              "time": 2.367,
+              "yaw": 6.5,
+              "pitch": -1.5
+            },
+            {
+              "time": 2.5,
+              "yaw": 6.9,
+              "pitch": 4
+            },
+            {
+              "time": 2.6,
+              "yaw": 7,
+              "pitch": 6
+            },
+            {
+              "time": 2.7,
+              "yaw": 6.8,
+              "pitch": 6
+            },
+            {
+              "time": 2.833,
+              "yaw": 6.2,
+              "pitch": 6
+            },
+            {
+              "time": 2.933,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Charge_Thrust_B",
+          "ability": "AI.Move.Five",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Charge_Thrust_B.AN_Charge_Thrust_B",
+          "hits": [
+            {
+              "start": 1.167,
+              "end": 2.167,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 244,
+              "damage": 26,
+              "knock": 1.6,
+              "lift": 0.6
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.133,
+              "yaw": 5.2,
+              "pitch": 8.5
+            },
+            {
+              "time": 0.3,
+              "yaw": 4,
+              "pitch": 12
+            },
+            {
+              "time": 0.433,
+              "yaw": 4,
+              "pitch": 12
+            },
+            {
+              "time": 0.567,
+              "yaw": 4,
+              "pitch": 12
+            },
+            {
+              "time": 0.7,
+              "yaw": 4,
+              "pitch": 4.6
+            },
+            {
+              "time": 0.833,
+              "yaw": 4,
+              "pitch": -4
+            },
+            {
+              "time": 1.033,
+              "yaw": 4,
+              "pitch": -6
+            },
+            {
+              "time": 1.167,
+              "yaw": 4,
+              "pitch": -8
+            },
+            {
+              "time": 1.267,
+              "yaw": 4,
+              "pitch": -2
+            },
+            {
+              "time": 1.367,
+              "yaw": 4,
+              "pitch": -8
+            },
+            {
+              "time": 1.467,
+              "yaw": 4,
+              "pitch": -2
+            },
+            {
+              "time": 1.567,
+              "yaw": 4,
+              "pitch": -8
+            },
+            {
+              "time": 1.667,
+              "yaw": 4,
+              "pitch": -2
+            },
+            {
+              "time": 1.767,
+              "yaw": 4,
+              "pitch": -8
+            },
+            {
+              "time": 1.867,
+              "yaw": 4,
+              "pitch": -2
+            },
+            {
+              "time": 1.967,
+              "yaw": 3,
+              "pitch": -5
+            },
+            {
+              "time": 2.067,
+              "yaw": 0,
+              "pitch": -7
+            },
+            {
+              "time": 2.133,
+              "yaw": -1,
+              "pitch": -17
+            },
+            {
+              "time": 2.233,
+              "yaw": -2,
+              "pitch": -18.8
+            },
+            {
+              "time": 2.367,
+              "yaw": 1.2,
+              "pitch": -21.8
+            },
+            {
+              "time": 2.533,
+              "yaw": 6,
+              "pitch": -7.9
+            },
+            {
+              "time": 2.633,
+              "yaw": 6.5,
+              "pitch": -4.8
+            },
+            {
+              "time": 2.767,
+              "yaw": 6.9,
+              "pitch": 1.3
+            },
+            {
+              "time": 2.867,
+              "yaw": 7,
+              "pitch": 4.1
+            },
+            {
+              "time": 2.967,
+              "yaw": 6.8,
+              "pitch": 5
+            },
+            {
+              "time": 3.1,
+              "yaw": 6.2,
+              "pitch": 5.8
+            },
+            {
+              "time": 3.2,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Backstep_Thrust",
+          "ability": "AI.Move.Six",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Backstep_Thrust.AN_Backstep_Thrust",
+          "hits": [
+            {
+              "start": 1.067,
+              "end": 1.233,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 254,
+              "damage": 19,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.167,
+              "yaw": 5,
+              "pitch": 2
+            },
+            {
+              "time": 0.3,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.433,
+              "yaw": 7,
+              "pitch": 4
+            },
+            {
+              "time": 0.6,
+              "yaw": 3,
+              "pitch": 1
+            },
+            {
+              "time": 0.733,
+              "yaw": 3,
+              "pitch": 1
+            },
+            {
+              "time": 0.867,
+              "yaw": 3,
+              "pitch": 1
+            },
+            {
+              "time": 1.033,
+              "yaw": 4,
+              "pitch": -2
+            },
+            {
+              "time": 1.133,
+              "yaw": 0,
+              "pitch": -2
+            },
+            {
+              "time": 1.3,
+              "yaw": -2,
+              "pitch": -5
+            },
+            {
+              "time": 1.4,
+              "yaw": -1,
+              "pitch": -3.6
+            },
+            {
+              "time": 1.533,
+              "yaw": 2.1,
+              "pitch": 0.4
+            },
+            {
+              "time": 1.633,
+              "yaw": 4,
+              "pitch": 3
+            },
+            {
+              "time": 1.767,
+              "yaw": 5.8,
+              "pitch": 5.4
+            },
+            {
+              "time": 1.933,
+              "yaw": 7,
+              "pitch": 7
+            },
+            {
+              "time": 2.067,
+              "yaw": 6.6,
+              "pitch": 6.6
+            },
+            {
+              "time": 2.233,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        },
+        {
+          "name": "Backstep_Thrust_B",
+          "ability": "AI.Move.Six",
+          "clip": "/Game/Characters/Enemies/Janitor/Animations/Moves/AN_Backstep_Thrust_B.AN_Backstep_Thrust_B",
+          "hits": [
+            {
+              "start": 1.367,
+              "end": 1.533,
+              "limbs": [
+                "mop"
+              ],
+              "reach": 241,
+              "damage": 19,
+              "knock": 0.7,
+              "lift": 0.2
+            }
+          ],
+          "pole": [
+            {
+              "time": 0.0,
+              "yaw": 6,
+              "pitch": 6
+            },
+            {
+              "time": 0.167,
+              "yaw": 5,
+              "pitch": -5
+            },
+            {
+              "time": 0.3,
+              "yaw": 6,
+              "pitch": -1
+            },
+            {
+              "time": 0.433,
+              "yaw": 7,
+              "pitch": -3
+            },
+            {
+              "time": 0.6,
+              "yaw": 3,
+              "pitch": -6
+            },
+            {
+              "time": 0.733,
+              "yaw": 3,
+              "pitch": -6
+            },
+            {
+              "time": 0.867,
+              "yaw": 3,
+              "pitch": -6
+            },
+            {
+              "time": 1.0,
+              "yaw": 3,
+              "pitch": -6
+            },
+            {
+              "time": 1.167,
+              "yaw": 3,
+              "pitch": -6
+            },
+            {
+              "time": 1.333,
+              "yaw": 4,
+              "pitch": -9
+            },
+            {
+              "time": 1.433,
+              "yaw": 0,
+              "pitch": -16.7
+            },
+            {
+              "time": 1.6,
+              "yaw": -2,
+              "pitch": -19.5
+            },
+            {
+              "time": 1.7,
+              "yaw": -1,
+              "pitch": -17.2
+            },
+            {
+              "time": 1.833,
+              "yaw": 2.1,
+              "pitch": -4.6
+            },
+            {
+              "time": 1.933,
+              "yaw": 4,
+              "pitch": -1.2
+            },
+            {
+              "time": 2.067,
+              "yaw": 5.8,
+              "pitch": 2.1
+            },
+            {
+              "time": 2.233,
+              "yaw": 7,
+              "pitch": 4.9
+            },
+            {
+              "time": 2.367,
+              "yaw": 6.6,
+              "pitch": 5.6
+            },
+            {
+              "time": 2.533,
+              "yaw": 6,
+              "pitch": 6
+            }
+          ]
+        }
+      ],
+      "pole_grip": 24
     }
   }
 }

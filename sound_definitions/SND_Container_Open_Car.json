@@ -3,11 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Car_Door_Open.Car_Door_Open",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Car_Door_Open_2.Car_Door_Open_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Car_Door_Open_3.Car_Door_Open_3",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Car_Door_Open_4.Car_Door_Open_4",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Car_Door_Open_5.Car_Door_Open_5"
-    ]
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Car_Open_01.SW_Container_Car_Open_01",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Car_Open_02.SW_Container_Car_Open_02",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Car_Open_03.SW_Container_Car_Open_03"
+    ],
+    "volume": 1.995,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

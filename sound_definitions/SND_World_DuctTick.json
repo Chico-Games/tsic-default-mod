@@ -1,0 +1,18 @@
+{
+  "id": "World.DuctTick",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/World/SW_Duct_Tick_01.SW_Duct_Tick_01",
+      "/Game/Shared/Audio/SFX/World/SW_Duct_Tick_02.SW_Duct_Tick_02",
+      "/Game/Shared/Audio/SFX/World/SW_Duct_Tick_03.SW_Duct_Tick_03",
+      "/Game/Shared/Audio/SFX/World/SW_Duct_Tick_04.SW_Duct_Tick_04",
+      "/Game/Shared/Audio/SFX/World/SW_Duct_Tick_05.SW_Duct_Tick_05",
+      "/Game/Shared/Audio/SFX/World/SW_Duct_Tick_06.SW_Duct_Tick_06"
+    ],
+    "volume": 0.384,
+    "pitch_variance": 0.06,
+    "max_concurrent": 2,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Land.SAT_SFX_Land"
+  }
+}

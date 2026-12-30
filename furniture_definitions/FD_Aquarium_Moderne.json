@@ -3,6 +3,16 @@
   "class": "UFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.TankBubbles",
+      "hear_within": 300.0,
+      "offset": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 70.0
+      }
+    },
+    "material_class": "ceramic",
     "level": 1,
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],

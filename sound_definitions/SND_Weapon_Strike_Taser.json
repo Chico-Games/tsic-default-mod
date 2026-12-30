@@ -1,0 +1,17 @@
+{
+  "id": "Weapon.Strike.Taser",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/WeaponStrikes/SW_Strike_Taser_01.SW_Strike_Taser_01",
+      "/Game/Shared/Audio/SFX/WeaponStrikes/SW_Strike_Taser_02.SW_Strike_Taser_02",
+      "/Game/Shared/Audio/SFX/WeaponStrikes/SW_Strike_Taser_03.SW_Strike_Taser_03",
+      "/Game/Shared/Audio/SFX/WeaponStrikes/SW_Strike_Taser_04.SW_Strike_Taser_04"
+    ],
+    "volume": 1.169,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Combat.SCC_SFX_Combat",
+    "min_interval": 0.05
+  }
+}

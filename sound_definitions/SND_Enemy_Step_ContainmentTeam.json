@@ -1,0 +1,18 @@
+{
+  "id": "Enemy.Step.ContainmentTeam",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_ContainmentTeam_01.SW_EnemyStep_ContainmentTeam_01",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_ContainmentTeam_02.SW_EnemyStep_ContainmentTeam_02",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_ContainmentTeam_03.SW_EnemyStep_ContainmentTeam_03",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_ContainmentTeam_04.SW_EnemyStep_ContainmentTeam_04",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_ContainmentTeam_05.SW_EnemyStep_ContainmentTeam_05",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_ContainmentTeam_06.SW_EnemyStep_ContainmentTeam_06"
+    ],
+    "volume": 1.682,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_EnemyStep.SAT_SFX_EnemyStep",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

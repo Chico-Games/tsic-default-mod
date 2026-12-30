@@ -4,8 +4,9 @@
   "class": "UEnemySpawnerDefinition",
   "schema_version": 2,
   "properties": {
-    "starting_health": 450.0,
-    "destructible_collection": "/Game/Furniture/Electronics/GeometryCollections/GCS_SM_WaterCooler.GCS_SM_WaterCooler",
+    "material_class": "plastic",
+    "starting_health": 1600.0,
+    "destructible_collection": "/Game/Furniture/Electronics/WaterCooler/GeometryCollections/GCS_WaterCooler_Solid.GCS_WaterCooler_Solid",
     "loot_dropped_on_death": [
       "LD_ElectronicsLoot"
     ],
@@ -34,7 +35,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": true,
-    "static_mesh": "/Game/Furniture/Electronics/Meshes/SM_WaterCooler_Jug.SM_WaterCooler_Jug",
+    "static_mesh": "/Game/Furniture/Electronics/WaterCooler/Meshes/SM_WaterCooler_Teak.SM_WaterCooler_Teak",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -60,6 +61,15 @@
     "release_angular_damping": 0.05000000074505806,
     "release_linear_damping": 0.009999999776482582,
     "restitution": 0.30000001192092896,
+    "agitated_effects": [],
+    "agitated_audio": {
+      "sound": "Furniture.Loop.WaterBoil",
+      "volume_multiplier": 1.0,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "fade_in_time": 0.2,
+      "fade_out_time": 0.5
+    },
     "spawner_config": {
       "spawn_parameters": "WaterCoolerSpawnParameters",
       "max_defenders": 4,
@@ -68,7 +78,18 @@
       "defender_lifetime": 0.0,
       "health_threshold": 1.0,
       "agitated_seconds": 6.0,
-      "despawn_defenders_on_break": false
-    }
+      "despawn_defenders_on_break": false,
+      "aggro_radius": 2500.0,
+      "defender_territory": {
+        "enabled": true,
+        "radius": 500.0,
+        "warn_radius": 900.0,
+        "defend_radius": 450.0,
+        "leash_radius": 3000.0
+      }
+    },
+    "has_liquid": true,
+    "agitated_rock_degrees": 1.4,
+    "agitated_rock_hz": 6.0
   }
 }

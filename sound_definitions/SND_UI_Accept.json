@@ -3,7 +3,13 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Takes/SW_Click_Confirm_Light.SW_Click_Confirm_Light"
-    ]
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Accept_01.SW_UI_Accept_01",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Accept_02.SW_UI_Accept_02",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Accept_03.SW_UI_Accept_03",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Accept_04.SW_UI_Accept_04"
+    ],
+    "volume": 1.48,
+    "pitch_variance": 0.02,
+    "max_concurrent": 1
   }
 }

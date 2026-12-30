@@ -1,0 +1,19 @@
+{
+  "id": "Character.Ladder.Rung",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/World/SW_Ladder_Rung_01.SW_Ladder_Rung_01",
+      "/Game/Shared/Audio/SFX/World/SW_Ladder_Rung_02.SW_Ladder_Rung_02",
+      "/Game/Shared/Audio/SFX/World/SW_Ladder_Rung_03.SW_Ladder_Rung_03",
+      "/Game/Shared/Audio/SFX/World/SW_Ladder_Rung_04.SW_Ladder_Rung_04",
+      "/Game/Shared/Audio/SFX/World/SW_Ladder_Rung_05.SW_Ladder_Rung_05",
+      "/Game/Shared/Audio/SFX/World/SW_Ladder_Rung_06.SW_Ladder_Rung_06"
+    ],
+    "volume": 0.832,
+    "pitch_variance": 0.05,
+    "max_concurrent": 2,
+    "min_interval": 0.12,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
+  }
+}

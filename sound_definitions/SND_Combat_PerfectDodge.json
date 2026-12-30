@@ -3,12 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Spear_swing.Spear_swing",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Spear_swing_2.Spear_swing_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Spear_swing_3.Spear_swing_3"
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Perfect_Dodge_01.SW_Perfect_Dodge_01",
+      "/Game/Shared/Audio/SFX/BlockingAndCombatCues/SW_Perfect_Dodge_02.SW_Perfect_Dodge_02"
     ],
-    "volume": 0.8,
-    "pitch_variance": 0.08,
-    "max_concurrent": 2
+    "volume": 0.928,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "max_concurrent": 1
   }
 }

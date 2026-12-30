@@ -3,7 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Takes/Special_Click_Sound_5.Special_Click_Sound_5"
-    ]
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Wardrobe_01.SW_Container_Wardrobe_01",
+      "/Game/Shared/Audio/SFX/Containers/SW_Container_Wardrobe_02.SW_Container_Wardrobe_02"
+    ],
+    "volume": 2.692,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

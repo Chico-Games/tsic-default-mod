@@ -1,0 +1,18 @@
+{
+  "id": "FlatPack.Screw",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/FlatPackAssembly/SW_FlatPack_Screw_01.SW_FlatPack_Screw_01",
+      "/Game/Shared/Audio/SFX/FlatPackAssembly/SW_FlatPack_Screw_02.SW_FlatPack_Screw_02",
+      "/Game/Shared/Audio/SFX/FlatPackAssembly/SW_FlatPack_Screw_03.SW_FlatPack_Screw_03",
+      "/Game/Shared/Audio/SFX/FlatPackAssembly/SW_FlatPack_Screw_04.SW_FlatPack_Screw_04",
+      "/Game/Shared/Audio/SFX/FlatPackAssembly/SW_FlatPack_Screw_05.SW_FlatPack_Screw_05"
+    ],
+    "volume": 0.288,
+    "pitch_variance": 0.06,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2,
+    "min_interval": 0.12
+  }
+}

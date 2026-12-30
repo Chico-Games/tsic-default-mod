@@ -1,0 +1,293 @@
+{
+  "id": "FD_Effigy_FireRugs_FC",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_FireRugs_FC",
+  "class": "UFurnitureWithComponentsDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "fabric",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_FireRugs.SM_Effigy_FireRugs",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_WoodenTableLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Rug Fire",
+    "description": "Rolled rugs burning like logs.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [
+      {
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 42.0
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 55.0,
+          "y": 45.0,
+          "z": 42.0
+        },
+        "gameplay_effects": [
+          {
+            "gameplay_effect_class": "/Script/TSIC.GE_OnFireDebuff",
+            "set_by_caller_magnitudes": [
+              {
+                "data_tag": "SetByCaller.Damage.Amount",
+                "magnitude": 5.0
+              }
+            ]
+          }
+        ],
+        "effect_interval": 1.0,
+        "team_filter": {
+          "name": "ALL_PAWNS",
+          "value": 0
+        }
+      }
+    ],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": -28.13,
+          "y": -2.86,
+          "z": 11.44
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 68.42,
+          "y": 43.68,
+          "z": 11.44
+        }
+      },
+      {
+        "offset": {
+          "x": 5.24,
+          "y": -0.9,
+          "z": 34.32
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 28.49,
+          "y": 41.21,
+          "z": 11.44
+        }
+      },
+      {
+        "offset": {
+          "x": 1.08,
+          "y": -0.57,
+          "z": 57.19
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 12.44,
+          "y": 39.88,
+          "z": 11.44
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": -0.56,
+          "y": -0.6,
+          "z": 11.44
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 34.94,
+          "y": 39.19,
+          "z": 8.01
+        }
+      },
+      {
+        "offset": {
+          "x": 3.27,
+          "y": -0.92,
+          "z": 34.32
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 20.16,
+          "y": 39.57,
+          "z": 8.01
+        }
+      },
+      {
+        "offset": {
+          "x": 1.16,
+          "y": -0.5,
+          "z": 57.19
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 10.33,
+          "y": 38.88,
+          "z": 8.01
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "has_static_v_f_x": true,
+    "static_v_f_x": {
+      "v_f_x_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 52.0
+        },
+        "scale3_d": {
+          "x": 1.2,
+          "y": 1.2,
+          "z": 1.2
+        }
+      },
+      "b_attach_to_entity": true,
+      "attach_socket_name": "None",
+      "niagara_system": "/Game/Furniture/Effigies/Effects/NS_Fire_Pile.NS_Fire_Pile"
+    },
+    "additional_static_v_f_x": [],
+    "has_static_lights": true,
+    "static_light": {
+      "light_datas": [
+        {
+          "light_type": {
+            "name": "POINT_LIGHT",
+            "value": 0
+          },
+          "relative_transform": {
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "translation": {
+              "x": 6.0,
+              "y": 0.0,
+              "z": 102.0
+            },
+            "scale3_d": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            }
+          },
+          "intensity": 900.0,
+          "attenuation_radius": 950.0,
+          "casts_shadows": false,
+          "light_color": {
+            "r": 255,
+            "g": 176,
+            "b": 105,
+            "a": 255
+          },
+          "source_radius": 30.0,
+          "soft_source_radius": 30.0,
+          "volumetric_scattering_intensity": 1.0,
+          "flickers_like_fire": true
+        }
+      ]
+    },
+    "has_static_audio": true,
+    "static_audio": {
+      "sound": "Furniture.Loop.FireSmall",
+      "volume_multiplier": 2.2,
+      "pitch_multiplier": 1.0,
+      "b_looping": true,
+      "b_attach_to_entity": true,
+      "audio_transform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "w": 1
+        },
+        "translation": {
+          "x": 6.0,
+          "y": 0.0,
+          "z": 42.0
+        },
+        "scale3_d": {
+          "x": 1.0,
+          "y": 1.0,
+          "z": 1.0
+        }
+      },
+      "attenuation_distance": 1100,
+      "fade_in_time": 0,
+      "fade_out_time": 0.3
+    },
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_FireRugs.GCS_Effigy_FireRugs"
+  }
+}

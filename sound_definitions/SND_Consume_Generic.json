@@ -3,8 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Eating_19.Eating_19"
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Consume_Eat_01.SW_Consume_Eat_01",
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Consume_Eat_02.SW_Consume_Eat_02",
+      "/Game/Shared/Audio/SFX/PlayerVoiceAndBody/SW_Consume_Eat_03.SW_Consume_Eat_03"
     ],
-    "pitch_variance": 0.05
+    "volume": 0.837,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

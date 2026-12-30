@@ -3,15 +3,14 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Gathering_Plants.Gathering_Plants",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Gathering_Plants_2.Gathering_Plants_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Gathering_Plants_3.Gathering_Plants_3",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Gathering_Plants_4.Gathering_Plants_4",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Gathering_Plants_5.Gathering_Plants_5",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Gathering_Plants_6.Gathering_Plants_6"
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Plant_01.SW_Handle_Plant_01",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Plant_02.SW_Handle_Plant_02",
+      "/Game/Shared/Audio/SFX/HandlingItems/SW_Handle_Plant_03.SW_Handle_Plant_03"
     ],
-    "volume": 0.4,
-    "max_duration": 0.6,
+    "volume": 0.667,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 2,
     "fade_out_duration": 0.2
   }
 }

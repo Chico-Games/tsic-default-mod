@@ -3,16 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Spear_throw.Spear_throw",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Spear_throw_2.Spear_throw_2",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Spear_throw_3.Spear_throw_3",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Spear_throw_4.Spear_throw_4",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Spear_throw_5.Spear_throw_5",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Spear_throw_6.Spear_throw_6",
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Spear_throw_7.Spear_throw_7"
+      "/Game/Shared/Audio/SFX/PoweredAndRangedWeapons/SW_Projectile_Fly_Loop.SW_Projectile_Fly_Loop"
     ],
-    "volume": 0.5,
-    "pitch_variance": 0.08,
-    "max_concurrent": 8
+    "volume": 0.19,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Combat.SAT_SFX_Combat",
+    "max_concurrent": 6
   }
 }

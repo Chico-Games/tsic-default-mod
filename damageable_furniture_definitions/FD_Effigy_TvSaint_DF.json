@@ -1,0 +1,214 @@
+{
+  "id": "FD_Effigy_TvSaint_DF",
+  "asset_path": "/Game/Furniture/Effigies/Furniture/FD_Effigy_TvSaint_DF",
+  "class": "UDamageableFurnitureDefinition",
+  "schema_version": 2,
+  "properties": {
+    "material_class": "wood",
+    "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_TvSaint.SM_Effigy_TvSaint",
+    "casts_shadow": true,
+    "collision_profile_name": {
+      "name": "Furniture"
+    },
+    "random_material_overrides": [],
+    "loot_positions": [],
+    "starting_health": 160,
+    "furniture_armour": 1,
+    "destruction_impulse_strength": 0,
+    "loot_dropped_on_death": [
+      "LD_MannequinLoot"
+    ],
+    "deconstruction_tier": 1,
+    "is_draggable": false,
+    "display_name": "Television Saint",
+    "description": "A tied mannequin with a television for a head.",
+    "is_pingable": false,
+    "level": 1,
+    "default_world_gen_gameplay_tags": [],
+    "meta_tags": [],
+    "weighted_chance": 1000,
+    "world_gen_priority": 1000,
+    "drag_tier": 0,
+    "building_base": {
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale3_d": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "effect_hitboxes": [],
+    "support_collision_boxes": [
+      {
+        "offset": {
+          "x": 17.63,
+          "y": 11.04,
+          "z": 17.06
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 41.79,
+          "y": 51.49,
+          "z": 17.06
+        }
+      },
+      {
+        "offset": {
+          "x": 2.44,
+          "y": 4.98,
+          "z": 51.18
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 27.76,
+          "y": 44.25,
+          "z": 17.06
+        }
+      },
+      {
+        "offset": {
+          "x": 0.62,
+          "y": -8.49,
+          "z": 85.3
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 41.84,
+          "y": 24.91,
+          "z": 17.06
+        }
+      },
+      {
+        "offset": {
+          "x": -0.48,
+          "y": 3.85,
+          "z": 119.42
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 42.47,
+          "y": 28.3,
+          "z": 17.06
+        }
+      },
+      {
+        "offset": {
+          "x": -2.07,
+          "y": 15.73,
+          "z": 153.54
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 21.66,
+          "y": 19.48,
+          "z": 17.06
+        }
+      },
+      {
+        "offset": {
+          "x": -3.83,
+          "y": 12.03,
+          "z": 187.67
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 6.52,
+          "y": 0.91,
+          "z": 17.06
+        }
+      }
+    ],
+    "blocking_collision_boxes": [
+      {
+        "offset": {
+          "x": 4.66,
+          "y": 36.94,
+          "z": 20.47
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 23.36,
+          "y": 12.74,
+          "z": 16.47
+        }
+      },
+      {
+        "offset": {
+          "x": 2.29,
+          "y": 9.15,
+          "z": 61.42
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 20.63,
+          "y": 34.7,
+          "z": 16.47
+        }
+      },
+      {
+        "offset": {
+          "x": 0.19,
+          "y": -6.42,
+          "z": 102.36
+        },
+        "rotation": {
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        },
+        "box_size": {
+          "x": 24.34,
+          "y": 22.8,
+          "z": 16.47
+        }
+      }
+    ],
+    "gameplay_tags": [
+      "Entity.RandomGeneration.Materials.Wood",
+      "Entity.RandomGeneration.Size.Large"
+    ],
+    "destructible_collection": "/Game/Furniture/Effigies/GeometryCollections/GCS_Effigy_TvSaint.GCS_Effigy_TvSaint"
+  }
+}

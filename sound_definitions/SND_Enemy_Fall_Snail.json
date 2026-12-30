@@ -1,0 +1,16 @@
+{
+  "id": "Enemy.Fall.Snail",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Snail_01.SW_BodyFall_Snail_01",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Snail_02.SW_BodyFall_Snail_02",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Snail_03.SW_BodyFall_Snail_03",
+      "/Game/Shared/Audio/SFX/EnemyFalls/SW_BodyFall_Snail_04.SW_BodyFall_Snail_04"
+    ],
+    "volume": 1.995,
+    "pitch_variance": 0.04,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Land.SAT_SFX_Land",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Landing.SCC_SFX_Landing"
+  }
+}

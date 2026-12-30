@@ -93,9 +93,9 @@
             "w": 0.918399599
           },
           "translation": {
-            "x": 310.3785,
-            "y": -309.8128,
-            "z": 0.0
+            "x": 252.21,
+            "y": -244.84,
+            "z": 0.1
           },
           "scale3_d": {
             "x": 1.0,
@@ -159,9 +159,9 @@
             "w": 0.990843484
           },
           "translation": {
-            "x": -113.2473,
-            "y": -423.6799,
-            "z": 0.0
+            "x": -141.89,
+            "y": -526.95,
+            "z": 0.1
           },
           "scale3_d": {
             "x": 1.0,
@@ -225,9 +225,9 @@
             "w": 0.799786851
           },
           "translation": {
-            "x": -423.5039,
-            "y": -113.8664,
-            "z": 0.0
+            "x": -528.09,
+            "y": -144.26,
+            "z": 0.1
           },
           "scale3_d": {
             "x": 1.0,
@@ -291,9 +291,9 @@
             "w": 0.393383712
           },
           "translation": {
-            "x": -310.3675,
-            "y": 309.8266,
-            "z": 0.0
+            "x": -248.96,
+            "y": 242.98,
+            "z": 0.1
           },
           "scale3_d": {
             "x": 1.0,
@@ -357,9 +357,9 @@
             "w": 0.131885467
           },
           "translation": {
-            "x": 113.2252,
-            "y": 423.684,
-            "z": 0.0
+            "x": 139.2,
+            "y": 519.59,
+            "z": 0.1
           },
           "scale3_d": {
             "x": 1.0,
@@ -423,9 +423,9 @@
             "w": 0.61588764
           },
           "translation": {
-            "x": 423.5517,
-            "y": 113.7347,
-            "z": 0.0
+            "x": 522.14,
+            "y": 138.22,
+            "z": 0.1
           },
           "scale3_d": {
             "x": 1.0,
@@ -1008,7 +1008,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_Effigy_TorchTripod_FC",
+        "furniture_definition": "FD_Effigy_StakeSun_FC",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -1041,7 +1041,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_Effigy_TorchTripod_FC",
+        "furniture_definition": "FD_Effigy_StakeSheaf_FC",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -1074,7 +1074,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_Effigy_TorchTripod_FC",
+        "furniture_definition": "FD_Effigy_StakeChairs_FC",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -1107,7 +1107,7 @@
           "spawn_chance_over": 0.0,
           "spawn_chance_under": 1.0
         },
-        "furniture_definition": "FD_Effigy_TorchTripod_FC",
+        "furniture_definition": "FD_Effigy_StakeSun_FC",
         "transform": {
           "rotation": {
             "x": 0.0,
@@ -1687,72 +1687,6 @@
             "z": 1.0
           }
         }
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 5,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.707107,
-            "w": 0.707107
-          },
-          "translation": {
-            "x": -430.0,
-            "y": -320.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
-      },
-      {
-        "layout_actor_type": {
-          "name": "LAYOUT",
-          "value": 1
-        },
-        "b_visual_helper": false,
-        "definition_filter": {
-          "seed_offset": 6,
-          "search_queries": [],
-          "tile_requirements": [],
-          "spawn_chance_over": 0.0,
-          "spawn_chance_under": 1.0
-        },
-        "transform": {
-          "rotation": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.707107,
-            "w": -0.707107
-          },
-          "translation": {
-            "x": 430.0,
-            "y": 320.0,
-            "z": 0.0
-          },
-          "scale3_d": {
-            "x": 1.0,
-            "y": 1.0,
-            "z": 1.0
-          }
-        },
-        "layout_definition": "LYD_ScanCase_Spot"
       }
     ],
     "weighted_chance": 350,

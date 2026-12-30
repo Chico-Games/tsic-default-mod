@@ -3,8 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Wavs/SW_UI_CollectStar.SW_UI_CollectStar"
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Grow_01.SW_Station_Grow_01",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Grow_02.SW_Station_Grow_02",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Grow_03.SW_Station_Grow_03"
     ],
-    "volume": 0.4
+    "volume": 0.283,
+    "pitch_variance": 0.06,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
   }
 }

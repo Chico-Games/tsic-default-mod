@@ -4,6 +4,8 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "impact_sound_slot": "Furniture.Land.Television",
+    "material_class": "plastic",
     "starting_health": 80,
     "furniture_armour": 1,
     "destructible_collection": "/Game/MidcenturyCombo/Midcentury_VOL4/GeometryCollections/GCS_TV_05a.GCS_TV_05a",
@@ -183,6 +185,24 @@
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
+    },
+    "screen_light": {
+      "colours": "/Game/Furniture/Televisions/Advert/C_DurhamAdverts.C_DurhamAdverts",
+      "loop_seconds": 145.4667,
+      "shapes": "/Game/Furniture/Televisions/Advert/Materials/M_ScreenLightShapes.M_ScreenLightShapes",
+      "glimpses": 12,
+      "material_slot": 0,
+      "centre": {
+        "x": 0,
+        "y": 16,
+        "z": 64.7
+      },
+      "size": {
+        "x": 55.2,
+        "y": 42.8
+      },
+      "candelas": 2.0,
+      "radius": 350.0
     },
     "random_material_overrides": [
       {

@@ -4,8 +4,9 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "material_class": "plastic",
     "starting_health": 300.0,
-    "destructible_collection": "/Game/Furniture/Electronics/GeometryCollections/GCS_SM_WaterCooler.GCS_SM_WaterCooler",
+    "destructible_collection": "/Game/Furniture/Electronics/WaterCooler/GeometryCollections/GCS_WaterCooler_Solid.GCS_WaterCooler_Solid",
     "loot_dropped_on_death": [],
     "deconstruction_tier": 0,
     "building_base": {
@@ -32,7 +33,7 @@
     "default_world_gen_gameplay_tags": [],
     "meta_tags": [],
     "is_pingable": false,
-    "static_mesh": "/Game/Furniture/Electronics/Meshes/SM_WaterCooler_Jug.SM_WaterCooler_Jug",
+    "static_mesh": "/Game/Furniture/Electronics/WaterCooler/Meshes/SM_WaterCooler_Teak.SM_WaterCooler_Teak",
     "casts_shadow": true,
     "collision_profile_name": {
       "name": "Furniture"
@@ -58,6 +59,7 @@
     ],
     "release_angular_damping": 0.05000000074505806,
     "release_linear_damping": 0.009999999776482582,
-    "restitution": 0.30000001192092896
+    "restitution": 0.30000001192092896,
+    "has_liquid": true
   }
 }

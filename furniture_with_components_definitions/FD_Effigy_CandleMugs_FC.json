@@ -4,6 +4,7 @@
   "class": "UFurnitureWithComponentsDefinition",
   "schema_version": 2,
   "properties": {
+    "material_class": "wood",
     "static_mesh": "/Game/Furniture/Effigies/Meshes/SM_Effigy_CandleMugs.SM_Effigy_CandleMugs",
     "casts_shadow": false,
     "collision_profile_name": {
@@ -17,8 +18,8 @@
     "loot_dropped_on_death": [],
     "deconstruction_tier": 1,
     "is_draggable": false,
-    "display_name": "Candles in Mugs",
-    "description": "World's best mugs, now lighting.",
+    "display_name": "Tea Lights on Mugs",
+    "description": "Tea lights on upturned mugs.",
     "is_pingable": false,
     "level": 1,
     "default_world_gen_gameplay_tags": [],
@@ -61,14 +62,14 @@
           "w": 1
         },
         "translation": {
-          "x": -41.29,
-          "y": 2.81,
-          "z": 18.29
+          "x": -41.51,
+          "y": 3.16,
+          "z": 14.43
         },
         "scale3_d": {
-          "x": 0.35,
-          "y": 0.35,
-          "z": 0.35
+          "x": 0.22,
+          "y": 0.22,
+          "z": 0.22
         }
       },
       "b_attach_to_entity": true,
@@ -85,14 +86,14 @@
             "w": 1
           },
           "translation": {
-            "x": -7.67,
-            "y": 4.01,
-            "z": 17.2
+            "x": -8.13,
+            "y": 0.02,
+            "z": 14.43
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -108,14 +109,14 @@
             "w": 1
           },
           "translation": {
-            "x": 10.37,
-            "y": 2.81,
-            "z": 17.28
+            "x": 10.31,
+            "y": -4.41,
+            "z": 14.44
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -131,14 +132,14 @@
             "w": 1
           },
           "translation": {
-            "x": 43.97,
-            "y": 2.83,
-            "z": 18.01
+            "x": 40.58,
+            "y": -0.28,
+            "z": 14.64
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -154,14 +155,37 @@
             "w": 1
           },
           "translation": {
-            "x": -3.0,
-            "y": 14.17,
-            "z": 17.2
+            "x": 33.37,
+            "y": -12.81,
+            "z": 2.57
           },
           "scale3_d": {
-            "x": 0.35,
-            "y": 0.35,
-            "z": 0.35
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
+          }
+        },
+        "b_attach_to_entity": true,
+        "attach_socket_name": "None",
+        "niagara_system": "/Game/Realistic_Starter_VFX_Pack_Niagara_Vol3/Niagara/Fire/NS_Fire_Candle.NS_Fire_Candle"
+      },
+      {
+        "v_f_x_transform": {
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          },
+          "translation": {
+            "x": 21.39,
+            "y": 12.91,
+            "z": 2.36
+          },
+          "scale3_d": {
+            "x": 0.22,
+            "y": 0.22,
+            "z": 0.22
           }
         },
         "b_attach_to_entity": true,
@@ -185,9 +209,9 @@
               "w": 1
             },
             "translation": {
-              "x": 0.48,
-              "y": 28.17,
-              "z": 31.6
+              "x": 9.34,
+              "y": 26.91,
+              "z": 24.48
             },
             "scale3_d": {
               "x": 1.0,
@@ -195,8 +219,8 @@
               "z": 1.0
             }
           },
-          "intensity": 72.0,
-          "attenuation_radius": 382.4,
+          "intensity": 81.0,
+          "attenuation_radius": 393.8,
           "casts_shadows": false,
           "light_color": {
             "r": 255,

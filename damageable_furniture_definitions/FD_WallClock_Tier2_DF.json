@@ -4,6 +4,11 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "quiet_sound": {
+      "sound": "World.ClockTick",
+      "hear_within": 260.0
+    },
+    "material_class": "wood",
     "extends": "FD_WallClock_DF",
     "starting_health": 300,
     "furniture_armour": 3,

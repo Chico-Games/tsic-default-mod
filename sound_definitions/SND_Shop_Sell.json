@@ -3,7 +3,12 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/UI/Subtle/SW_UI_Coins.SW_UI_Coins"
-    ]
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Coins_01.SW_UI_Coins_01",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Coins_02.SW_UI_Coins_02",
+      "/Game/Shared/Audio/SFX/MenusAndNotices/SW_UI_Coins_03.SW_UI_Coins_03"
+    ],
+    "volume": 0.958,
+    "pitch_variance": 0.03,
+    "max_concurrent": 1
   }
 }

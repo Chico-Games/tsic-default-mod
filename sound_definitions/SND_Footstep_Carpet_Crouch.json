@@ -1,0 +1,18 @@
+{
+  "id": "Footstep.Carpet.Crouch",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Carpet_Crouch_01.SW_Step_Carpet_Crouch_01",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Carpet_Crouch_02.SW_Step_Carpet_Crouch_02",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Carpet_Crouch_03.SW_Step_Carpet_Crouch_03",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Carpet_Crouch_04.SW_Step_Carpet_Crouch_04",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Carpet_Crouch_05.SW_Step_Carpet_Crouch_05",
+      "/Game/Shared/Audio/SFX/Footsteps/SW_Step_Carpet_Crouch_06.SW_Step_Carpet_Crouch_06"
+    ],
+    "volume": 0.227,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Step.SAT_SFX_Step",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

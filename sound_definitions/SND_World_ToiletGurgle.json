@@ -1,0 +1,17 @@
+{
+  "id": "World.ToiletGurgle",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/World/SW_Toilet_Gurgle_01.SW_Toilet_Gurgle_01",
+      "/Game/Shared/Audio/SFX/World/SW_Toilet_Gurgle_02.SW_Toilet_Gurgle_02",
+      "/Game/Shared/Audio/SFX/World/SW_Toilet_Gurgle_03.SW_Toilet_Gurgle_03",
+      "/Game/Shared/Audio/SFX/World/SW_Toilet_Gurgle_04.SW_Toilet_Gurgle_04",
+      "/Game/Shared/Audio/SFX/World/SW_Toilet_Gurgle_05.SW_Toilet_Gurgle_05"
+    ],
+    "volume": 0.412,
+    "pitch_variance": 0.06,
+    "max_concurrent": 2,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop"
+  }
+}

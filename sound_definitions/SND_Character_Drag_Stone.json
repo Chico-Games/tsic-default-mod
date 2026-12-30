@@ -3,8 +3,10 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Shared/Audio/Drag/SW_Drag_Generic.SW_Drag_Generic",
-      "/Game/Shared/Audio/Drag/SW_Scrape_Hard.SW_Scrape_Hard"
-    ]
+      "/Game/Shared/Audio/SFX/FurnitureDragged/SW_Furniture_Drag_Stone_Loop.SW_Furniture_Drag_Stone_Loop"
+    ],
+    "volume": 1.995,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Prop.SAT_SFX_Prop",
+    "max_concurrent": 3
   }
 }

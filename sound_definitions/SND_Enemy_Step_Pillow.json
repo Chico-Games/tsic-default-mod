@@ -1,0 +1,18 @@
+{
+  "id": "Enemy.Step.Pillow",
+  "class": "SoundSlotDefinition",
+  "properties": {
+    "sounds": [
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Pillow_01.SW_EnemyStep_Pillow_01",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Pillow_02.SW_EnemyStep_Pillow_02",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Pillow_03.SW_EnemyStep_Pillow_03",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Pillow_04.SW_EnemyStep_Pillow_04",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Pillow_05.SW_EnemyStep_Pillow_05",
+      "/Game/Shared/Audio/SFX/EnemyFootsteps/SW_EnemyStep_Pillow_06.SW_EnemyStep_Pillow_06"
+    ],
+    "volume": 0.549,
+    "pitch_variance": 0.05,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_EnemyStep.SAT_SFX_EnemyStep",
+    "concurrency": "/Game/Shared/Audio/Foundation/Concurrency/SCC_SFX_Steps.SCC_SFX_Steps"
+  }
+}

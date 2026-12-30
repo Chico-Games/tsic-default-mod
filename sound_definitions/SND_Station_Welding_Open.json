@@ -3,7 +3,11 @@
   "class": "SoundSlotDefinition",
   "properties": {
     "sounds": [
-      "/Game/Survival_Sound_Kit_HD_Remake/Wavs/Welding_5.Welding_5"
-    ]
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Weld_01.SW_Station_Weld_01",
+      "/Game/Shared/Audio/SFX/StationsAndMachines/SW_Station_Weld_02.SW_Station_Weld_02"
+    ],
+    "volume": 0.759,
+    "pitch_variance": 0.03,
+    "attenuation": "/Game/Shared/Audio/Foundation/Attenuations/SAT_SFX_Loop.SAT_SFX_Loop"
   }
 }

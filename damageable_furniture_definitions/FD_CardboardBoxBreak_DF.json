@@ -4,6 +4,8 @@
   "class": "UDamageableFurnitureDefinition",
   "schema_version": 2,
   "properties": {
+    "impact_sound_slot": "Furniture.Land.Box",
+    "material_class": "wood",
     "starting_health": 40,
     "furniture_armour": 1,
     "ambush": {"creature": "/Script/TSIC.BoxCreature", "chance": 0.1},
